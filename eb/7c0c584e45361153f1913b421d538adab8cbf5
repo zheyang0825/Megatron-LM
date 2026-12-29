@@ -3254,6 +3254,8 @@ megatron/core/ssm/ops/kda/cudnn_backend.py
     }
   },
   "trace_turns": {
+    "t_3c6adb55ea7765": 102,
+    "t_88aeb0841f19ea": 102,
     "t_b7cf2c3f1ae5bd": 102
   }
 }
