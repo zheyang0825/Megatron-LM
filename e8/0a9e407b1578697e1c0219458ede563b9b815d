@@ -1,0 +1,25 @@
+megatron/core/ssm/kda.py
+  s_bd5b1a2d2245d3::t_cad6b9c38f88b4 8,450,470-505
+megatron/core/transformer/transformer_config.py
+  s_bd5b1a2d2245d3::t_6e59fd16ec2aee 275-285,287-289,993-1003
+megatron/training/arguments.py
+  s_bd5b1a2d2245d3::t_37ecdeca4f9b11 3270-3310
+tests/unit_tests/ssm/test_kda_graph_config.py
+  s_bd5b1a2d2245d3::t_5d0162766edfd7 1-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e80a9e407b1578697e1c0219458ede563b9b815d",
+  "prompts": {},
+  "sessions": {
+    "s_bd5b1a2d2245d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a703-80de-7d60-9272-22b9cb7552cd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  }
+}

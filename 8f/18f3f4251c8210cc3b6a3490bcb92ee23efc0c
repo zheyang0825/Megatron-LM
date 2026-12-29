@@ -1,0 +1,102 @@
+megatron/core/distributed/finalize_model_grads.py
+  s_bdef9377d36b60::t_94fdccc06c2ec9 341-343,346
+megatron/core/transformer/multi_token_prediction.py
+  s_bdef9377d36b60::t_94fdccc06c2ec9 1823-1830
+  s_bdef9377d36b60::t_bf281c44d349d2 665-676,715-716,1181-1184,1202-1203
+megatron/core/transformer/transformer_block.py
+  s_bdef9377d36b60::t_d6c0c2e602ec6c 1073-1076,1185,1200,1202,1205,1229
+  s_bdef9377d36b60::t_94fdccc06c2ec9 21,367
+megatron/core/transformer/decoder_loop_supervision.py
+  s_bdef9377d36b60::t_d6c0c2e602ec6c 6-7,49-59,98-100,157-171,174,184-187
+  s_bdef9377d36b60::t_81e030ff2264a9 16,25-26,41,47-48,60-61,63-64,78,80-81,140-141,153,156,182
+  s_bdef9377d36b60::t_bf281c44d349d2 79,101,142,154-155,188-189
+  s_bdef9377d36b60::t_414f744cc7f7cf 12-15
+megatron/core/transformer/transformer_config.py
+  s_bdef9377d36b60::t_bf281c44d349d2 72
+  s_bdef9377d36b60::t_e9644e192d1371 50-52
+  s_bdef9377d36b60::t_d6c0c2e602ec6c 68
+  s_bdef9377d36b60::t_81e030ff2264a9 71
+megatron/core/transformer/decoder_loop_scheduler.py
+  s_bdef9377d36b60::t_414f744cc7f7cf 181-187
+  s_bdef9377d36b60::t_81e030ff2264a9 30,47,49,55,78,90-91,159-160
+tests/unit_tests/transformer/test_decoder_loop_sampling_distributed.py
+  s_bdef9377d36b60::t_94fdccc06c2ec9 95,388-436
+  s_bdef9377d36b60::t_414f744cc7f7cf 2,156-163,226-227,256,335-339
+  s_bdef9377d36b60::t_81e030ff2264a9 101-102,195-196,242,244-246,248,251,255,317,320-322,324-326,368-376
+  s_bdef9377d36b60::t_d6c0c2e602ec6c 103,143,199-202,247,260-263,327-334
+  s_bdef9377d36b60::t_6c14fd77ebf8e2 104,203-207,243,278-282,306-307
+  s_bdef9377d36b60::t_bf281c44d349d2 152,197-198,257-259,264,318-319,323
+megatron/core/transformer/decoder_loop_sampling.py
+  s_bdef9377d36b60::t_bf281c44d349d2 352-360
+  s_bdef9377d36b60::t_d6c0c2e602ec6c 152-155,348-351
+  s_bdef9377d36b60::t_94fdccc06c2ec9 387-393,396-397,408,420-427
+  s_bdef9377d36b60::t_6c14fd77ebf8e2 409-410,412,414-416
+megatron/training/checkpointing.py
+  s_bdef9377d36b60::t_94fdccc06c2ec9 1740,1960
+megatron/core/pipeline_parallel/decoder_loop_schedule.py
+  s_bdef9377d36b60::t_94fdccc06c2ec9 78-80
+megatron/training/training.py
+  s_bdef9377d36b60::t_94fdccc06c2ec9 587-588,598-618
+megatron/core/transformer/decoder_loop_metrics.py
+  s_bdef9377d36b60::t_94fdccc06c2ec9 236-243,253-256
+  s_bdef9377d36b60::t_81e030ff2264a9 338-342,348,351-352,363-366
+tests/unit_tests/transformer/test_decoder_loop_supervision.py
+  s_bdef9377d36b60::t_bf281c44d349d2 20,120,161,169,398-400,408,502-504,511,598-636
+  s_bdef9377d36b60::t_414f744cc7f7cf 261-283
+  s_bdef9377d36b60::t_e9644e192d1371 758-813
+  s_bdef9377d36b60::t_6c14fd77ebf8e2 925-936
+  s_bdef9377d36b60::t_94fdccc06c2ec9 814-924
+  s_bdef9377d36b60::t_d6c0c2e602ec6c 415-418,445-452,468-470,487-488,490,506-507,637-757
+  s_bdef9377d36b60::t_81e030ff2264a9 92-119,121-160,162-168,170-174,304-305,309,333-334,361-364,369,374-378,397,401,407,444,453,467,480-481,485-486,495-496,501,571,575-597
+tests/unit_tests/transformer/test_decoder_loop_dynamic_pass.py
+  s_bdef9377d36b60::t_94fdccc06c2ec9 243-245,251
+megatron/training/arguments.py
+  s_bdef9377d36b60::t_81e030ff2264a9 1860-1861,1863
+  s_bdef9377d36b60::t_bf281c44d349d2 1862,1864
+  s_bdef9377d36b60::t_d6c0c2e602ec6c 1856-1857
+tests/unit_tests/transformer/test_decoder_loop_sampling.py
+  s_bdef9377d36b60::t_94fdccc06c2ec9 295,321-330,388-431
+  s_bdef9377d36b60::t_6c14fd77ebf8e2 432-455
+megatron/core/transformer/decoder_loop.py
+  s_bdef9377d36b60::t_d6c0c2e602ec6c 86-88,154,204-205,280-282,361-364,366,373-378,383,389
+  s_bdef9377d36b60::t_94fdccc06c2ec9 157-164
+docs/decoder_loop_features.md
+  s_bdef9377d36b60::t_81e030ff2264a9 301,308-310,312-320,328,334-336,339,398,404-407
+  s_bdef9377d36b60::t_6c14fd77ebf8e2 175-181,212-222,373-378
+  s_bdef9377d36b60::t_e9644e192d1371 17-18,35,253-299,302-303,358,395-396
+  s_bdef9377d36b60::t_0b195d694b088a 300,304-307,311,321-327,344-347,365-372,379-384
+  s_bdef9377d36b60::t_414f744cc7f7cf 413-414
+megatron/core/models/gpt/gpt_model.py
+  s_bdef9377d36b60::t_bf281c44d349d2 2183,2185,2188-2189,2193,2195-2196
+  s_bdef9377d36b60::t_d6c0c2e602ec6c 2190-2191,2194,2197
+megatron/core/transformer/decoder_loop_context.py
+  s_bdef9377d36b60::t_6c14fd77ebf8e2 9
+  s_bdef9377d36b60::t_94fdccc06c2ec9 8,10-19
+  s_bdef9377d36b60::t_bf281c44d349d2 33-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8f18f3f4251c8210cc3b6a3490bcb92ee23efc0c",
+  "prompts": {},
+  "sessions": {
+    "s_bdef9377d36b60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec6e-0c21-7a71-98ff-de0a5e5228e3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0b195d694b088a": 23,
+    "t_414f744cc7f7cf": 22,
+    "t_6c14fd77ebf8e2": 26,
+    "t_81e030ff2264a9": 22,
+    "t_94fdccc06c2ec9": 26,
+    "t_bf281c44d349d2": 23,
+    "t_d6c0c2e602ec6c": 24,
+    "t_e9644e192d1371": 24
+  }
+}

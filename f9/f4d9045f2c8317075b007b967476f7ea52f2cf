@@ -1,0 +1,21 @@
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_cb3aadc5a7d0ac::t_4f5accc3ee6faf 12-13,368,468-490,493-513,523
+tests/unit_tests/transformer/moe/lingep/test_flexible_gemm.py
+  s_cb3aadc5a7d0ac::t_a20e8245cf489c 158-164,166,172-173,186-191,196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "f9f4d9045f2c8317075b007b967476f7ea52f2cf",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

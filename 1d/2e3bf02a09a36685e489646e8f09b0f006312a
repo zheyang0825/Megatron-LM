@@ -1,0 +1,19 @@
+megatron/training/training.py
+  s_ae481bf61a56e9::t_35286dc780c8c1 7,2515-2517,2530
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1d2e3bf02a09a36685e489646e8f09b0f006312a",
+  "prompts": {},
+  "sessions": {
+    "s_ae481bf61a56e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a35f-b56e-7d01-9e1d-7e9d7627911b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "qiukaida.qkd <qiukaida.qkd@antgroup.com>"
+    }
+  }
+}

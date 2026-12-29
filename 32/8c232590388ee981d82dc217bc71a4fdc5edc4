@@ -1,0 +1,26 @@
+megatron/core/optimizer/cpu_offloading/hybrid_optimizer.py
+  h_283ce2169356b7 83-114,117,128,167-171
+megatron/core/optimizer/muon.py
+  h_283ce2169356b7 638-642,731-735,1043-1092
+megatron/core/optimizer/vision_dp_owner.py
+  h_283ce2169356b7 13-66,94-103,111,116-120,125,133,136,139-145,147,155,157,164,194-198,205,211-221,223,225,229,234,236-241,243,250-254
+megatron/core/pipeline_parallel/dt_async_forward.py
+  h_283ce2169356b7 13,24-39,202-206,208,256-258
+megatron/core/tensor_parallel/mappings.py
+  h_283ce2169356b7 1320
+tests/unit_tests/memory/test_peripheral_cross_stream.py
+  h_283ce2169356b7 1-295
+tests/unit_tests/pipeline_parallel/test_dt_continuous_boundaries_cpu.py
+  h_283ce2169356b7 68-71,74-75,115,119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "328c232590388ee981d82dc217bc71a4fdc5edc4",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+tests/unit_tests/transformer/moe/test_mxfp8_weight_2d_moe_cuda.py
+  s_416879418d52d2::t_3284f4ce7e5137 3,87-194
+tests/unit_tests/transformer/moe/test_mxfp8_weight_2d_operator_parity_cuda.py
+  s_416879418d52d2::t_bb5f634f70cca5 1-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e41c19617682b2192b62e730f2d04fc8df010fe6",
+  "prompts": {},
+  "sessions": {
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3284f4ce7e5137": 27,
+    "t_bb5f634f70cca5": 13
+  }
+}

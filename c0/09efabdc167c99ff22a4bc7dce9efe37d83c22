@@ -1,0 +1,38 @@
+megatron/core/extensions/transformer_engine.py
+  s_ca537811056ee3::t_cc1cd562cb3f4e 1145,1160,1162,1171
+  s_ca537811056ee3::t_082d7f4aa290ba 1161
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_ca537811056ee3::t_56411302798a0d 134
+  s_ca537811056ee3::t_8f32ebec6ad7c4 31-32,34,44,51,69,73-133,135-148,565,596-597,599,605-607,611-613,642,675,717,742,755-759,805,1147,1164,1270,1292,1311
+tests/unit_tests/test_ada_cp_plan.py
+  s_ca537811056ee3::t_df2775adcfa830 21,754-781,783-797,800-865
+  s_ca537811056ee3::t_82da9eb8132a6c 782,798-799
+  s_ca537811056ee3::t_8388db28312e3d 866
+megatron/core/extensions/sparse_attention/ada_cp_stats.py
+  s_ca537811056ee3::t_b54dee69efdcf5 89,140,167-169,173-174,188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c009efabdc167c99ff22a4bc7dce9efe37d83c22",
+  "prompts": {},
+  "sessions": {
+    "s_ca537811056ee3": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "799f9c8f-1903-462e-96c8-7cbd9cb61c31",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_082d7f4aa290ba": 19,
+    "t_56411302798a0d": 19,
+    "t_82da9eb8132a6c": 19,
+    "t_8f32ebec6ad7c4": 19,
+    "t_b54dee69efdcf5": 19,
+    "t_cc1cd562cb3f4e": 19,
+    "t_df2775adcfa830": 19
+  }
+}

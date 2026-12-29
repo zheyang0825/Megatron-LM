@@ -1,0 +1,93 @@
+megatron/core/dist_checkpointing/state_dict_utils.py
+  s_b3f6f2b549eed8::t_c85ff4c6489d9d 5,8-9,23-57,177
+megatron/core/optimizer/optimizer.py
+  s_b3f6f2b549eed8::t_6b5a87f0fe75d6 792,797-807,856-864,866-869
+megatron/training/checkpointing.py
+  s_b3f6f2b549eed8::t_e7662ccce3ade1 1962,1980-1983,1988,2006-2009,2171,2243,2245,2247,2340-2341,2385-2390
+  s_b3f6f2b549eed8::t_4fc8c267c74a8e 2093,2142-2145,2192
+  s_b3f6f2b549eed8::t_e647c2c55b02dc 2326-2338,2809-2818
+  s_b3f6f2b549eed8::t_27af9b0945a115 560,565-567,571-574,635-637
+  s_b3f6f2b549eed8::t_3164b55573981b 2541
+  s_b3f6f2b549eed8::t_1f9e29cb619f42 726-728,740
+  s_b3f6f2b549eed8::t_f076612a66ce80 559,561,569-570,575-581,630-634,638,1010-1011,1037-1039,1065-1083
+  s_b3f6f2b549eed8::t_f18642e2090b05 1145-1147,2279,2298-2309,2539-2540,2885-2888
+  s_b3f6f2b549eed8::t_4ef57eb900dddf 2278,2280-2297,2310-2325
+  s_b3f6f2b549eed8::t_10445e69d3d2ec 2538,2542,2772-2775,2877-2884,2889-2891,2893,2908,2922-2945,3018-3021,3052-3053,3088-3091
+  s_b3f6f2b549eed8::t_8ecf36e1ad2ac8 39-43,1831-1832,1834-1835,1838
+  s_b3f6f2b549eed8::t_29594e496c8953 562-564,568
+  s_b3f6f2b549eed8::t_00af660872170c 1839-1840
+  s_b3f6f2b549eed8::t_7f79811d4b67d9 1084
+tests/unit_tests/test_mxfp8_checkpoint_materialize.py
+  s_b3f6f2b549eed8::t_9d86d478b270a8 1-2,5-15,19-35,40-74
+  s_b3f6f2b549eed8::t_776403d818d7a5 3-4,75-87
+  s_b3f6f2b549eed8::t_66c43ff77afefc 16-18,36-39
+tests/unit_tests/test_mxfp8_weight_2d_optimizer.py
+  s_b3f6f2b549eed8::t_6ad3aee609d19c 6,27,156,166,169-174,191-202
+tests/unit_tests/test_checkpoint_master_weights.py
+  s_b3f6f2b549eed8::t_5b96df392c0a20 156-184
+  s_b3f6f2b549eed8::t_87aa62b1293cca 155
+tests/unit_tests/test_layer_wise_optimizer.py
+  s_b3f6f2b549eed8::t_dd3646345eef82 436-445,447-449,451,454,457-462,464-477,481-482,484-485
+  s_b3f6f2b549eed8::t_86ea06100bd0f2 446,450,452-453,455-456,463,483
+  s_b3f6f2b549eed8::t_6e710c204597a9 478-480
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_b3f6f2b549eed8::t_cb76db152ff26f 349,356-357,359,435-438,442-443,482,498-507,514,518-521,523-526,528-529
+  s_b3f6f2b549eed8::t_6b5a87f0fe75d6 668-674
+  s_b3f6f2b549eed8::t_27af9b0945a115 358,439-441,508-511,513,515-517,522
+  s_b3f6f2b549eed8::t_1f9e29cb619f42 527
+  s_b3f6f2b549eed8::t_6e710c204597a9 512
+  s_b3f6f2b549eed8::t_d97e04e0ba8092 530
+tests/unit_tests/test_checkpointing.py
+  s_b3f6f2b549eed8::t_2d133204cab86c 22,60-113
+  s_b3f6f2b549eed8::t_8ba480fef351c0 21,114-136
+  s_b3f6f2b549eed8::t_7a93d5385c8dad 137-138
+tests/unit_tests/test_mxfp8_weight_2d_checkpoint_load.py
+  s_b3f6f2b549eed8::t_3365c1ba040887 1-99
+  s_b3f6f2b549eed8::t_1a0404144cbceb 100-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "7a8f5976ecd47a4ccc96b8658425e6a4ff86bde9",
+  "prompts": {},
+  "sessions": {
+    "s_b3f6f2b549eed8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258fb-90ef-74d0-8de0-598c8a4f47e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00af660872170c": 1,
+    "t_10445e69d3d2ec": 1,
+    "t_1a0404144cbceb": 1,
+    "t_1f9e29cb619f42": 1,
+    "t_27af9b0945a115": 1,
+    "t_29594e496c8953": 1,
+    "t_2d133204cab86c": 1,
+    "t_3164b55573981b": 172,
+    "t_3365c1ba040887": 1,
+    "t_4ef57eb900dddf": 1,
+    "t_4fc8c267c74a8e": 1,
+    "t_5b96df392c0a20": 1,
+    "t_66c43ff77afefc": 172,
+    "t_6ad3aee609d19c": 1,
+    "t_6b5a87f0fe75d6": 1,
+    "t_6e710c204597a9": 1,
+    "t_776403d818d7a5": 172,
+    "t_86ea06100bd0f2": 1,
+    "t_8ba480fef351c0": 1,
+    "t_8ecf36e1ad2ac8": 1,
+    "t_9d86d478b270a8": 172,
+    "t_c85ff4c6489d9d": 172,
+    "t_cb76db152ff26f": 1,
+    "t_dd3646345eef82": 1,
+    "t_e647c2c55b02dc": 1,
+    "t_e7662ccce3ade1": 1,
+    "t_f076612a66ce80": 1,
+    "t_f18642e2090b05": 1
+  }
+}

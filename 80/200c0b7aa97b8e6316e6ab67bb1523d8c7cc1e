@@ -1,0 +1,25 @@
+megatron/core/transformer/moe/lingep/external_planners.py
+  s_a5687f0a6288f1::t_5bb7064fd90f72 1280,1344,1425
+megatron/training/arguments.py
+  s_a5687f0a6288f1::t_5eb55d40c85b0d 4404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "80200c0b7aa97b8e6316e6ab67bb1523d8c7cc1e",
+  "prompts": {},
+  "sessions": {
+    "s_a5687f0a6288f1": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "f2438fe5-28c8-42e5-bce6-92f556818219",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Longxmas <1185267696@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5bb7064fd90f72": 130,
+    "t_5eb55d40c85b0d": 130
+  }
+}

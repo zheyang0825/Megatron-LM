@@ -1,0 +1,14 @@
+tests/unit_tests/test_mxfp8_weight_2d_grouped_update.py
+  h_92c7f15f5e2db7 249-252,254-257,281,283-291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "a187f55a5c9fda88db0191c9ccc84a95296a3b96",
+  "prompts": {},
+  "humans": {
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    }
+  }
+}

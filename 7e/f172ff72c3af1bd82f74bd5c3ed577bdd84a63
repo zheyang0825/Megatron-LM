@@ -1,0 +1,44 @@
+megatron/training/arguments.py
+  s_f0d49f6a83d115::t_4ff55729a0edac 1854,1856-1858
+megatron/core/transformer/transformer_config.py
+  s_f0d49f6a83d115::t_4ff55729a0edac 66-68
+tests/unit_tests/transformer/test_decoder_loop.py
+  s_f0d49f6a83d115::t_304c5f2b2739c8 37,235-309,529-531
+megatron/training/training.py
+  s_f0d49f6a83d115::t_4ff55729a0edac 615-619
+megatron/core/transformer/decoder_loop.py
+  s_f0d49f6a83d115::t_4ff55729a0edac 75-78,121-125,394-403,406-410,412,414-416,420-422,441,453
+  s_f0d49f6a83d115::t_d1e7e01881c8a2 383-389,392-393,404-405,417-418,469
+  s_f0d49f6a83d115::t_c6b35d68efa784 390-391,411,413,419
+tests/unit_tests/transformer/test_decoder_loop_plt_cp.py
+  s_f0d49f6a83d115::t_304c5f2b2739c8 21,67,114-116,229,384
+tests/unit_tests/dist_checkpointing/test_decoder_loop_conversion.py
+  s_f0d49f6a83d115::t_304c5f2b2739c8 390-402
+docs/loop_plt.md
+  s_f0d49f6a83d115::t_c6b35d68efa784 19,22,60-71,125
+megatron/core/transformer/decoder_loop_metrics.py
+  s_f0d49f6a83d115::t_d1e7e01881c8a2 68-69,109,112-115,117,120,122-127,226-230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7ef172ff72c3af1bd82f74bd5c3ed577bdd84a63",
+  "prompts": {},
+  "sessions": {
+    "s_f0d49f6a83d115": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2268e-4ef5-79f3-aeae-9cf7f64b4f80",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_304c5f2b2739c8": 3,
+    "t_4ff55729a0edac": 3,
+    "t_99ef9f1bc59484": 1,
+    "t_c6b35d68efa784": 3,
+    "t_d1e7e01881c8a2": 3
+  }
+}

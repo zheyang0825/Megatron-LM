@@ -1,0 +1,21 @@
+megatron/core/train_infer_consistency/deepep.py
+  s_40302502f48807::t_da995db4d05a53 500,507-535,560
+tests/unit_tests/test_r3_deterministic_router.py
+  s_40302502f48807::t_54fc5972eb79c8 1-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "50b8dcc260d69cce50245b28865a77458aa9efc7",
+  "prompts": {},
+  "sessions": {
+    "s_40302502f48807": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bc2e-4456-7ca1-a886-6057e9df73a0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

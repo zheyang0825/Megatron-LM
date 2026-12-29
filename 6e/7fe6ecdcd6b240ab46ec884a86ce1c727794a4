@@ -1,0 +1,55 @@
+megatron/core/transformer/transformer_block.py
+  s_227e5b5cf83ca3::t_02e62cb21bd67a 22-23,374,388-396,557-569,572-578,580-613,617-637,642-649,684,695-696,707-709,728-729,731-738,740,1275
+megatron/core/transformer/decoder_loop_alf.py
+  s_227e5b5cf83ca3::t_95b018e34be536 1-389
+megatron/core/transformer/decoder_loop_metrics.py
+  s_227e5b5cf83ca3::t_c6144309054c35 77-78,145,150,152-153,156,160-161,289,295-297,307
+  s_227e5b5cf83ca3::t_e67b72c108a72c 70-76,79,83,143-144,146-149,151,154-155,157-159,162-173,220-221,278-288,290-294,298-306,308-312
+megatron/core/transformer/transformer_config.py
+  s_227e5b5cf83ca3::t_8cd38f69b016e6 83-98
+megatron/core/transformer/decoder_loop.py
+  s_227e5b5cf83ca3::t_c0b3f7cc6314cd 10-18,191-192,659-690,791,796,801,805-807,816-860,872,876
+megatron/training/training.py
+  s_227e5b5cf83ca3::t_52cedc26655258 625-632
+tests/unit_tests/transformer/test_decoder_loop_plt_cp.py
+  s_227e5b5cf83ca3::t_1b09d54e7ef999 755-913
+tests/unit_tests/dist_checkpointing/test_decoder_loop_conversion.py
+  s_227e5b5cf83ca3::t_b6cd4384e72c52 1595-1794
+megatron/core/transformer/transformer_layer.py
+  s_227e5b5cf83ca3::t_5c7eb73bfe8edb 17-21,718-722,737-738,788-790,903-908,911-915,920-975,1359,1372
+megatron/training/arguments.py
+  s_227e5b5cf83ca3::t_e9a3bbb0523b15 1881-1896
+tests/unit_tests/transformer/test_decoder_loop.py
+  s_227e5b5cf83ca3::t_f1bb3e9d19c99b 1484-1929
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "6e7fe6ecdcd6b240ab46ec884a86ce1c727794a4",
+  "prompts": {},
+  "sessions": {
+    "s_227e5b5cf83ca3": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "6476d4e7-8126-4ecb-ada2-d246a6284489",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "tangxuan.tx <tx554806@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02e62cb21bd67a": 137,
+    "t_1b09d54e7ef999": 137,
+    "t_52cedc26655258": 137,
+    "t_5c7eb73bfe8edb": 137,
+    "t_8cd38f69b016e6": 137,
+    "t_95b018e34be536": 137,
+    "t_b6cd4384e72c52": 137,
+    "t_c0b3f7cc6314cd": 137,
+    "t_c6144309054c35": 137,
+    "t_e67b72c108a72c": 137,
+    "t_e9a3bbb0523b15": 137,
+    "t_f1bb3e9d19c99b": 137,
+    "t_ff193610247411": 136
+  }
+}

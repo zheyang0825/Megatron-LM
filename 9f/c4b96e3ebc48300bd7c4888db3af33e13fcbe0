@@ -1,0 +1,24 @@
+megatron/training/arguments.py
+  s_db9085fa3fcca7::t_35ff2eaf81e24f 628-630,2924-2932
+megatron/training/checkpointing.py
+  s_db9085fa3fcca7::t_35ff2eaf81e24f 2132-2138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "9fc4b96e3ebc48300bd7c4888db3af33e13fcbe0",
+  "prompts": {},
+  "sessions": {
+    "s_db9085fa3fcca7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bad1-bc1b-7473-92c8-4a18d7a4f8a1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_35ff2eaf81e24f": 4
+  }
+}

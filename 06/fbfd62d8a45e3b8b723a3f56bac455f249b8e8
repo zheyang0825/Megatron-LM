@@ -1,0 +1,31 @@
+tests/unit_tests/test_microbatch_local.py
+  s_8d504324b417bd::t_8c69b81319b04c 13,21,705,718,790-821
+  s_8d504324b417bd::t_b07f83323981b7 822-823
+megatron/training/yaml_arguments.py
+  s_8d504324b417bd::t_8c69b81319b04c 433
+megatron/core/transformer/moe/r3_fusion.py
+  s_8d504324b417bd::t_8c69b81319b04c 167
+megatron/core/transformer/moe/moe_utils.py
+  s_8d504324b417bd::t_8c69b81319b04c 868,874
+tests/unit_tests/test_yaml_merge_defaults.py
+  s_8d504324b417bd::t_8c69b81319b04c 28,68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "06fbfd62d8a45e3b8b723a3f56bac455f249b8e8",
+  "prompts": {},
+  "sessions": {
+    "s_8d504324b417bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2505e-7328-7fe2-bab0-cab31aa1c220",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8c69b81319b04c": 43
+  }
+}

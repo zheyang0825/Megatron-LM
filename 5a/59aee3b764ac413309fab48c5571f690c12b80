@@ -1,0 +1,27 @@
+megatron/core/pipeline_parallel/encoder_comm/p2p.py
+  s_54567fc89d60c4::t_69dbd2b3089952 20,495-497,526,636
+megatron/core/pipeline_parallel/schedules.py
+  s_54567fc89d60c4::t_30e48bf0868f0b 692-706,2698,3227-3232,4684-4686,5077-5078,5089,5092-5094,5369-5370
+megatron/core/transformer/multi_token_prediction.py
+  s_54567fc89d60c4::t_27d8e507922073 50,92,96
+tests/unit_tests/test_multi_pp_vision_hooks_cpu.py
+  s_54567fc89d60c4::t_cb00fdb803bd83 96,169,215,223-244
+tests/unit_tests/transformer/test_mtp_vision_cp.py
+  s_54567fc89d60c4::t_68ebfeab4af12d 161,321,323
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5a59aee3b764ac413309fab48c5571f690c12b80",
+  "prompts": {},
+  "sessions": {
+    "s_54567fc89d60c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2baa7-c3da-7870-8c85-d57b9055c874",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  }
+}

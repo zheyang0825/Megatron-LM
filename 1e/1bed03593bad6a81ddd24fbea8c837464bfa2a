@@ -1,0 +1,25 @@
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_340c369abd59c8::t_26e01337250559 1522,1526-1527,1544-1556
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_340c369abd59c8::t_0aa3ca942bf0da 4652-4663
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  s_340c369abd59c8::t_64e8e0d0f2889e 1220,1222,1281-1306
+tests/unit_tests/test_ada_cp_plan.py
+  s_340c369abd59c8::t_0b7e5560a6db61 298-328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1e1bed03593bad6a81ddd24fbea8c837464bfa2a",
+  "prompts": {},
+  "sessions": {
+    "s_340c369abd59c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2829c-122c-7f71-bff9-f8a84fc0a13a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

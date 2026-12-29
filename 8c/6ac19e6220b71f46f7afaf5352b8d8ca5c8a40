@@ -1,0 +1,69 @@
+megatron/core/ssm/cudnn_kda_cp.py
+  s_30841fc8bd9c5d::t_abf701deb4bab3 62,254,257,380,393-399,454,458-464,530,540,568,588-594,645,663-669,687,704,743,765,820
+  s_cf3876b3895769::t_7bdfa5739fa30b 573-575
+megatron/core/ssm/kda.py
+  s_cf3876b3895769::t_6b1bbe369fb2ac 899,901-902
+  s_cf3876b3895769::t_b32454523a8ca1 1434-1436,1482-1484,1520,1535
+  s_cf3876b3895769::t_f11be7a3819f0d 900
+tests/unit_tests/ssm/test_cudnn_kda_cp_boundaries.py
+  s_cf3876b3895769::t_dea2738c48e51b 575-577,588-592,603-607,616-618,679-680,682-683,693-837
+  s_30841fc8bd9c5d::t_acffb34e3c74ea 572-574,578-587,593-602,608-615,619-678,681,684-692
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8c6ac19e6220b71f46f7afaf5352b8d8ca5c8a40",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    },
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    },
+    "h_7615000277fe62": {
+      "author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    },
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    },
+    "h_e08869d2f317ec": {
+      "author": "泽艎 <zhenghuihuang.zhh@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_30841fc8bd9c5d": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "452e91d0-54de-4984-9bc2-6b11d8c831fc",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    },
+    "s_cf3876b3895769": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "11ebf72c-31d0-421e-8ffc-308eefa3e8dd",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_6b1bbe369fb2ac": 5,
+    "t_7bdfa5739fa30b": 5,
+    "t_8ea1d76b65dc26": 6,
+    "t_b32454523a8ca1": 5,
+    "t_dea2738c48e51b": 5,
+    "t_f11be7a3819f0d": 6
+  }
+}

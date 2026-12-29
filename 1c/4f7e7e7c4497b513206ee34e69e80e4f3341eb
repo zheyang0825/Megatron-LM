@@ -1,0 +1,51 @@
+megatron/core/optimizer/optimizer_config.py
+  s_34e83721e7d9c7::t_61120936671d7d 291-294
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_34e83721e7d9c7::t_bd83e5b450bad9 500-511,524-525,527
+  s_34e83721e7d9c7::t_e50c1f68295a52 40-74,143-146
+  s_34e83721e7d9c7::t_0bf322d8d9d015 147-149
+  s_34e83721e7d9c7::t_5227511f2ef363 512-514,521-523
+  s_34e83721e7d9c7::t_024b38f8287408 526
+  s_34e83721e7d9c7::t_1d05565d6d0b82 528
+megatron/training/training.py
+  s_34e83721e7d9c7::t_1fc9cddf0e39da 2313-2320
+tests/unit_tests/distributed/test_layerwise_expert_reduce_scatter.py
+  s_34e83721e7d9c7::t_949ac194d3dced 165
+  s_34e83721e7d9c7::t_6b185827747fb6 59-60,64,146-164
+megatron/core/distributed/layerwise_param_sync.py
+  s_34e83721e7d9c7::t_5f8bf53303d8d9 1-4,11-13,15-27,29-33,44-46,48-53,55-59,65-67,69-70,72,75-81,84-88,90,96-100,103-106,109-112,117-118,121,126,129-131,140-141,169-185,188-190,192-193,195-199,202-205,208-210,221-222,226,233-237,239-251,255,259-264,266-275,278-281,283-291,293-296,300-305,307-320,322-323,329-332,334-347
+  s_34e83721e7d9c7::t_9c618c3806a125 5-10,37-40,43,63-64,89,91-95,113,119,148-164,166-168,186-187,211,223-225,227-232,238,254,256-257,276-277,292,299,306,324-328,333
+  s_34e83721e7d9c7::t_a778ac967b253e 82-83,122-125,127-128,145,165,191,194,258,297-298
+  s_34e83721e7d9c7::t_2a894398d2bf71 14,28,34-36,41-42,47,54,68,71,73-74,107-108,114-116,120,142-144,206-207,212-218,252-253,265,282,321
+  s_34e83721e7d9c7::t_dcae23b0da538c 132-139,146-147
+  s_34e83721e7d9c7::t_13657d9c01b263 60-62,200-201,219-220
+  s_34e83721e7d9c7::t_4f8544566d8e3c 101-102
+  s_34e83721e7d9c7::t_8e097c678fa5d3 348-350
+tests/unit_tests/distributed/test_layerwise_param_sync.py
+  s_34e83721e7d9c7::t_f39d67645a7935 1-60,63-135,139,141-191,193-326
+  s_34e83721e7d9c7::t_061026e6b34fe3 61-62,136-138,140,192
+megatron/training/arguments.py
+  s_34e83721e7d9c7::t_175c73e98deb26 864-870,873-878,3753-3759
+megatron/training/checkpointing.py
+  s_34e83721e7d9c7::t_0c9b5b0cad7591 2698-2703
+megatron/core/distributed/distributed_data_parallel_config.py
+  s_34e83721e7d9c7::t_015708e1e9c3d2 105-111,190-195
+megatron/core/distributed/param_and_grad_buffer.py
+  s_34e83721e7d9c7::t_f779e49c1575c2 308-310,477-484,1392-1402
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1c4f7e7e7c4497b513206ee34e69e80e4f3341eb",
+  "prompts": {},
+  "sessions": {
+    "s_34e83721e7d9c7": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a279ac-487f-721a-b23c-a81fb7223c9d",
+        "model": "claude-opus-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

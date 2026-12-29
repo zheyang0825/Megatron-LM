@@ -1,0 +1,51 @@
+megatron/training/moe_timing.py
+  s_0db0d4655d3b9f::t_e901a69ea8cd19 1,11-12,20,29-46,101-134,139,156-157,159,164-173
+  s_0db0d4655d3b9f::t_8e3c37ab9ea771 2-10,13-19,21-28,47-100,135-138,140-155,158,160-163
+megatron/core/transformer/moe/moe_utils.py
+  s_0db0d4655d3b9f::t_8e3c37ab9ea771 1296-1300
+megatron/training/arguments.py
+  s_0db0d4655d3b9f::t_8e3c37ab9ea771 4267,4269
+  s_0db0d4655d3b9f::t_e901a69ea8cd19 4268
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_0db0d4655d3b9f::t_e901a69ea8cd19 504-507
+megatron/core/transformer/transformer_config.py
+  s_0db0d4655d3b9f::t_8e3c37ab9ea771 1572,1574,2272-2290
+  s_0db0d4655d3b9f::t_e901a69ea8cd19 1573
+megatron/core/pipeline_parallel/schedules.py
+  s_0db0d4655d3b9f::t_8e3c37ab9ea771 83-98,1653-1656,2048
+megatron/training/yaml_arguments.py
+  s_0db0d4655d3b9f::t_8e3c37ab9ea771 408
+tests/unit_tests/transformer/moe/test_moe_timing.py
+  s_0db0d4655d3b9f::t_53e868bd0af240 33,170-188,209-216,218-229,253-254
+  s_0db0d4655d3b9f::t_8e3c37ab9ea771 1-32,34-169,189-208,217,230-252
+docs/moe_fused_timing.md
+  s_0db0d4655d3b9f::t_1abb371d6f2dee 1,28-44,72
+  s_0db0d4655d3b9f::t_8e3c37ab9ea771 2-27,45-71,73-87
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_0db0d4655d3b9f::t_8e3c37ab9ea771 1194,1569-1573,1873-1874
+megatron/core/transformer/moe/moe_layer.py
+  s_0db0d4655d3b9f::t_8e3c37ab9ea771 1502-1506,1584-1585,1633-1634
+  s_0db0d4655d3b9f::t_e901a69ea8cd19 1635-1638
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "8a006cde08e2b7f07d38bc2f578b94cd98fc35eb",
+  "prompts": {},
+  "sessions": {
+    "s_0db0d4655d3b9f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25de3-d1f4-7af2-9516-8e65c3f35850",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ningyi <wangrao.wang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1abb371d6f2dee": 200,
+    "t_53e868bd0af240": 200,
+    "t_8e3c37ab9ea771": 200,
+    "t_e901a69ea8cd19": 200
+  }
+}

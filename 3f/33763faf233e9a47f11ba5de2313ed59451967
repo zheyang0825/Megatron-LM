@@ -1,0 +1,21 @@
+tests/unit_tests/fusions/test_mla_yarn_rope_apply.py
+  s_87327d032b5848::t_6b5e299c346893 45-71
+megatron/core/fusions/fused_mla_yarn_rope_apply.py
+  s_87327d032b5848::t_0ac2b1b4d1eb8e 68-69,85,172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3f33763faf233e9a47f11ba5de2313ed59451967",
+  "prompts": {},
+  "sessions": {
+    "s_87327d032b5848": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282b3-bb8d-7a23-ab73-186e881a6cb3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

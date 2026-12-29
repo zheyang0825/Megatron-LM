@@ -1,0 +1,22 @@
+megatron/training/arguments.py
+  s_eebdd8ec04ee92::t_70d130412e25a8 4507
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "cd7052ea10804863e85cd4fa54966a0667b71b2b",
+  "prompts": {},
+  "sessions": {
+    "s_eebdd8ec04ee92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b5a8-f865-75a3-a64a-4fb2ab41700d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "梨茄 <hermit.ljy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_70d130412e25a8": 16
+  }
+}

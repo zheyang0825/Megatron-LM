@@ -1,0 +1,97 @@
+tests/unit_tests/test_mxfp8_weight_2d_init.py
+  s_416879418d52d2::t_35bc93e4e9ee8d 79-89,374
+megatron/core/distributed/distributed_data_parallel.py
+  s_416879418d52d2::t_195a8bb7276520 974-984
+megatron/core/optimizer/optimizer.py
+  s_416879418d52d2::t_9a1625c25bd83d 104
+  s_416879418d52d2::t_c8afce5db0f94d 232-254,1610
+  s_416879418d52d2::t_9fa46e2b139b57 1606-1609
+  s_416879418d52d2::t_ca34bc5b07986b 122-124
+  s_416879418d52d2::t_c7cfeed0ae87d9 1313,1315-1318
+megatron/core/distributed/distributed_data_parallel_config.py
+  s_416879418d52d2::t_cec513c0f68e27 149-150
+  s_416879418d52d2::t_ca34bc5b07986b 195-196
+megatron/training/arguments.py
+  s_416879418d52d2::t_ca34bc5b07986b 584-585,590,596-598
+  s_416879418d52d2::t_cec513c0f68e27 582-583,586-589,591-595
+megatron/core/optimizer/optimizer_config.py
+  s_416879418d52d2::t_cec513c0f68e27 344-349
+  s_416879418d52d2::t_ca34bc5b07986b 342-343,350-353
+megatron/core/distributed/param_and_grad_buffer.py
+  s_416879418d52d2::t_9c473f38f11d81 181,252-255,260-261,276-277,280-289,296-300,308,311-319,398-399,401,916-921,1513-1514,1516-1519,1521-1526,1744
+  s_416879418d52d2::t_a34885aeeb2641 263,268-269,272-275
+  s_416879418d52d2::t_9fa46e2b139b57 259,264-265,270-271,278,290
+  s_416879418d52d2::t_c7cfeed0ae87d9 309-310,1515,1520,1734-1735,1743
+  s_416879418d52d2::t_32e0dd43cb2997 302-304,306-307,393,400,561,572,943
+  s_416879418d52d2::t_1768ca5a28e675 305,578-579,942,944
+  s_416879418d52d2::t_9a1625c25bd83d 256-258,267,301
+  s_416879418d52d2::t_e5465ff23b4ca0 262,279,395-397
+  s_416879418d52d2::t_49e70ceb35c869 266,291-295
+megatron/core/optimizer/distrib_optimizer.py
+  s_416879418d52d2::t_c8afce5db0f94d 2618
+  s_416879418d52d2::t_088258d0cc9d15 52-57,410,430,432,434-435,665,2260-2264,2316-2317
+  s_416879418d52d2::t_a34885aeeb2641 431,433,666-669,2274-2276
+  s_416879418d52d2::t_195a8bb7276520 2600-2609
+  s_416879418d52d2::t_9fa46e2b139b57 637-638,645,2373
+  s_416879418d52d2::t_c7cfeed0ae87d9 2289,2342,2372,2374-2375
+  s_416879418d52d2::t_e5465ff23b4ca0 44-49,670,2271-2273
+  s_416879418d52d2::t_32e0dd43cb2997 2335-2341,2617,2619
+  s_416879418d52d2::t_1768ca5a28e675 406-407,2300
+  s_416879418d52d2::t_192676336500fd 671,2301
+megatron/training/checkpointing.py
+  s_416879418d52d2::t_32e0dd43cb2997 571,573,575-583,2330-2331,3155-3161
+  s_416879418d52d2::t_c8afce5db0f94d 572,574
+tests/unit_tests/distributed/test_mxfp8_weight_2d_distrib_optimizer.py
+  s_416879418d52d2::t_7023a1b2ea4d48 140,158-169
+  s_416879418d52d2::t_e5465ff23b4ca0 122
+  s_416879418d52d2::t_cec513c0f68e27 1
+  s_416879418d52d2::t_666b74aa388063 78-82,84-110
+  s_416879418d52d2::t_de062c09fb921e 2-9,11-21,23-69,76-77,111-121,123-128,135-139,141-145,149-157,170-179,181-189
+  s_416879418d52d2::t_50ec1513018e42 10,22,70-75
+  s_416879418d52d2::t_9fa46e2b139b57 83,129-134,146-148,180
+tests/unit_tests/test_mxfp8_weight_2d_checkpoint_load.py
+  s_416879418d52d2::t_2d9c2c44e18245 77,82-83,86-87
+  s_416879418d52d2::t_de062c09fb921e 76,78-81,84-85
+tests/unit_tests/distributed/test_mxfp8_weight_2d_grad_buffer_cuda.py
+  s_416879418d52d2::t_49e70ceb35c869 283-284,307-309
+  s_416879418d52d2::t_884e12435c036b 1,167-232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "00b49943e274d41cd2f4aa1c8fb231b5551b1528",
+  "prompts": {},
+  "sessions": {
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_088258d0cc9d15": 104,
+    "t_1768ca5a28e675": 104,
+    "t_195a8bb7276520": 104,
+    "t_32e0dd43cb2997": 104,
+    "t_35bc93e4e9ee8d": 104,
+    "t_49e70ceb35c869": 104,
+    "t_50ec1513018e42": 104,
+    "t_666b74aa388063": 104,
+    "t_7023a1b2ea4d48": 104,
+    "t_884e12435c036b": 104,
+    "t_9a1625c25bd83d": 104,
+    "t_9c473f38f11d81": 104,
+    "t_9fa46e2b139b57": 104,
+    "t_a34885aeeb2641": 104,
+    "t_c7cfeed0ae87d9": 104,
+    "t_c8afce5db0f94d": 104,
+    "t_ca34bc5b07986b": 104,
+    "t_cec513c0f68e27": 104,
+    "t_de062c09fb921e": 104,
+    "t_e5465ff23b4ca0": 104,
+    "t_fb3d352964bb7e": 104
+  }
+}

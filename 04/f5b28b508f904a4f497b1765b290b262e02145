@@ -1,0 +1,22 @@
+tests/unit_tests/transformer/moe/test_planner_benchmark.py
+  h_2de9348b9ff0be 1-95
+tools/lingep_eval/.gitignore
+  h_2de9348b9ff0be 1-2
+tools/lingep_eval/benchmark_planners.py
+  h_2de9348b9ff0be 1-463
+tools/lingep_eval/csrc/lingep_greedy_auto_host.cpp
+  h_2de9348b9ff0be 1-318
+tools/lingep_eval/greedy_auto_bridge.py
+  h_2de9348b9ff0be 1-272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "04f5b28b508f904a4f497b1765b290b262e02145",
+  "prompts": {},
+  "humans": {
+    "h_2de9348b9ff0be": {
+      "author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+tests/unit_tests/transformer/moe/lingep/test_mxfp8_owner_compute.py
+  s_cb3aadc5a7d0ac::t_16310d134b90a9 220,222-223,228-229
+  s_cb3aadc5a7d0ac::t_30a58bb6d1f7a8 211-219,221,224-227,230-252
+tests/unit_tests/transformer/moe/test_lingep_arena_transport.py
+  s_cb3aadc5a7d0ac::t_16310d134b90a9 377-389
+  s_cb3aadc5a7d0ac::t_00af5c3d3336f3 395-396,398-400,403-405,407-430
+  s_cb3aadc5a7d0ac::t_b0edc4ab2c2c61 394,397
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_cb3aadc5a7d0ac::t_72880cc0d55dee 174-175,177-178,445-449,451,455
+  s_cb3aadc5a7d0ac::t_106ee6487512f5 173,176,182-183
+megatron/core/transformer/moe/lingep/training.py
+  s_cb3aadc5a7d0ac::t_16310d134b90a9 807-823,1227-1230
+  s_cb3aadc5a7d0ac::t_a2c69c5adbee2a 1054-1055
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_cb3aadc5a7d0ac::t_00af5c3d3336f3 407-408,415,417-418,422-432,441,444-445,452
+  s_cb3aadc5a7d0ac::t_049add1ec532a7 403-406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "cd88231ad77ffb6fcc37a8b83270800fcd07c6a7",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00af5c3d3336f3": 54,
+    "t_106ee6487512f5": 54,
+    "t_16310d134b90a9": 54,
+    "t_30a58bb6d1f7a8": 54,
+    "t_72880cc0d55dee": 54,
+    "t_a2c69c5adbee2a": 54
+  }
+}

@@ -1,0 +1,70 @@
+megatron/core/transformer/transformer_config.py
+  s_33bf0fe09eec87::t_c0336148afd84e 504-509
+  s_33bf0fe09eec87::t_a32bb498b69a51 504,506-507
+tests/unit_tests/transformer/moe/test_fused_mxfp8_dispatch_quantize.py
+  s_33bf0fe09eec87::t_56a30d368181ad 1-174
+  s_33bf0fe09eec87::t_2dcdda1ac6d905 116-117
+  s_33bf0fe09eec87::t_87a1eb8edee35a 2-3,13-23,34-37,40-43,51,71-73,77,103-104,110-111,118-126,144-152
+  s_33bf0fe09eec87::t_00f3d8581c6350 132-133,139-143,154-156,159-164
+  s_33bf0fe09eec87::t_d6378a501e02df 1,4-12,24-33,38-39,44-50,52-70,74-76,78-102,105-109,112-115,127-131,134-138,153,157-158,165-174
+tests/unit_tests/transformer/moe/_fp8_wire_cpu.py
+  s_33bf0fe09eec87::t_79580b568c9e86 1-129
+megatron/core/transformer/moe/experts.py
+  s_33bf0fe09eec87::t_c0336148afd84e 75,1952-1957,1959-1961,2640-2658,2660-2663,2669,2674
+  s_33bf0fe09eec87::t_4466ff6acf098f 1933-1944,2009,2011-2013,2253-2255,2572,2683-2684,2689-2692
+  s_33bf0fe09eec87::t_79580b568c9e86 2595,2599,2932
+  s_33bf0fe09eec87::t_c28ba82682f9e3 2737,2850
+  s_33bf0fe09eec87::t_b6399e5fe8b1f5 75,1933-1944,1952-1954,1956-1957,1960-1961,2011-2013
+  s_33bf0fe09eec87::t_188290d420cbbf 1959
+  s_33bf0fe09eec87::t_54b1b2eee013df 2572,2640-2649,2660-2663,2669,2674,2683-2684,2689-2692
+  s_33bf0fe09eec87::t_b0e2595047c9a9 2010
+  s_33bf0fe09eec87::t_22c35ec5e77343 2009,2253-2255,2599,2932
+megatron/core/transformer/moe/fused_mxfp8.py
+  s_33bf0fe09eec87::t_4466ff6acf098f 2,56-116,193-217
+  s_33bf0fe09eec87::t_59a4bd1b1b4d62 218
+  s_33bf0fe09eec87::t_a7310bcf4921b0 2,56-69,92,195-197,204,215-216
+  s_33bf0fe09eec87::t_5eb2329e4cb481 70-91,93-116,193-194,198-203,205-214,217
+  s_33bf0fe09eec87::t_9e7bb8c95b2369 218
+megatron/training/yaml_arguments.py
+  s_33bf0fe09eec87::t_c0336148afd84e 421-422
+megatron/core/transformer/moe/fused_a2a.py
+  s_33bf0fe09eec87::t_c0336148afd84e 494-497
+megatron/core/transformer/moe/moe_layer.py
+  s_33bf0fe09eec87::t_c0336148afd84e 911-912
+megatron/training/arguments.py
+  s_33bf0fe09eec87::t_c0336148afd84e 3508-3509
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_33bf0fe09eec87::t_070330221b421a 791-794,899
+  s_33bf0fe09eec87::t_c0336148afd84e 29,406,413-414,421-429,795-803,863-866,868-870,901-904,907,958-960,1105-1115,1121-1125,1135-1138,1151-1153,1167-1169,1171,1180-1185,1198,1200,1206-1207,1222-1226,1246,1249,1251,1267-1268
+  s_33bf0fe09eec87::t_85e469495b4cac 1105-1106,1109-1112,1114,1121,1135-1138,1246,1267
+  s_33bf0fe09eec87::t_c95cb3bac289c8 863-866,1107
+  s_33bf0fe09eec87::t_a6444e6ecf7687 406,413-414,421-423,424-425,429
+  s_33bf0fe09eec87::t_f62ad5a3a64391 796-801,868-870,901,904,907
+  s_33bf0fe09eec87::t_602f8ff6c3b6ce 958-960
+  s_33bf0fe09eec87::t_22c35ec5e77343 795
+tests/unit_tests/transformer/moe/test_mxfp8_backward_wire_operands.py
+  s_33bf0fe09eec87::t_56a30d368181ad 1-8,10-12,14-15,17-41,43-65,68-82,84-129
+  s_33bf0fe09eec87::t_c28ba82682f9e3 83
+  s_33bf0fe09eec87::t_070330221b421a 13,16,42,66-67
+  s_33bf0fe09eec87::t_79580b568c9e86 9
+  s_33bf0fe09eec87::t_1339055dc314e3 125
+  s_33bf0fe09eec87::t_0c982e82cc9d08 1-8,10-12,18-41,43-54,55,57-62,64-65,68-69,75-76,84-124,126-129
+  s_33bf0fe09eec87::t_156c2d1bd4fe62 14-15,17,70-74,77-82
+  s_33bf0fe09eec87::t_135aa0cf8da5d3 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5536261fdcb4e15547c5fa615cc72033108fc737",
+  "prompts": {},
+  "sessions": {
+    "s_33bf0fe09eec87": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2545c-2508-7461-9e19-8b8e4dea3ab3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

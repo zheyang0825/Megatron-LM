@@ -1,0 +1,23 @@
+megatron/core/transformer/moe/moe_scheduler.py
+  s_cb3aadc5a7d0ac::t_e6af370242a48b 411-415
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_cb3aadc5a7d0ac::t_482205bb03cf89 286-287,317,333
+tests/unit_tests/transformer/moe/test_moe_scheduler.py
+  s_cb3aadc5a7d0ac::t_e539863c02d6b2 500,502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "90aa0cec8955ed01acfa45ff17a986716d9bde95",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+megatron/core/extensions/sparse_attention/csrc/fast_topk_v2.cu
+  s_1bf77e7776a44a::t_dae7a6acf7af9a 1728,2033-2034,2036
+  s_1bf77e7776a44a::t_01902e03553ab5 58,2035
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_1bf77e7776a44a::t_7c9221ecad6dc8 14,293-312,314-315,318-324,332-338,340-341,350,370
+  s_1bf77e7776a44a::t_01902e03553ab5 5,313,316-317,325-331,523-526,540
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_1bf77e7776a44a::t_01902e03553ab5 459-474,476-483
+  s_1bf77e7776a44a::t_f10c3512449607 14,16,393-397,399,405-441
+  s_1bf77e7776a44a::t_070e751e23c376 475
+  s_1bf77e7776a44a::t_feb8b7641b750a 484-521
+  s_1bf77e7776a44a::t_05f4cdebeef645 442-443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c1eabeeb2f7caf8596c34717fa05e2943d5e1a64",
+  "prompts": {},
+  "sessions": {
+    "s_1bf77e7776a44a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb35-34c1-7392-9224-54ac35d3afbf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01902e03553ab5": 17,
+    "t_070e751e23c376": 17,
+    "t_7c9221ecad6dc8": 17,
+    "t_dae7a6acf7af9a": 17,
+    "t_f10c3512449607": 17,
+    "t_feb8b7641b750a": 17
+  }
+}

@@ -1,0 +1,46 @@
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_b195687a00f371::t_e16a8bc7a7365d 190
+  s_b195687a00f371::t_635d3ba58bf5a8 728-732,734-735
+  s_b195687a00f371::t_a8e91af1cfb195 203,215,230,236,238,726,733,736,766,775-780,782-803,810-818,1733,1747,1761,1773,1798,1832,1881,1899,1912,1929,1946,1970,2016
+tests/unit_tests/test_ada_cp_plan.py
+  s_b195687a00f371::t_c6d8427e051428 1660
+  s_b195687a00f371::t_7c95d96b566896 1719,1725
+  s_b195687a00f371::t_25601a0607d28c 1206-1208,1232,1244,1257,1267,1276,1633-1659,1661-1718,1720-1724,1726-1767
+megatron/core/models/gpt/gpt_model.py
+  s_b195687a00f371::t_857336ae2883fa 2193
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_b195687a00f371::t_2c173addf42bdf 363
+megatron/training/arguments.py
+  s_b195687a00f371::t_53143301fc27f4 4780-4785
+megatron/core/transformer/transformer_config.py
+  s_b195687a00f371::t_8683e407d9219e 741-751,4459-4466
+  s_b195687a00f371::t_1d21fc507af0e2 4467
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "df31cce4949aeea0e0652ac32f3c524c31d271d1",
+  "prompts": {},
+  "sessions": {
+    "s_b195687a00f371": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47ef2ed2-7d1e-4079-80ef-1644f5f850de",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_25601a0607d28c": 72,
+    "t_2c173addf42bdf": 72,
+    "t_53143301fc27f4": 72,
+    "t_635d3ba58bf5a8": 72,
+    "t_7c95d96b566896": 72,
+    "t_857336ae2883fa": 72,
+    "t_8683e407d9219e": 72,
+    "t_a8e91af1cfb195": 72,
+    "t_c6d8427e051428": 72,
+    "t_e16a8bc7a7365d": 72
+  }
+}

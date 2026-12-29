@@ -1,0 +1,29 @@
+tests/unit_tests/transformer/moe/test_routers.py
+  s_77b356885e134c::t_b4e1b2267df2f1 760,778-779
+megatron/core/transformer/moe/router.py
+  s_77b356885e134c::t_5ed8a49bb030a6 88,90,93-94,97,1617-1619
+tests/unit_tests/transformer/moe/test_deepep_compact_metadata.py
+  s_77b356885e134c::t_b4e1b2267df2f1 177-178,182-184,186-187,204-218
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_77b356885e134c::t_b4e1b2267df2f1 730-731
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "02711fca576fe503cea19b04a0d0da30ee844e19",
+  "prompts": {},
+  "sessions": {
+    "s_77b356885e134c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bd21-967c-7481-b9a4-55c2da4137f4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5ed8a49bb030a6": 1,
+    "t_b4e1b2267df2f1": 1
+  }
+}

@@ -1,0 +1,14 @@
+megatron/core/transformer/moe/lingep/training.py
+  h_21bd0f8a8baf52 701-719
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "173edb5953d063ccbecea3ab9c87925e07249272",
+  "prompts": {},
+  "humans": {
+    "h_21bd0f8a8baf52": {
+      "author": "Longxmas <1185267696@qq.com>"
+    }
+  }
+}

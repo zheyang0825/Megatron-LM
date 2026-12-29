@@ -1,0 +1,55 @@
+megatron/core/transformer/transformer_config.py
+  s_28122d09281cfb::t_4c7f3cf2700b30 723-731,2662-2663
+megatron/core/extensions/sparse_attention/ling_csa_ntp_kernels.py
+  s_28122d09281cfb::t_2d357dc7872e88 1,14-68
+  s_28122d09281cfb::t_4467583c29f6d8 69-70
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_28122d09281cfb::t_34a1907bc1ccb3 268
+  s_28122d09281cfb::t_5448b0c5f9524a 230
+megatron/core/extensions/sparse_attention/dsa_kernels.py
+  s_28122d09281cfb::t_4c7f3cf2700b30 21,29,31-35,37
+tests/test_ling_csa_ntp.py
+  s_28122d09281cfb::t_34a1907bc1ccb3 36-44,65-68,110-178
+  s_28122d09281cfb::t_f28d08ce99d7fa 467-511,563-566,568,577,598,600,612-622
+  s_6f8be7c6eb88ae::t_17097f0b274e8f 179-180,623
+megatron/training/arguments.py
+  s_28122d09281cfb::t_5448b0c5f9524a 3240-3245
+megatron/core/extensions/sparse_attention/ling_csa_ntp.py
+  s_28122d09281cfb::t_5448b0c5f9524a 1,4-5,37-86,163
+megatron/core/extensions/transformer_engine.py
+  s_28122d09281cfb::t_4c7f3cf2700b30 1357
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_28122d09281cfb::t_3fca0d68e0d342 218,473,477-489,1148,1274-1275,1488,1509,1531,1754,1782,2317,2447,3037,3164,3189,3211,4385-4386,4869
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "adb02895d9985c2e7900431aedf6f5f245969172",
+  "prompts": {},
+  "sessions": {
+    "s_28122d09281cfb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29714-d019-73c0-b518-9282a805d5c7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    },
+    "s_6f8be7c6eb88ae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29259-f11c-75e2-b908-cb941d539605",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2d357dc7872e88": 2,
+    "t_34a1907bc1ccb3": 2,
+    "t_3fca0d68e0d342": 2,
+    "t_4c7f3cf2700b30": 2,
+    "t_5448b0c5f9524a": 2,
+    "t_f28d08ce99d7fa": 2
+  }
+}

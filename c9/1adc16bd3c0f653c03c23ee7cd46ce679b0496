@@ -1,0 +1,19 @@
+tests/standalone/test_dsa_lookahead_gemm.py
+  s_2b5e08270f5a7f::t_2fd67def80946f 15,34,43,47,58,103,117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c91adc16bd3c0f653c03c23ee7cd46ce679b0496",
+  "prompts": {},
+  "sessions": {
+    "s_2b5e08270f5a7f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28eff-8743-79d2-86d2-7f2baffa697b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  }
+}

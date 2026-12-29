@@ -1,0 +1,24 @@
+tests/unit_tests/test_ada_cp_plan.py
+  s_340c369abd59c8::t_7713b4f2fa0726 870-919
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_340c369abd59c8::t_7713b4f2fa0726 18,703-704,1086-1092,1094-1097,1099-1105,1107,1118-1121,1237,1343-1350,1354-1360,1367,1369,1372,1374,1378,1397-1401,1404,1408,1414-1415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "17f9f452e06a46fbf9f89d5bde51a3a5c8d4d452",
+  "prompts": {},
+  "sessions": {
+    "s_340c369abd59c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2829c-122c-7f71-bff9-f8a84fc0a13a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7713b4f2fa0726": 28
+  }
+}

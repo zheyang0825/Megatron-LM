@@ -1,0 +1,42 @@
+megatron/core/extensions/sparse_attention/ling_csa_ntp.py
+  s_cf18bd8d0d6065::t_be5051b8e083e4 46
+  s_cf18bd8d0d6065::t_887e959f6f2a57 48,57,88
+tests/test_ling_csa_ntp.py
+  s_cf18bd8d0d6065::t_08c7497c66ccb8 318-320,324
+  s_cf18bd8d0d6065::t_42f3d7532979b7 193
+  s_cf18bd8d0d6065::t_1343946295ed84 194-217,219-227,230-235,237-238,241-246,249-250,252-317,321-323,325-339
+  s_cf18bd8d0d6065::t_f3339a6efc8b6b 218
+  s_cf18bd8d0d6065::t_6eaa76468cb267 228-229,236,239-240,247-248,251
+  s_cf18bd8d0d6065::t_1be78bcd2de935 5,144,151,153,160,644-645,661-662
+megatron/core/extensions/sparse_attention/ling_csa_ntp_kernels.py
+  s_cf18bd8d0d6065::t_306444d9950470 16,29,44-45,55,59,61-62,71
+  s_cf18bd8d0d6065::t_3e7b421f7a9b17 63-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "9cc7879009ba2e085da16fb77c37c0e34868f988",
+  "prompts": {},
+  "sessions": {
+    "s_cf18bd8d0d6065": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "a8510f5b-79e1-479d-999d-09635c76ef53",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_08c7497c66ccb8": 9,
+    "t_1343946295ed84": 7,
+    "t_1be78bcd2de935": 7,
+    "t_306444d9950470": 7,
+    "t_3e7b421f7a9b17": 9,
+    "t_42f3d7532979b7": 7,
+    "t_6eaa76468cb267": 7,
+    "t_887e959f6f2a57": 7,
+    "t_be5051b8e083e4": 7,
+    "t_f3339a6efc8b6b": 7
+  }
+}

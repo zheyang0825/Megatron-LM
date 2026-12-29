@@ -1,0 +1,25 @@
+tests/unit_tests/transformer/moe/test_lingep_arena_transport.py
+  s_02ef1864ff4b09::t_6dc7ee0a723264 506-558
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_02ef1864ff4b09::t_0534c8da99492d 685-707
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2e182a9e0a48c8192cff4fb1dd1ad5cdcc0a224a",
+  "prompts": {},
+  "sessions": {
+    "s_02ef1864ff4b09": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "736749eb-0c6f-4ea3-a6b0-812cb0742b22",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0534c8da99492d": 7,
+    "t_6dc7ee0a723264": 7
+  }
+}

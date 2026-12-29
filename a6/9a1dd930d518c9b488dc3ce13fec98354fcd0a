@@ -1,0 +1,24 @@
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_564b6d8ac39f0b::t_68771e6eccb349 2241-2281,2286-2287,2290-2307,2309-2318,2320-2343,2345-2346
+  s_564b6d8ac39f0b::t_2fc56d0f629dcf 2282-2285,2288-2289,2308,2319,2344
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a69a1dd930d518c9b488dc3ce13fec98354fcd0a",
+  "prompts": {},
+  "sessions": {
+    "s_564b6d8ac39f0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b403-c8a7-7df2-9789-9d14af307b26",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2fc56d0f629dcf": 26,
+    "t_68771e6eccb349": 26
+  }
+}

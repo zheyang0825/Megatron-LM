@@ -1,0 +1,34 @@
+megatron/training/yaml_arguments.py
+  s_a634ba6b86c597::t_63dd04a1b6eb09 461
+  s_a634ba6b86c597::t_1f1a2c6daee306 462
+tests/unit_tests/transformer/test_dsa_config.py
+  s_a634ba6b86c597::t_63dd04a1b6eb09 5,43-49,59-68,72
+  s_a634ba6b86c597::t_8b36fd2d872b52 50-58,69-71,73
+  s_a634ba6b86c597::t_e1ce3f69844216 74-75
+megatron/training/arguments.py
+  s_a634ba6b86c597::t_11f6932993690c 3067,3069
+  s_a634ba6b86c597::t_63dd04a1b6eb09 3070-3071
+megatron/core/transformer/transformer_config.py
+  s_a634ba6b86c597::t_11f6932993690c 586-589,2627-2628
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "75e03523b38fba4797cd69cafed0b48341205d48",
+  "prompts": {},
+  "sessions": {
+    "s_a634ba6b86c597": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dd1-7e08-7ef2-8362-ac8f76d7ed15",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11f6932993690c": 1,
+    "t_63dd04a1b6eb09": 1,
+    "t_8b36fd2d872b52": 1
+  }
+}

@@ -1,0 +1,22 @@
+megatron/core/models/common/embeddings/rope_utils.py
+  s_0aaa3698191bb4::t_2a3afb40747810 416
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "42d1233d6cc2cb1ceb0d26990bfd98413df82029",
+  "prompts": {},
+  "sessions": {
+    "s_0aaa3698191bb4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cfd-9e33-72e3-b368-6252bef16d97",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2a3afb40747810": 21
+  }
+}

@@ -1,0 +1,53 @@
+megatron/core/transformer/moe/experts.py
+  s_416879418d52d2::t_fefd3e943a9ea3 999-1003
+tests/unit_tests/test_mxfp8_weight_2d_checkpoint_load.py
+  s_416879418d52d2::t_2d9c2c44e18245 76-98
+megatron/core/distributed/distributed_data_parallel.py
+  s_416879418d52d2::t_7f97542324edae 11,1050-1053
+tests/unit_tests/test_mxfp8_weight_2d_grouped_update.py
+  s_416879418d52d2::t_bf435f1fa8351e 101-104,111,115-116,119-120,123-125,127,138-140,284-309
+  s_416879418d52d2::t_47415f97fc2106 105-110,112-114,117-118,121-122,126,128-137
+  s_416879418d52d2::t_786bfbed53fb05 310-311
+megatron/core/transformer/transformer_config.py
+  s_416879418d52d2::t_bf435f1fa8351e 2998-3000
+  s_416879418d52d2::t_fefd3e943a9ea3 1407-1409
+megatron/core/fp8_utils.py
+  s_416879418d52d2::t_7f97542324edae 198,214,243
+  s_416879418d52d2::t_5e9d0d2547cd31 118-121,199-213,215-218,222-225,262-265,269,271,276-280,287,429-436
+  s_416879418d52d2::t_e4d65d0a1ebc79 437
+megatron/training/arguments.py
+  s_416879418d52d2::t_fefd3e943a9ea3 547-548,1911-1913
+megatron/core/optimizer/optimizer.py
+  s_416879418d52d2::t_7f97542324edae 49-53,851-852
+megatron/training/checkpointing.py
+  s_416879418d52d2::t_7f97542324edae 43,2286-2287,2314-2315,2322-2329,2336-2339
+megatron/training/yaml_arguments.py
+  s_416879418d52d2::t_bf435f1fa8351e 456
+tests/unit_tests/test_mxfp8_weight_2d_init.py
+  s_416879418d52d2::t_6cfb262cfe56a0 234-264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "4d70aedf1b3978c81b17dce8f5ae3c4608f92f84",
+  "prompts": {},
+  "sessions": {
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2d9c2c44e18245": 25,
+    "t_47415f97fc2106": 25,
+    "t_5e9d0d2547cd31": 25,
+    "t_6cfb262cfe56a0": 25,
+    "t_7f97542324edae": 25,
+    "t_bf435f1fa8351e": 25,
+    "t_fefd3e943a9ea3": 25
+  }
+}

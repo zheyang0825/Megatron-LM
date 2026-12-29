@@ -1,0 +1,116 @@
+docs/lingep_paper_archive/experiments/E5_overlap_and_quantization.md
+  s_73f586910823f8::t_751f23556ff5c2 74
+docs/lingep_paper_archive/scripts/run_b200_ling3_v3.sh
+  s_73f586910823f8::t_750d89cc1bb29e 25-29,67,208
+  s_73f586910823f8::t_a1b002b9620e78 186-192
+megatron/core/transformer/moe/routing_profiles.py
+  s_73f586910823f8::t_2603d45b5c31f6 410,413-414,416-420,423
+megatron/core/transformer/moe/lingep/training.py
+  s_73f586910823f8::t_a1b002b9620e78 464-481,493-500
+  s_73f586910823f8::t_1a3dd1b43383d6 181,1606-1607
+tests/unit_tests/transformer/moe/test_lingep_paper_ablations.py
+  s_73f586910823f8::t_2603d45b5c31f6 171-172
+  s_73f586910823f8::t_262be312c9df66 44-46,354-408
+  s_73f586910823f8::t_f0f1943c1bcc6f 12,409-431
+  s_73f586910823f8::t_cea1d8a002b6d7 15
+tests/unit_tests/transformer/moe/test_eplb_scheduler.py
+  s_73f586910823f8::t_262be312c9df66 610-625
+docs/lingep_paper_archive/experiments/E1_end_to_end_main.md
+  s_73f586910823f8::t_751f23556ff5c2 70
+docs/lingep_paper_archive/experiments/E2_planner_comparison.md
+  s_73f586910823f8::t_751f23556ff5c2 96
+tools/lingep_eval/csrc/lingep_pvf_host.cpp
+  s_73f586910823f8::t_d2bb3b2d507816 1-37,46-98,101-109
+  s_73f586910823f8::t_902005c93eac38 99-100
+  s_73f586910823f8::t_f0f1943c1bcc6f 38-45
+megatron/core/transformer/moe/eplb_scheduler.py
+  s_73f586910823f8::t_2603d45b5c31f6 483-484,524-526,528,530,535,537-538
+examples/lingep_paper/check_lingep_runtime.py
+  s_73f586910823f8::t_9d5f0b71de6b12 12-13
+  s_73f586910823f8::t_6f4a454ecb22c1 23-27
+  s_73f586910823f8::t_750d89cc1bb29e 1-11,14-22,28-40
+examples/lingep_paper/launch_pretrain_gpt.sh
+  s_73f586910823f8::t_f0f1943c1bcc6f 138,176,185-187
+  s_73f586910823f8::t_1a3dd1b43383d6 99-119
+  s_73f586910823f8::t_d6c661732c17c3 47
+tools/lingep_eval/pvf_bridge.py
+  s_73f586910823f8::t_f0f1943c1bcc6f 21
+  s_73f586910823f8::t_d2bb3b2d507816 1-5,7-12,15-20,22-110,132-253
+  s_73f586910823f8::t_d6c661732c17c3 6,111-131
+  s_73f586910823f8::t_9d5f0b71de6b12 13-14
+docs/lingep_paper_archive/scripts/exp_e3_arena_param_sweep.py
+  s_73f586910823f8::t_902005c93eac38 780
+  s_73f586910823f8::t_d2bb3b2d507816 6-7,766,773-775,779,1081
+  s_73f586910823f8::t_f0f1943c1bcc6f 39,47
+megatron/core/transformer/moe/router.py
+  s_73f586910823f8::t_2603d45b5c31f6 857-861
+tests/unit_tests/transformer/moe/lingep/test_overlap_options.py
+  s_73f586910823f8::t_262be312c9df66 122-146
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_73f586910823f8::t_a1b002b9620e78 628-634
+megatron/core/transformer/moe/lingep/trace_replay.py
+  s_73f586910823f8::t_2603d45b5c31f6 411-413
+docs/lingep_paper_archive/experiments/E6_scalability_drift_overhead.md
+  s_73f586910823f8::t_751f23556ff5c2 136
+megatron/core/transformer/moe/lingep/overlap.py
+  s_73f586910823f8::t_1a3dd1b43383d6 99-125,174,368,371-372,392
+examples/lingep_paper/README.md
+  s_73f586910823f8::t_751f23556ff5c2 31-62
+megatron/core/pipeline_parallel/schedules.py
+  s_73f586910823f8::t_a1b002b9620e78 1637-1640
+  s_73f586910823f8::t_2603d45b5c31f6 1659-1661,1669-1671
+megatron/core/transformer/moe/lingep/external_planners.py
+  s_73f586910823f8::t_2603d45b5c31f6 1296-1297,1329-1330,1332,1334,1336,1340-1341,1343,1397-1398,1402,1448-1450
+  s_73f586910823f8::t_a1b002b9620e78 1361
+  s_73f586910823f8::t_cea1d8a002b6d7 20
+tools/lingep_eval/benchmark_planners.py
+  s_73f586910823f8::t_902005c93eac38 2,177-180,193-194,204,207-208,246-247,253,294-321,340-343,345,383-398,464-465,484-485,516-517,575,582-583,585-586,588-598,641,646,688-692,698-699,717-720
+  s_73f586910823f8::t_d2bb3b2d507816 5,9,57-58,60,63,258,264-267,269-270,272-273,282,338,348,353,361,363-364,497,499,507,511,529,627,663,669,675,681,715
+  s_73f586910823f8::t_f0f1943c1bcc6f 274-275,578,584,587
+  s_73f586910823f8::t_9d5f0b71de6b12 42-46
+docs/lingep_paper_archive/TODO_optimizations_and_paper_fixes.md
+  s_73f586910823f8::t_751f23556ff5c2 141,148-160
+  s_73f586910823f8::t_7385c52bf0103f 161
+tests/unit_tests/transformer/moe/test_planner_benchmark.py
+  s_73f586910823f8::t_a1b002b9620e78 1,63,69-74,147-160
+  s_73f586910823f8::t_902005c93eac38 31,39,53-56,59-61,64,68,77,79-80
+  s_73f586910823f8::t_d2bb3b2d507816 40,52,58,76,83,91,102,117-119,137,146
+  s_73f586910823f8::t_1f801aab9eec2a 75
+docs/lingep_paper_archive/scripts/run_b200_gpt_v3.sh
+  s_73f586910823f8::t_750d89cc1bb29e 22-26,60,110
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_73f586910823f8::t_1a3dd1b43383d6 533-534,540
+docs/lingep_paper_archive/experiments/E3_arena_vs_slot_storage.md
+  s_73f586910823f8::t_751f23556ff5c2 161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "865eb6550dc327e4d2d7912e7d24561a12066e96",
+  "prompts": {},
+  "sessions": {
+    "s_73f586910823f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ace8-04e2-7a60-996b-e60801cd31fc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1a3dd1b43383d6": 70,
+    "t_2603d45b5c31f6": 70,
+    "t_262be312c9df66": 70,
+    "t_6f4a454ecb22c1": 70,
+    "t_750d89cc1bb29e": 70,
+    "t_751f23556ff5c2": 70,
+    "t_902005c93eac38": 70,
+    "t_9d5f0b71de6b12": 70,
+    "t_a1b002b9620e78": 70,
+    "t_cea1d8a002b6d7": 70,
+    "t_d2bb3b2d507816": 70,
+    "t_d6c661732c17c3": 70,
+    "t_f0f1943c1bcc6f": 70
+  }
+}

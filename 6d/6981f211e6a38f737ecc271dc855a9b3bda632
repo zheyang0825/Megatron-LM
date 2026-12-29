@@ -1,0 +1,30 @@
+docs/moe_rank_gmv.md
+  h_11c2160c4efe2b 149-155,157-167
+megatron/core/pipeline_parallel/schedules.py
+  h_11c2160c4efe2b 1627,1629-1653
+megatron/core/transformer/moe/router.py
+  h_11c2160c4efe2b 324-329,401,796-801,818-838,845,850,852,1589,1787,1909-1915
+megatron/core/transformer/moe/routing_profiles.py
+  h_11c2160c4efe2b 4,7,37-42,44-45,47-60,85-91,94-97,120,165-173,289-302,305-329,331-332,334-341,344-351,360-391,404-406,409-412,415-433,436,447-453,456-461,464-467
+megatron/core/transformer/transformer_config.py
+  h_11c2160c4efe2b 1624-1626,2546,2549,2565-2567
+megatron/training/arguments.py
+  h_11c2160c4efe2b 4295-4296
+megatron/training/global_vars.py
+  h_11c2160c4efe2b 97-98,103-115
+megatron/training/yaml_arguments.py
+  h_11c2160c4efe2b 417
+tests/unit_tests/transformer/moe/test_routing_profiles.py
+  h_11c2160c4efe2b 124,144-147,341,350,367-368,375,378-386,393-394,455-457,462-477,610-672,676-687
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6d6981f211e6a38f737ecc271dc855a9b3bda632",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+tests/unit_tests/extensions/test_dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_b00575a1096638 1418-1423,1762-1766
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "52c7cf9ddc851524cec17c6279a3cfd198c03012",
+  "prompts": {},
+  "sessions": {
+    "s_bea73bf63e0218": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9cf5f495-75ba-4f67-993d-762f7c11c3e9",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2725aa00811239": 43,
+    "t_b00575a1096638": 43
+  }
+}

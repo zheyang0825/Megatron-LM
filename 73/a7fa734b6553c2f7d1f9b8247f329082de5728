@@ -1,0 +1,25 @@
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_bea73bf63e0218::t_b07640d3775f1f 585-590
+megatron/core/extensions/sparse_attention/dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_e791219575f20a 68,72,80,84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "73a7fa734b6553c2f7d1f9b8247f329082de5728",
+  "prompts": {},
+  "sessions": {
+    "s_bea73bf63e0218": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9cf5f495-75ba-4f67-993d-762f7c11c3e9",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b07640d3775f1f": 16,
+    "t_e791219575f20a": 16
+  }
+}

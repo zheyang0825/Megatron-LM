@@ -1,0 +1,26 @@
+tests/unit_tests/fusions/test_fused_ds_loss_function.py
+  s_38c8108d72e2e7::t_70ece57094705b 36-37,47,83,89-93,95-98,105-108,159-169
+  s_38c8108d72e2e7::t_ac9945552d7f5d 170
+megatron/core/fusions/fused_dataset_loss_function.py
+  s_38c8108d72e2e7::t_7230514844570c 53,66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "62903752c5cea9e4b7b9417ac67cf5a59aaa9dae",
+  "prompts": {},
+  "sessions": {
+    "s_38c8108d72e2e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b0ff-fa77-7d32-af29-72bc001e2620",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "梨茄 <hermit.ljy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_70ece57094705b": 26,
+    "t_7230514844570c": 26
+  }
+}

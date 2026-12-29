@@ -1,0 +1,44 @@
+docs/moe_scheduler_lingep.md
+  s_710049919ff4e0::t_40cd0daa0bd00e 56-58
+megatron/core/transformer/moe/lingep/blockwise.py
+  s_710049919ff4e0::t_aa37a3a51ae3f9 84-100,102-138,144-146,151-156,161-174,240-241,278,281,283-284,286-287,289,292,294-295,297-308,492-499,631-632
+  s_710049919ff4e0::t_ba04fe4f3fcf9a 101
+  s_710049919ff4e0::t_7e127055818dcb 141-143,193,222,242,342,362,423,544-545,558-559,579-581
+megatron/core/transformer/moe/lingep/training.py
+  s_710049919ff4e0::t_e46919a86616bb 1725
+  s_710049919ff4e0::t_c544004f780f8e 296,405,1285-1292,1379,1477-1478
+tests/unit_tests/transformer/moe/test_lingep_blockwise_grouped_linear.py
+  s_710049919ff4e0::t_9ef81af1047a82 3,5,253,255-259,261-262,278-279,284-309,337-338,341,345,354-355,358,361,364-368,379-382,384,387,389,391-392,395-396,398-402,407-408,411,415-416,419,422,431-432,434,447,450,454-455,457-460,464-465,470-471,473,476-478,480,482-483,486-505,757-780,782-793,796-797,801-810,812
+  s_710049919ff4e0::t_8bcad13cf8b213 6,8,10-11,16,435-436,444-446,448-449,583-756
+  s_710049919ff4e0::t_a5c2a9bd7420d4 781,794-795
+  s_710049919ff4e0::t_01b62319533d20 798-800,811
+  s_710049919ff4e0::t_f6f19cf68bb832 813-814
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "011a8fc93d21ce1386f2b30a1a27653cd575169c",
+  "prompts": {},
+  "sessions": {
+    "s_710049919ff4e0": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d6a99ea1-0bb7-4daf-a8c2-5306455ec6a3",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01b62319533d20": 78,
+    "t_40cd0daa0bd00e": 77,
+    "t_7e127055818dcb": 77,
+    "t_8bcad13cf8b213": 77,
+    "t_9ef81af1047a82": 78,
+    "t_a5c2a9bd7420d4": 79,
+    "t_aa37a3a51ae3f9": 78,
+    "t_ba04fe4f3fcf9a": 79,
+    "t_c544004f780f8e": 77,
+    "t_e46919a86616bb": 78
+  }
+}

@@ -1,0 +1,27 @@
+docs/moe_scheduler_lingep.md
+  s_d6ae8149504224::t_263b5eca3a73da 78-82
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_d6ae8149504224::t_11f7cf703624b4 84-87,1272-1276,1299-1300
+megatron/core/transformer/transformer_config.py
+  s_d6ae8149504224::t_763d2a5593af62 1830-1833
+tests/unit_tests/transformer/moe/test_lingep_arena_transport.py
+  s_d6ae8149504224::t_714b5ef8ab56dd 104,106-107,111-113,116-129
+tests/unit_tests/transformer/moe/test_lingep_fp4_transport.py
+  s_d6ae8149504224::t_da16b15493409b 140-149,367-466
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "13c2be876a2b8afc71ccf060a8e70465fb3573b1",
+  "prompts": {},
+  "sessions": {
+    "s_d6ae8149504224": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e3-d4f9-75b2-b687-134ac8a35154",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

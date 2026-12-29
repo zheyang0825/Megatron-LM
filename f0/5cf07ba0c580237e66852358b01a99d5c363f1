@@ -1,0 +1,14 @@
+megatron/core/transformer/moe/lingep/training.py
+  h_2de9348b9ff0be 3,381-389,477-478
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f05cf07ba0c580237e66852358b01a99d5c363f1",
+  "prompts": {},
+  "humans": {
+    "h_2de9348b9ff0be": {
+      "author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

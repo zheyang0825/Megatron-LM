@@ -1,0 +1,23 @@
+megatron/core/extensions/transformer_engine.py
+  s_3fb603211b6b60::t_b04cec95eb8fca 1023-1054,1070,1223-1243
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_3fb603211b6b60::t_668e2d63cf0dce 1085-1099,1528
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  s_3fb603211b6b60::t_0e5f452d7995ca 158-196,473-483,506-507,510,537-538,584-591,624-627,644-652
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8a948247b2ea18a9d0c9381ff0c7e0f624011fc4",
+  "prompts": {},
+  "sessions": {
+    "s_3fb603211b6b60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ad67-de0f-7823-9f26-505e4de21171",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

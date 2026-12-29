@@ -1,0 +1,19 @@
+tests/unit_tests/transformer/test_whole_layer_handoff.py
+  s_3e2b8ae973d3da::t_c3121b5051b548 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "82158d09ec890abcac984d06cc1812fd5d8271c2",
+  "prompts": {},
+  "sessions": {
+    "s_3e2b8ae973d3da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cce-3fcb-7b02-9d8e-128ca20d8169",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "博愿 <mengboyuan.mby@antgroup.com>"
+    }
+  }
+}

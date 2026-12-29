@@ -1,0 +1,29 @@
+megatron/core/pipeline_parallel/schedules.py
+  s_9c195783609123::t_ca75d0b201814a 61,63,69-70,73-74,1612,1614,1650,1652,1731,1733
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_9c195783609123::t_b6e45bcb38bad5 1290-1291,1313-1314,1462,1502-1503,1509-1510,1582-1583,1586-1587,1593-1594,1670-1671,1677-1678,1826-1827
+megatron/core/transformer/moe/moe_scheduler.py
+  s_9c195783609123::t_d727b334ad71d4 99-134,441-451,459-479,483-484
+  s_9c195783609123::t_7d777ec0816852 485
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a6eca9d07dbb2a3f1269ab97568503182f70da6b",
+  "prompts": {},
+  "sessions": {
+    "s_9c195783609123": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "fd8112a8-2a2c-4e4f-a54d-f23021d3161a",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_b6e45bcb38bad5": 2,
+    "t_ca75d0b201814a": 2,
+    "t_d727b334ad71d4": 2
+  }
+}

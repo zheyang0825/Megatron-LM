@@ -1,0 +1,26 @@
+megatron/core/distributed/dt_feature_pool.py
+  s_98624195b25d92::t_34d36843bee862 347-364,429-430,433,448,457,462-464
+tests/test_dt_gpu_direct_source_leases.py
+  s_98624195b25d92::t_5e28acf92da3d3 288-313,350,352-353,356-358,369,380-434
+  s_98624195b25d92::t_6092b855f490a6 435-436
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "40cf6513ef50e11eaf2fd89e8123661f8b4e045d",
+  "prompts": {},
+  "sessions": {
+    "s_98624195b25d92": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "db0c70c4-1c8c-4bc8-8fc8-7e9037153ca7",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Longxmas <1185267696@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_34d36843bee862": 135,
+    "t_5e28acf92da3d3": 135
+  }
+}

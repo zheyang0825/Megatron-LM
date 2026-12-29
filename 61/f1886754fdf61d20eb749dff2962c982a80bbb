@@ -1,0 +1,25 @@
+megatron/core/tensor_parallel/checkpoint_manager.py
+  s_0db0d4655d3b9f::t_ab69db45e7d4a2 931-934,936-937
+megatron/core/transformer/transformer_config.py
+  s_0db0d4655d3b9f::t_5837e7e795c7df 1982,1984-1988,1997-2007
+tests/unit_tests/pipeline_parallel/test_noninterleaved_ep_recompute.py
+  s_0db0d4655d3b9f::t_e3534a899c858e 34,48-50,71,83,87-91,132-143,167-181,188-189,197-200,230,257-259,278-304
+tests/unit_tests/tensor_parallel/test_checkpoint_manager.py
+  s_0db0d4655d3b9f::t_8b4f3d0fa47901 1366,1377-1387
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "61f1886754fdf61d20eb749dff2962c982a80bbb",
+  "prompts": {},
+  "sessions": {
+    "s_0db0d4655d3b9f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25de3-d1f4-7af2-9516-8e65c3f35850",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "ningyi <wangrao.wang@antgroup.com>"
+    }
+  }
+}

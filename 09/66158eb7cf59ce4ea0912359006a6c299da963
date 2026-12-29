@@ -1,0 +1,35 @@
+megatron/core/transformer/moe/lingep/training.py
+  s_1d5866a2b541b7::t_c9ab928abc3f59 1181
+  s_b11c3a70af1265::t_feefcfa7fdce92 1719-1724,1730-1733
+  s_b11c3a70af1265::t_d19696f6305c8a 1734
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0966158eb7cf59ce4ea0912359006a6c299da963",
+  "prompts": {},
+  "sessions": {
+    "s_1d5866a2b541b7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d48c2628-693b-441b-9bcf-1898da676a47",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_b11c3a70af1265": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "57582a05-ade9-49eb-a5ae-952206d83691",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_486a46df144cd8": 6,
+    "t_acb4a91420a5ae": 6,
+    "t_c9ab928abc3f59": 6,
+    "t_feefcfa7fdce92": 112
+  }
+}

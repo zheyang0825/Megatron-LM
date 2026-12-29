@@ -1,0 +1,33 @@
+megatron/training/checkpointing.py
+  s_a70aa2032086bd::t_1a9959cefde3e1 25,687-689,703
+tests/unit_tests/test_layer_wise_optimizer.py
+  s_a70aa2032086bd::t_1a9959cefde3e1 397-437
+megatron/core/dist_checkpointing/save_groups.py
+  s_a70aa2032086bd::t_1a9959cefde3e1 1-100
+tests/unit_tests/dist_checkpointing/test_fast_save.py
+  s_a70aa2032086bd::t_1a9959cefde3e1 3,12,155-212
+megatron/training/arguments.py
+  s_a70aa2032086bd::t_1a9959cefde3e1 1333-1336,3438-3441
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_a70aa2032086bd::t_1a9959cefde3e1 23,523-528,569-572,584-595,599-613
+  s_a70aa2032086bd::t_c043a68ce00e3f 614
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1300fd8d2b8c0157f26d6a4e14931d0c0c01be47",
+  "prompts": {},
+  "sessions": {
+    "s_a70aa2032086bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a01961-37e1-7820-ac03-077b5256aa71",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "linying <linying.zcy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1a9959cefde3e1": 482
+  }
+}

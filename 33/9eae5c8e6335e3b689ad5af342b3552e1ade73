@@ -1,0 +1,53 @@
+tests/unit_tests/transformer/moe/test_lingep_arena_transport.py
+  s_d7de0af3a0ca50::t_cc62c05b181ff4 36-37,364-365,375,377,379,381,504,511-512,524-526,531,533-534
+tests/unit_tests/transformer/moe/test_lingep_pull_to_source.py
+  s_d7de0af3a0ca50::t_de436889e159fb 129,179,249
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_d7de0af3a0ca50::t_6b16cb7145adb0 144,151,192-193,254-267,347-349,351-352,355-356,359-361,589-590,592-593,595-596,2004,2034,2069,2071
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_d7de0af3a0ca50::t_54ed600b198f63 149,151,229,620,643
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_d7de0af3a0ca50::t_3ee88e6cfa20d0 73-81,136,138-139,629,724,849,855,874-878
+megatron/training/arguments.py
+  s_d7de0af3a0ca50::t_0ce6081e746e07 4372-4374,4377,4389-4390
+docs/moe_scheduler_lingep.md
+  s_d7de0af3a0ca50::t_f7a48b8431242b 18,37,39-40,44,116,159-161
+megatron/core/transformer/moe/lingep/overlap.py
+  s_d7de0af3a0ca50::t_35fac438ba835e 116,181,199,225,239
+megatron/core/transformer/transformer_config.py
+  s_d7de0af3a0ca50::t_30ab317ae51aa5 1765-1766,1772,1786-1787
+megatron/core/transformer/moe/README.md
+  s_d7de0af3a0ca50::t_0052191053f444 208
+megatron/core/transformer/moe/lingep/training.py
+  s_d7de0af3a0ca50::t_3bf832fe816bc3 40,59,236,342,374,477,1128,1138-1139,1144,1312,1338,1457,1509
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "339eae5c8e6335e3b689ad5af342b3552e1ade73",
+  "prompts": {},
+  "sessions": {
+    "s_d7de0af3a0ca50": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "1ece7477-c224-4ae1-8a25-739e617d43e3",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0052191053f444": 14,
+    "t_0ce6081e746e07": 14,
+    "t_30ab317ae51aa5": 14,
+    "t_35fac438ba835e": 14,
+    "t_3bf832fe816bc3": 14,
+    "t_3ee88e6cfa20d0": 14,
+    "t_54ed600b198f63": 14,
+    "t_6b16cb7145adb0": 14,
+    "t_cc62c05b181ff4": 14,
+    "t_de436889e159fb": 14,
+    "t_f3a80c0fb69f58": 14,
+    "t_f7a48b8431242b": 14
+  }
+}

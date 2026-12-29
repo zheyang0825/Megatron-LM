@@ -1,0 +1,22 @@
+megatron/training/arguments.py
+  s_2d99e329f4fa63::t_d7cb164ce8601d 1242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "63ab419b786d68e12831959ee661807dd98d8b16",
+  "prompts": {},
+  "sessions": {
+    "s_2d99e329f4fa63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25669-a1bc-7263-9d82-1c280e503542",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "博愿 <mengboyuan.mby@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d7cb164ce8601d": 7
+  }
+}

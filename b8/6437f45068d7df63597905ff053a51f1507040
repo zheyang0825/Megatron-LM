@@ -1,0 +1,36 @@
+tests/unit_tests/transformer/moe/test_moe_layer.py
+  s_23d43044621f92::t_7af07c16d0eff8 153,301
+megatron/core/transformer/moe/experts.py
+  s_23d43044621f92::t_7af07c16d0eff8 2671
+megatron/training/arguments.py
+  s_23d43044621f92::t_7af07c16d0eff8 4654-4656
+megatron/core/transformer/transformer_config.py
+  s_23d43044621f92::t_7af07c16d0eff8 1002
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_23d43044621f92::t_7af07c16d0eff8 777,779
+tests/unit_tests/transformer/moe/test_mxfp8_grouped_gemm_backend.py
+  s_23d43044621f92::t_7af07c16d0eff8 39-40
+megatron/core/transformer/moe/README.md
+  s_23d43044621f92::t_7af07c16d0eff8 186-187,189-190,209
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_23d43044621f92::t_7af07c16d0eff8 599,655
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b86437f45068d7df63597905ff053a51f1507040",
+  "prompts": {},
+  "sessions": {
+    "s_23d43044621f92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb89-0da8-7fc2-8238-767870a7ebd2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7af07c16d0eff8": 2
+  }
+}

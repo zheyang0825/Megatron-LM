@@ -1,0 +1,37 @@
+aci_pipeline/config.yaml
+  s_340c369abd59c8::t_92bfa43026892d 146
+aci_pipeline/megatron_ut_config1.yaml
+  s_340c369abd59c8::t_0ca943592d1bdf 115
+docs/dsa_topk_warmup.md
+  s_340c369abd59c8::t_7b9236292ecd8d 1-43
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_340c369abd59c8::t_04b054f6737c38 21,473,512-516,528-533,553-557,559,567,1289,1472,5248-5250
+megatron/core/extensions/sparse_attention/dsa_topk_runtime.py
+  s_340c369abd59c8::t_fec339388de33a 1-189
+megatron/core/extensions/transformer_engine.py
+  s_340c369abd59c8::t_71fb3b0309830c 1022-1026,1131-1132
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_340c369abd59c8::t_8f572a08833113 10,78
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  s_340c369abd59c8::t_8a008d52480bb0 12,1074,1148
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_340c369abd59c8::t_394fb2a40d96af 2420-2423,3866-3870,3948-3949
+tests/unit_tests/extensions/test_dsa_topk_runtime.py
+  s_340c369abd59c8::t_c4761043d3955c 1-181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "dbeb18376ff9dc22fad9db19abbf46b50997fc1d",
+  "prompts": {},
+  "sessions": {
+    "s_340c369abd59c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2829c-122c-7f71-bff9-f8a84fc0a13a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

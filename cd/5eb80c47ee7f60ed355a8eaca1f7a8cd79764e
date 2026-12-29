@@ -1,0 +1,19 @@
+megatron/core/transformer/transformer_layer.py
+  s_3e2b8ae973d3da::t_7eb0e5ad25b843 663-666,668-680,683-687,695-696,699-702,910
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "cd5eb80c47ee7f60ed355a8eaca1f7a8cd79764e",
+  "prompts": {},
+  "sessions": {
+    "s_3e2b8ae973d3da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cce-3fcb-7b02-9d8e-128ca20d8169",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "博愿 <mengboyuan.mby@antgroup.com>"
+    }
+  }
+}

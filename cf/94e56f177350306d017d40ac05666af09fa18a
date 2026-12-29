@@ -1,0 +1,36 @@
+megatron/core/transformer/transformer_layer.py
+  s_20466d4ef24a81::t_45dc50692ed899 1030-1032
+megatron/core/transformer/yoco.py
+  s_20466d4ef24a81::t_45dc50692ed899 1-25
+megatron/training/arguments.py
+  s_20466d4ef24a81::t_45dc50692ed899 1839-1840
+tests/unit_tests/transformer/test_yoco_adapter.py
+  s_20466d4ef24a81::t_45dc50692ed899 1-54
+megatron/core/dist_checkpointing/serialization.py
+  s_20466d4ef24a81::t_45dc50692ed899 20,123-127,172-173
+megatron/core/transformer/transformer_block.py
+  s_20466d4ef24a81::t_45dc50692ed899 366-368,390-402
+megatron/core/dist_checkpointing/decoder_loop.py
+  s_20466d4ef24a81::t_45dc50692ed899 1,15-16,18-27,39,56,58,63-64,67-68,118,124
+megatron/core/transformer/transformer_config.py
+  s_20466d4ef24a81::t_45dc50692ed899 57-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "cf94e56f177350306d017d40ac05666af09fa18a",
+  "prompts": {},
+  "sessions": {
+    "s_20466d4ef24a81": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba2b-fc88-71b3-8565-f542f47df92d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_45dc50692ed899": 16
+  }
+}

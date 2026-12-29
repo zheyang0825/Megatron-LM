@@ -1,0 +1,35 @@
+docs/teacher_gtp.md
+  s_418dae2e4e481b::t_02d9e669dc1ca6 9,13,23-25,32-62,66,77-78
+megatron/core/distributed/distributed_data_parallel.py
+  s_418dae2e4e481b::t_3ae8bf3db73481 216,218-229,237,559
+megatron/core/distributed/teacher_gtp.py
+  s_418dae2e4e481b::t_39abf4ed66aedd 1-3,9-10,12-70,188-190,209-211,226-232,234-242,372-377,384-385,401-408,497-498,544-545
+megatron/core/model_parallel_config.py
+  s_418dae2e4e481b::t_6519ccb92716d9 499-504
+megatron/core/parallel_state.py
+  s_418dae2e4e481b::t_450714bca7265d 121,532-533,672-673,675,962-964,966-969,971-977,1732-1739,2539-2540
+megatron/core/transformer/transformer_config.py
+  s_418dae2e4e481b::t_a5f6c85a6a4bde 2249-2255
+megatron/training/arguments.py
+  s_418dae2e4e481b::t_dcb75823528e47 1933-1942
+megatron/training/initialize.py
+  s_418dae2e4e481b::t_03732471958d62 637,639,666-667
+tests/unit_tests/distributed/test_teacher_gtp.py
+  s_418dae2e4e481b::t_ce1bd98a3f9518 277,279,284,287,289-291,461-600
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "2ab766ee849db445b54b8ef05498e300814fa1ed",
+  "prompts": {},
+  "sessions": {
+    "s_418dae2e4e481b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27577-2371-77a1-ba5b-71523fb539d0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

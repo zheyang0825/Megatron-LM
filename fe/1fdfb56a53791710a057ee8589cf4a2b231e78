@@ -1,0 +1,27 @@
+aci_pipeline/config.yaml
+  s_98624195b25d92::t_031d2a106ac425 182
+megatron/core/distributed/dt_feature_pool.py
+  s_98624195b25d92::t_41eee672864b9f 55,63-100,102-106,112,121-128,137,145-149,157-158,162-163,167-171,174-179,183,189-193,197-198,213,217,230-234,247,251-255,266-270,281-282,297,305-306,319-322,325,328-332,335,345-363,370,391,416-452,454,457-498
+megatron/core/distributed/dt_gpu_direct.py
+  s_98624195b25d92::t_823d03cf9dedb2 358,375-387,400-431
+megatron/core/distributed/dt_pool_server.py
+  s_98624195b25d92::t_8b5c8ad1f1e7ed 61-63,67-72,120-121
+tests/test_dt_gpu_direct_source_leases.py
+  s_98624195b25d92::t_8fb26347402b52 21,29-30,43-44,47,50-51,56,67-70,73-74,76,78-81,95,205-264,267-269,272-273,275,279-677
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "fe1fdfb56a53791710a057ee8589cf4a2b231e78",
+  "prompts": {},
+  "sessions": {
+    "s_98624195b25d92": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "db0c70c4-1c8c-4bc8-8fc8-7e9037153ca7",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Longxmas <1185267696@qq.com>"
+    }
+  }
+}

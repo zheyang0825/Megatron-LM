@@ -1,0 +1,22 @@
+tests/unit_tests/transformer/moe/test_save_router_monitor_metrics_triton_opt.py
+  s_5e1a7d85ffd69e::t_a7e92c28fc3c5d 163,172-176,178,248-256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "21c5fd951773159f5928eb616579eed622e32310",
+  "prompts": {},
+  "sessions": {
+    "s_5e1a7d85ffd69e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb78-7853-7252-b261-4fdd7614d7ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a7e92c28fc3c5d": 10
+  }
+}

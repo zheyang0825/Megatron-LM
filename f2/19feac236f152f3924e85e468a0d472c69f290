@@ -1,0 +1,56 @@
+megatron/core/transformer/fp4_grouped_rows.py
+  s_c819aac9096ed1::t_1bf8961028241c 848-850,862,870-872,888-889,891,910,918-922,936-937,957,961-967,969,972-976,980-981,1010,1014-1020,1022,1025-1029,1033-1034,1058-1064,1066,1068-1069,1074-1075,1108-1114,1116,1119-1122
+  s_c819aac9096ed1::t_0e45e007fde8cd 275-279,282,284,304-306,322,325,352-356
+tests/unit_tests/transformer/test_dualsplit_cpu.py
+  s_c819aac9096ed1::t_cce4293fab9b70 885-920
+megatron/core/transformer/custom_fp4.py
+  s_c819aac9096ed1::t_33eb1bd756b8dd 2158
+  s_c819aac9096ed1::t_41c68a74923db9 1988
+  s_c819aac9096ed1::t_5ad602bc72e254 1949,1954,1963-1964
+  s_c819aac9096ed1::t_6e37f3a8c03b19 2036,2041-2042,2056,2076-2077,2083,2095-2097
+megatron/core/transformer/dualsplit.py
+  s_c819aac9096ed1::t_47605a59c5fa67 1254-1255,1282,1299,1301-1302,1305,1390
+  s_c819aac9096ed1::t_fcae8c7e43c2fc 2722-2725,2727-2728,2731,2735-2745,2751-2753,2760
+  s_c819aac9096ed1::t_9fcfa48ce2ca2c 1131-1134,1141,1151-1152,1162,1164-1166,1169-1174,1179,1192-1197,1234
+  s_c819aac9096ed1::t_40578271283fa2 911-925
+  s_c819aac9096ed1::t_0c8a4b4fea2d4d 1303-1304,1567-1568
+  s_c819aac9096ed1::t_2d1ceff48de990 1398,1406,1409-1421,1426,1431,1437,1441-1442,1447,1451,1456,1463,1467-1468,1478,1518
+  s_c819aac9096ed1::t_5cdb234b632ef7 2805-2807,2809-2810,2812,2817,2821-2824,2826-2830,2833-2838
+  s_c819aac9096ed1::t_1b6117ad4db2fd 1525,1552,1564,1569,1612,1616,1619,1623,1631-1634,1649,1674
+docs/dualsplit_fp4.md
+  s_c819aac9096ed1::t_539b645671697f 150-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f219feac236f152f3924e85e468a0d472c69f290",
+  "prompts": {},
+  "sessions": {
+    "s_c819aac9096ed1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f226cf41-ecd6-4ab6-be0f-5533d11628f6",
+        "model": "antchat/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "鑫合 <jiangxiaowen.jxw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c8a4b4fea2d4d": 65,
+    "t_0e45e007fde8cd": 65,
+    "t_1b6117ad4db2fd": 65,
+    "t_1bf8961028241c": 65,
+    "t_2d1ceff48de990": 65,
+    "t_33eb1bd756b8dd": 65,
+    "t_40578271283fa2": 65,
+    "t_41c68a74923db9": 65,
+    "t_47605a59c5fa67": 65,
+    "t_539b645671697f": 65,
+    "t_5ad602bc72e254": 65,
+    "t_5cdb234b632ef7": 65,
+    "t_6e37f3a8c03b19": 65,
+    "t_9fcfa48ce2ca2c": 65,
+    "t_cce4293fab9b70": 65,
+    "t_fcae8c7e43c2fc": 65
+  }
+}

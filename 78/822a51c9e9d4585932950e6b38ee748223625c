@@ -1,0 +1,21 @@
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_1d5866a2b541b7::t_7c1a320f38129f 391,1398,1406,1410
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_1d5866a2b541b7::t_7df42a3baa137b 2455,2553,2580
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "78822a51c9e9d4585932950e6b38ee748223625c",
+  "prompts": {},
+  "sessions": {
+    "s_1d5866a2b541b7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d48c2628-693b-441b-9bcf-1898da676a47",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

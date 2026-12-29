@@ -1,0 +1,42 @@
+megatron/core/models/gpt/gpt_model.py
+  h_283ce2169356b7 1361,1367-1380,1382,1384-1387,1467-1468,1533-1536
+megatron/core/packed_seq_params.py
+  h_283ce2169356b7 71-92,113-114,126,143-146
+megatron/core/ssm/kda.py
+  h_283ce2169356b7 44-45,48,594-599,600-608,637-645,839-843,1104-1105,1114,1115-1119,1121-1127,1134-1156,1159-1172,1307,1391-1395
+megatron/core/ssm/kda_cp_conv_fused.py
+  h_283ce2169356b7 1-246
+megatron/core/ssm/kda_cp_conv_kernels.py
+  h_283ce2169356b7 1-380
+megatron/core/ssm/kda_opt.py
+  h_283ce2169356b7 14,111-117,273-370
+megatron/core/transformer/transformer_config.py
+  h_283ce2169356b7 834-837
+tests/unit_tests/ssm/test_kda_cp_conv_fused.py
+  h_283ce2169356b7 1-699
+tests/unit_tests/ssm/test_kda_opt_common.py
+  h_283ce2169356b7 94-96,99,101,134,141-153,169-170,190-191,195,202,233,238-245
+megatron/core/ssm/kda_cp_state.py
+  h_283ce2169356b7 1-288
+megatron/core/ssm/kda_cp_state_kernels.py
+  h_283ce2169356b7 1-109
+megatron/core/ssm/kda_fla_adapter.py
+  h_283ce2169356b7 1-125
+megatron/core/transformer/transformer_layer.py
+  h_283ce2169356b7 669-673,875-878
+tests/unit_tests/ssm/_kda_state_test_helpers.py
+  h_283ce2169356b7 1-90
+tests/unit_tests/ssm/test_kda_cp_state.py
+  h_283ce2169356b7 1-708
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "408082fcb2691e9f15d57673ddea866758b7ac2c",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_564b6d8ac39f0b::t_3f8ce8cfb91f75 2229-2238
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_564b6d8ac39f0b::t_fb7f9ea8e05907 1708-1709
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "20fc660108070578d71fd7d0ed09a0aa76de29cf",
+  "prompts": {},
+  "sessions": {
+    "s_564b6d8ac39f0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b403-c8a7-7df2-9789-9d14af307b26",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3f8ce8cfb91f75": 23,
+    "t_fb7f9ea8e05907": 23
+  }
+}

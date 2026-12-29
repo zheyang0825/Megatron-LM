@@ -1,0 +1,16 @@
+megatron/core/transformer/moe/lingep/bf16.py
+  h_21bd0f8a8baf52 12-85,118-128,152,174-175,216-217,219,221-226,273-274
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_21bd0f8a8baf52 1082-1095,1225,1719-1725
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "875762d70aaca985c40ed2f23f27edc41b13d5df",
+  "prompts": {},
+  "humans": {
+    "h_21bd0f8a8baf52": {
+      "author": "Longxmas <1185267696@qq.com>"
+    }
+  }
+}

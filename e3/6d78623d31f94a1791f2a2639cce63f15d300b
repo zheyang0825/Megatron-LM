@@ -1,0 +1,47 @@
+megatron/core/transformer/moe/fused_moe_transport.py
+  s_00944edd5367cf::t_0c8c1603a690d5 183,185,221-222,226,235,239-240,244-245,249-250,254-255
+megatron/core/transformer/transformer_config.py
+  s_00944edd5367cf::t_0c8c1603a690d5 1712-1714,3212-3215
+  s_00944edd5367cf::t_f3820f881dabd4 3216
+megatron/core/transformer/moe/token_dispatcher.py
+  s_00944edd5367cf::t_0c8c1603a690d5 1984,2042,2084-2085,2160-2161
+megatron/training/arguments.py
+  s_00944edd5367cf::t_0c8c1603a690d5 4529-4531
+tests/unit_tests/transformer/moe/test_fused_moe_latent_distributed.py
+  s_00944edd5367cf::t_0c8c1603a690d5 132-135
+  s_00944edd5367cf::t_6acc354f7483d1 277,290,512,524,763-767
+  s_00944edd5367cf::t_7e82a9c3ef3e98 768
+megatron/core/transformer/moe/fused_a2a.py
+  s_00944edd5367cf::t_6acc354f7483d1 674-676,684-687,1492-1500,1502,1574-1575,1652-1655
+  s_00944edd5367cf::t_0c8c1603a690d5 25,28,58,60-67,218,223,504,558-561,683,1486-1491,1501,1507,1509-1510,1522,1530-1532,1549,1557-1560,1562-1566,1573,1576-1594,1597-1602,1616,1627,1641,1643-1645,1647,1651,1657,1662-1664,1668,1670-1672,1676-1677,1679,1687,1689-1695,1698,1702,1706,1708,1715,1719,1737,1739,1743,1745,1750,1752,1758-1760,1777,1783,1785-1786,1793,1798-1799,1818,1820,1823,1849-1850,1866,1879,1891
+megatron/core/transformer/moe/README.md
+  s_00944edd5367cf::t_6acc354f7483d1 564-566
+  s_00944edd5367cf::t_0c8c1603a690d5 210,542-548,555,560-563,567-569,584-587,590
+tests/unit_tests/transformer/moe/test_fused_moe_transport.py
+  s_00944edd5367cf::t_0c8c1603a690d5 594
+  s_00944edd5367cf::t_6acc354f7483d1 376-397
+  s_00944edd5367cf::t_d0fd62ba840cf0 251-375,398-405
+tests/unit_tests/transformer/moe/test_deepepv2.py
+  s_00944edd5367cf::t_6acc354f7483d1 15-37,189,203,227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e36d78623d31f94a1791f2a2639cce63f15d300b",
+  "prompts": {},
+  "sessions": {
+    "s_00944edd5367cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6f2-9309-7a52-9559-07de0d98f696",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c8c1603a690d5": 2,
+    "t_6acc354f7483d1": 2,
+    "t_d0fd62ba840cf0": 2
+  }
+}

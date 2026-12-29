@@ -1,0 +1,25 @@
+megatron/core/cp_training_comparison.py
+  s_265c708da658f1::t_c79b95b63e407f 4,9,27-94,158-172
+megatron/core/transformer/transformer_config.py
+  s_265c708da658f1::t_7199bdcd9b5438 679
+megatron/training/arguments.py
+  s_265c708da658f1::t_b6060450b1d3b6 3225-3227
+tests/unit_tests/test_cp_training_comparison.py
+  s_265c708da658f1::t_36fd2f09cb2029 45-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "92c42b45c2288231320f1b6477452a862ee13ec4",
+  "prompts": {},
+  "sessions": {
+    "s_265c708da658f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298c5-8399-7570-a573-9b9d58fb3e4c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

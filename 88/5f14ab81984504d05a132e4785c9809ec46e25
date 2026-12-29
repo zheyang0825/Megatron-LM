@@ -1,0 +1,26 @@
+tests/standalone/test_yocs_midtrain_pipeline.py
+  s_eb17bd42d3acdc::t_27fd4574259713 676-679,684,689-694,755-762,769,771-778,1726-1807
+  s_eb17bd42d3acdc::t_0e8326c4c9316e 1808
+megatron/core/transformer/yoco_sparse.py
+  s_eb17bd42d3acdc::t_a7754da7cd767f 296-299,1283,1285-1292,1296-1297,1398-1403,1438-1461,1595,1910-1914,1947,2042,2057-2077,2111-2115,2247-2252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "885f14ab81984504d05a132e4785c9809ec46e25",
+  "prompts": {},
+  "sessions": {
+    "s_eb17bd42d3acdc": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "dcf49537-50bb-4134-b337-c5a78319bf49",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_27fd4574259713": 14,
+    "t_a7754da7cd767f": 14
+  }
+}

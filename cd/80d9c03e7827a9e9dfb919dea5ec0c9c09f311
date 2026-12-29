@@ -1,0 +1,18 @@
+megatron/core/optimizer/__init__.py
+  h_1ae5483af6727c 12,356-358
+megatron/core/optimizer/layer_wise_muon.py
+  h_1ae5483af6727c 29,944-946,967-970,977-979,1388,1406-1408,1726-1728,1733,2145-2149
+megatron/core/optimizer/muon.py
+  h_1ae5483af6727c 264-267,1203,1228-1229,1233,1325,1338-1339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cd80d9c03e7827a9e9dfb919dea5ec0c9c09f311",
+  "prompts": {},
+  "humans": {
+    "h_1ae5483af6727c": {
+      "author": "pengcunyin.pcy <pengcunyin.pcy@antgroup.com>"
+    }
+  }
+}

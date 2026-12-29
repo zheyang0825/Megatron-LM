@@ -1,0 +1,22 @@
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_3c311e2111baef::t_288b6858622e33 1554-1558,1562
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "80881991e6c41dfb446f6b218b0e85a1827b8fc7",
+  "prompts": {},
+  "sessions": {
+    "s_3c311e2111baef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-eaa1-7a21-b6b3-c995fad3f7ff",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_288b6858622e33": 52
+  }
+}

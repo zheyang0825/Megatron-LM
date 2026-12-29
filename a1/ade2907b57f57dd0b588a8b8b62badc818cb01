@@ -1,0 +1,40 @@
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_1d5866a2b541b7::t_ecad26a4f5ffa9 2494,2507,2547,2570,2587-2588,2628,2632,2649
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_1d5866a2b541b7::t_486a46df144cd8 1317-1318,1598,1609
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_1d5866a2b541b7::t_481b93f5808206 281-283,319-320,325
+tests/unit_tests/transformer/moe/lingep/test_prefetch_execution.py
+  s_1d5866a2b541b7::t_473a8f02143920 130,135,167
+tests/unit_tests/transformer/moe/test_lingep_fp4_transport.py
+  s_1d5866a2b541b7::t_bf30f246fd5604 474,493
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_1d5866a2b541b7::t_aea24b100191b1 191-192
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_1d5866a2b541b7::t_acb4a91420a5ae 1029,1337,1345,1349,1438,1441,1444-1445,1448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a1ade2907b57f57dd0b588a8b8b62badc818cb01",
+  "prompts": {},
+  "sessions": {
+    "s_1d5866a2b541b7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d48c2628-693b-441b-9bcf-1898da676a47",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_473a8f02143920": 6,
+    "t_481b93f5808206": 6,
+    "t_932b44f3e77170": 1,
+    "t_a3fe1f616f7e38": 6,
+    "t_aea24b100191b1": 6,
+    "t_bf30f246fd5604": 6,
+    "t_ecad26a4f5ffa9": 6
+  }
+}

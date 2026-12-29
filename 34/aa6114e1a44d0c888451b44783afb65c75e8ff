@@ -1,0 +1,22 @@
+megatron/core/transformer/moe/moe_utils.py
+  h_11c2160c4efe2b 1117,1186-1187,1417-1428,1474,1541,1621
+tests/unit_tests/transformer/moe/test_draft_layer_count.py
+  h_11c2160c4efe2b 4,6-9,75-115
+tests/unit_tests/transformer/moe/test_dspark_router_metric_counts.py
+  h_11c2160c4efe2b 19
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  h_11c2160c4efe2b 306,341
+tests/unit_tests/transformer/moe/test_router_metric_logging.py
+  h_11c2160c4efe2b 104-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "34aa6114e1a44d0c888451b44783afb65c75e8ff",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

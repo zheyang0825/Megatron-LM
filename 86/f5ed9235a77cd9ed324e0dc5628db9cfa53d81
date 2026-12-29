@@ -1,0 +1,60 @@
+megatron/core/transformer/mlp.py
+  s_3c311e2111baef::t_ea8d956aaf8aab 108-125,142-143,485-490,492,837-839,1160,1230,1241-1243,1252,1263,1267,1270,1278-1280,1290,1301,1305,1308,1313-1332,1352,1354
+megatron/core/transformer/moe/shared_experts.py
+  s_3c311e2111baef::t_ea8d956aaf8aab 13,129-130,132-147
+  s_3c311e2111baef::t_e4e6462dfca67e 131
+  s_3c311e2111baef::t_bf25fe0451b8f9 148
+tests/standalone/test_shared_experts_node_grad_cpu.py
+  s_3c311e2111baef::t_e2e2918cb3e09d 157-497
+  s_3c311e2111baef::t_ad85a371f13be8 1-156,498-509
+megatron/core/distributed/distributed_data_parallel.py
+  s_3c311e2111baef::t_d93604a55dc5ef 140-141,146-147,245-247
+megatron/core/distributed/node_grad_accumulator.py
+  s_3c311e2111baef::t_732c5054181079 35-41,44,46-47,71,81-112,146-147,164-175,187-188,193-201,206-207,231,237-238,247,268,292-293,410,419-456,514,531-532,539-543,557-560,566-567,573-576,737-739,752-754
+  s_3c311e2111baef::t_e4e6462dfca67e 42-43,401-402
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_3c311e2111baef::t_d93604a55dc5ef 208-209
+megatron/training/arguments.py
+  s_3c311e2111baef::t_e4e6462dfca67e 892-895
+  s_3c311e2111baef::t_b872d1e67d03ea 886,1055
+  s_3c311e2111baef::t_d93604a55dc5ef 887-888,1054,3867-3870
+docs/kda_in_proj_node_grad_sharding.md
+  s_3c311e2111baef::t_8d264c2e30042d 1,4-5,10-97
+  s_3c311e2111baef::t_2cbe0a841d0975 98
+megatron/core/pipeline_parallel/schedules.py
+  s_3c311e2111baef::t_d93604a55dc5ef 1367,1635
+  s_3c311e2111baef::t_b872d1e67d03ea 1636
+megatron/core/optimizer/optimizer_config.py
+  s_3c311e2111baef::t_e4e6462dfca67e 326-329
+  s_3c311e2111baef::t_d93604a55dc5ef 309
+  s_3c311e2111baef::t_dfde35c54872ba 307-308
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_3c311e2111baef::t_ea8d956aaf8aab 914-918
+tests/standalone/test_kda_node_reduce_overlap_cuda.py
+  s_3c311e2111baef::t_7e82320498e299 34,36-38,40-41,46,49,51-53,73-78,91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "86f5ed9235a77cd9ed324e0dc5628db9cfa53d81",
+  "prompts": {},
+  "sessions": {
+    "s_3c311e2111baef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-eaa1-7a21-b6b3-c995fad3f7ff",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_732c5054181079": 76,
+    "t_8d264c2e30042d": 76,
+    "t_b872d1e67d03ea": 76,
+    "t_d93604a55dc5ef": 76,
+    "t_e2e2918cb3e09d": 76,
+    "t_e4e6462dfca67e": 76,
+    "t_ea8d956aaf8aab": 76
+  }
+}

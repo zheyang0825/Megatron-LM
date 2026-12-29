@@ -1,0 +1,44 @@
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_0c091b75baa4b2::t_69ff022e9f0749 83,125,154,227,333,349,723,729-730
+megatron/core/transformer/moe/lingep/training.py
+  s_0c091b75baa4b2::t_78d7a6aab72e48 265,310,366,1124,1168
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_0c091b75baa4b2::t_4f1cc22892c8a1 605,2798
+megatron/core/transformer/moe/lingep/blockwise.py
+  s_0c091b75baa4b2::t_807594af87ce66 367-369
+tests/unit_tests/transformer/moe/test_lingep_fp4_transport.py
+  s_0c091b75baa4b2::t_8f63829401ab99 403,454
+tests/unit_tests/transformer/moe/test_lingep_arena_transport.py
+  s_0c091b75baa4b2::t_8c4dfa5041446e 522-526,529,545
+megatron/core/transformer/moe/lingep/overlap.py
+  s_0c091b75baa4b2::t_0bc40c3ee07601 189,310,331,364,383
+tests/unit_tests/transformer/moe/test_lingep_blockwise_grouped_linear.py
+  s_0c091b75baa4b2::t_de13535e6d4fab 171-180,1004
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "14d505688a90f1a8ad8d054a7d6099679c8f5b02",
+  "prompts": {},
+  "sessions": {
+    "s_0c091b75baa4b2": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "e95f9799-1888-44db-a0dc-89802a0d633c",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0bc40c3ee07601": 27,
+    "t_4f1cc22892c8a1": 27,
+    "t_69ff022e9f0749": 27,
+    "t_78d7a6aab72e48": 27,
+    "t_807594af87ce66": 27,
+    "t_8c4dfa5041446e": 27,
+    "t_8f63829401ab99": 27,
+    "t_c06a2e0b735cb9": 27,
+    "t_de13535e6d4fab": 27
+  }
+}

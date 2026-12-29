@@ -1,0 +1,58 @@
+megatron/training/arguments.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1303-1304,4267-4269,4293-4300
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 169
+tests/unit_tests/transformer/moe/test_routing_profiles.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1-533
+tests/unit_tests/transformer/moe/routing_profiles.yaml
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1-81
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1315-1316
+megatron/core/transformer/transformer_config.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1569-1571,1621-1632,2257-2284,2527-2536,2543,2591,2630
+tests/unit_tests/transformer/moe/test_rank_gmv.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1-544
+megatron/training/yaml_arguments.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 408,416-419
+megatron/core/transformer/moe/moe_utils.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1325-1328
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 151
+megatron/core/transformer/moe/routing_profiles.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1-501
+AGENTS.md
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1-6
+megatron/core/pipeline_parallel/schedules.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 91-93,95-102,1627-1640
+docs/moe_rank_gmv.md
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1-181
+megatron/core/transformer/moe/token_dispatcher.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 2174-2178,2362-2363
+megatron/training/global_vars.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 95-101,189,243-247
+megatron/training/rank_gmv_writer.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1-42
+megatron/training/rank_gmv.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 1-195
+megatron/core/transformer/moe/router.py
+  s_e7f4a745bfdb66::t_ddb3e9e8bc12f1 323-330,393,787-817,1557-1559,1755-1757,1876-1879
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "55bfe0523f2376b485f56f414a71bcb96ce0d6c2",
+  "prompts": {},
+  "sessions": {
+    "s_e7f4a745bfdb66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a01435-55be-7382-801c-39d105367cdd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "linying <linying.zcy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_ddb3e9e8bc12f1": 2051
+  }
+}

@@ -1,0 +1,25 @@
+components/antllm/antllm/data/blendable_dataset.py
+  s_6fc09c719186eb::t_2c51802e715041 17-23,504-505
+components/antllm/tests/antllm/data/test_blend_index_store.py
+  s_6fc09c719186eb::t_e50ac6c5c24219 3,33,46,109,112,115,119-146,248-249
+components/antllm/docs/dataset/blend_index_cache.md
+  s_6fc09c719186eb::t_3e8a2c3f096740 32,67,69-85
+components/antllm/antllm/data/blend_index_store.py
+  s_6fc09c719186eb::t_2c51802e715041 66-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a79583c8e8948831126646474cbd6afcae26b5e3",
+  "prompts": {},
+  "sessions": {
+    "s_6fc09c719186eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26539-58ac-7503-bf1c-4b07c385d7fc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

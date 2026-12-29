@@ -1,0 +1,25 @@
+megatron/core/distributed/expert_gtp.py
+  s_418dae2e4e481b::t_9316b0909aff28 40-43,69,77-81,119-129,167-179,192-193,268-279,359-362,367
+megatron/core/transformer/transformer_config.py
+  s_418dae2e4e481b::t_e30d6aa2ed476c 564-566
+megatron/training/arguments.py
+  s_418dae2e4e481b::t_9392ee5b18495d 1947-1948
+tests/unit_tests/distributed/test_expert_gtp.py
+  s_418dae2e4e481b::t_cbb7af52519d1d 175-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "0558ae52cbc9e1a03820b08fc8acc6159c12c328",
+  "prompts": {},
+  "sessions": {
+    "s_418dae2e4e481b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27577-2371-77a1-ba5b-71523fb539d0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

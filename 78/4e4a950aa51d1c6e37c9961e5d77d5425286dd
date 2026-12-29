@@ -1,0 +1,16 @@
+megatron/core/transformer/custom_fp4.py
+  h_3a4b0b9da4f93f 173,198,201,219-230,269,382-383
+tests/unit_tests/transformer/test_custom_fp4_keep14.py
+  h_3a4b0b9da4f93f 111-138,142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "784e4a950aa51d1c6e37c9961e5d77d5425286dd",
+  "prompts": {},
+  "humans": {
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

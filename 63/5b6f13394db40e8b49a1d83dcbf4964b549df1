@@ -1,0 +1,25 @@
+components/antmmf/antvl/training/dspark_dt/checkpoint.py
+  s_1eb418fe355740::t_c5e96e8d408aff 221-224
+components/antmmf/antvl/training/dspark_dt/joint_draft.py
+  s_1eb418fe355740::t_570c9287ca2e37 101-104
+components/antmmf/tests/antvl/training/test_dspark_dt_native_training.py
+  s_1eb418fe355740::t_abb0200d6b58df 102
+components/antmmf/tests/antvl/training/test_dspark_dt_runtime.py
+  s_1eb418fe355740::t_21df17930c3941 919-923
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "635b6f13394db40e8b49a1d83dcbf4964b549df1",
+  "prompts": {},
+  "sessions": {
+    "s_1eb418fe355740": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed5-6772-7d31-a7e1-3d2f9ce24020",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

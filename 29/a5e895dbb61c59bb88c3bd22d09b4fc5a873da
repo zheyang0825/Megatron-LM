@@ -1,0 +1,21 @@
+megatron/core/distributed/dt_gpu_direct.py
+  s_1eb418fe355740::t_dfd9a4358baab2 292-295,331,341
+tests/test_dt_gpu_direct_source_leases.py
+  s_1eb418fe355740::t_7305422042dc9b 4,12,42,44-48,53-60,71-72,110-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "29a5e895dbb61c59bb88c3bd22d09b4fc5a873da",
+  "prompts": {},
+  "sessions": {
+    "s_1eb418fe355740": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed5-6772-7d31-a7e1-3d2f9ce24020",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

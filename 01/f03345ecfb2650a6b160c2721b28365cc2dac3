@@ -1,0 +1,29 @@
+megatron/core/extensions/sparse_attention/dsa_kernels.py
+  s_28122d09281cfb::t_e7d8924c4fdb64 9-10,34-37,40
+megatron/core/extensions/sparse_attention/ling_csa_ntp.py
+  s_28122d09281cfb::t_e7d8924c4fdb64 66-73,84-86,88
+tests/test_ling_csa_ntp.py
+  s_28122d09281cfb::t_69ce69ada0d18a 69-71,122,124-126,130-132,519,553-557,576,588,593,595,626-627
+megatron/core/transformer/transformer_config.py
+  s_28122d09281cfb::t_e7d8924c4fdb64 3467-3471,3649-3659
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "01f03345ecfb2650a6b160c2721b28365cc2dac3",
+  "prompts": {},
+  "sessions": {
+    "s_28122d09281cfb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29714-d019-73c0-b518-9282a805d5c7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_69ce69ada0d18a": 2,
+    "t_e7d8924c4fdb64": 2
+  }
+}

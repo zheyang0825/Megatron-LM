@@ -1,0 +1,20 @@
+docs/lingep_paper_archive/data/e2_3_ling3_same_backend.json
+  h_11c2160c4efe2b 1-932
+docs/lingep_paper_archive/experiments/E2_planner_comparison.md
+  h_11c2160c4efe2b 3,11,88-102,105,113
+docs/lingep_paper_archive/figures/Fig03_planner_offline_and_tradeoff.md
+  h_11c2160c4efe2b 4-5,32
+docs/lingep_paper_archive/scripts/parse_e1_sweep.py
+  h_11c2160c4efe2b 91-93,98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "fc7528860d8cb1b4bc467a7f130398cec1852ece",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

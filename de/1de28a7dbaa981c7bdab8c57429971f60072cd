@@ -1,0 +1,25 @@
+megatron/core/transformer/moe/lingep/bf16.py
+  s_3786013011ae04::t_8ce7c14857cb42 12-85,118-128,152,174-175,216-217,219,221-226,272-273
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_3786013011ae04::t_ade6d89e4ee7b1 1058-1071,1224,1823-1831
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "de1de28a7dbaa981c7bdab8c57429971f60072cd",
+  "prompts": {},
+  "sessions": {
+    "s_3786013011ae04": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "3928487b-379f-4fde-a4e9-ada0cd4a91c2",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Longxmas <1185267696@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8ce7c14857cb42": 49,
+    "t_ade6d89e4ee7b1": 49
+  }
+}

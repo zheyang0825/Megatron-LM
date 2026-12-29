@@ -1,0 +1,34 @@
+tests/unit_tests/fusions/test_fused_ds_loss_function.py
+  s_38c8108d72e2e7::t_8478f7f5578c6e 189
+  s_38c8108d72e2e7::t_9da9e529296be7 4,10-14,69,72,75,79-80,147-161,164,184,186-187
+  s_38c8108d72e2e7::t_4a582112bb1e94 109,146,162-163,165-183,185,188,190-193
+megatron/core/fusions/fused_dataset_loss_function.py
+  s_38c8108d72e2e7::t_82b3a36a43f1df 44-46,49-50,70-72,84-86
+  s_38c8108d72e2e7::t_9b96ee7225cd8e 1,35-36,66-68,77-83,87-111
+  s_38c8108d72e2e7::t_0556b7ff493c99 2,37-41,47-48,51-60,63-64,74-75
+  s_38c8108d72e2e7::t_d3403bfe0e76fc 42-43
+  s_38c8108d72e2e7::t_c4c8b53faa1f33 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "9a3e077d4b341669362af80f65947b98851acf7d",
+  "prompts": {},
+  "sessions": {
+    "s_38c8108d72e2e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b0ff-fa77-7d32-af29-72bc001e2620",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "梨茄 <hermit.ljy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4a582112bb1e94": 5,
+    "t_82b3a36a43f1df": 5,
+    "t_8478f7f5578c6e": 5,
+    "t_9b96ee7225cd8e": 15,
+    "t_9da9e529296be7": 15
+  }
+}

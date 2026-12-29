@@ -1,0 +1,42 @@
+megatron/core/transformer/transformer_layer.py
+  s_bea73bf63e0218::t_64aa3ee4fa88eb 883-889
+  s_340c369abd59c8::t_a9f984f94e7fde 882
+megatron/core/extensions/sparse_attention/dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_fc0d15ba74a4d0 28,30,142-233,407,424-440,447,458,472,496-514,553,573,583,597,599-605
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_bea73bf63e0218::t_e73a9443bcdbb1 1629,2130,2145
+tests/unit_tests/extensions/test_dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_b5bea1861f2e5e 620-656
+  s_bea73bf63e0218::t_1308590fc119bc 1044-1220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "7c2561698632c3efacfb7ea0d58d1791abb08cc5",
+  "prompts": {},
+  "sessions": {
+    "s_340c369abd59c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2829c-122c-7f71-bff9-f8a84fc0a13a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_bea73bf63e0218": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9cf5f495-75ba-4f67-993d-762f7c11c3e9",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1308590fc119bc": 22,
+    "t_64aa3ee4fa88eb": 22,
+    "t_b5bea1861f2e5e": 22,
+    "t_e73a9443bcdbb1": 22,
+    "t_fc0d15ba74a4d0": 22
+  }
+}

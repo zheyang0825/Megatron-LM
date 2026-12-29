@@ -1,0 +1,30 @@
+megatron/core/ssm/kda.py
+  h_283ce2169356b7 44-45,593-598,820-824,1085-1086,1095,1098-1104,1111-1133,1136-1149,1284,1368-1372
+tests/unit_tests/ssm/test_kda_cp_conv_fused.py
+  h_283ce2169356b7 1-699
+megatron/core/packed_seq_params.py
+  h_283ce2169356b7 71-92,113-114,126,143-146
+tests/unit_tests/ssm/test_kda_opt_common.py
+  h_283ce2169356b7 140-152,231,236-243
+megatron/core/models/gpt/gpt_model.py
+  h_283ce2169356b7 1361,1367-1380,1382,1384-1387,1467-1468,1533-1536
+megatron/core/transformer/transformer_config.py
+  h_283ce2169356b7 834-837
+megatron/core/ssm/kda_cp_conv_fused.py
+  h_283ce2169356b7 1-246
+megatron/core/ssm/kda_opt.py
+  h_283ce2169356b7 111-117,273-370
+megatron/core/ssm/kda_cp_conv_kernels.py
+  h_283ce2169356b7 1-380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7d0f87d32aaf860480c08a8077b20cdb65907c1e",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

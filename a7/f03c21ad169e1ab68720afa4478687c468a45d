@@ -1,0 +1,27 @@
+tests/unit_tests/transformer/moe/test_lingep_blockwise_grouped_linear.py
+  s_710049919ff4e0::t_d57cb8f971e627 759-829,849-852,860-871,896
+docs/moe_scheduler_lingep.md
+  s_710049919ff4e0::t_dd24491c3eaf7d 91-92
+megatron/core/transformer/moe/lingep/blockwise.py
+  s_710049919ff4e0::t_2224479bcc090a 174-185,190-198,208,222-223,225,310-351,353-355,373-378,479,518-541,599,723
+  s_710049919ff4e0::t_fa801ac2e72951 104-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "a7f03c21ad169e1ab68720afa4478687c468a45d",
+  "prompts": {},
+  "sessions": {
+    "s_710049919ff4e0": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d6a99ea1-0bb7-4daf-a8c2-5306455ec6a3",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_fa801ac2e72951": 85
+  }
+}

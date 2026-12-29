@@ -1,0 +1,26 @@
+tests/unit_tests/transformer/grad_acc/test_grad_acc_integration.py
+  s_ed9f91fe64f68c::t_b1b0dd001a9933 890,956,1006
+tests/unit_tests/transformer/test_grad_acc_functions.py
+  s_ed9f91fe64f68c::t_b1b0dd001a9933 118
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  s_ed9f91fe64f68c::t_b1b0dd001a9933 99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "99dacb61f073d0250a42b5d0ee62db36b7e6863e",
+  "prompts": {},
+  "sessions": {
+    "s_ed9f91fe64f68c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27289-bea8-7632-b063-3a560003733b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b1b0dd001a9933": 40
+  }
+}

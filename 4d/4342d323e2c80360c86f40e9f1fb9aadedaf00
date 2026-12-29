@@ -1,0 +1,34 @@
+megatron/core/distributed/distributed_data_parallel.py
+  h_92c7f15f5e2db7 978-981,984-986
+megatron/core/distributed/distributed_data_parallel_config.py
+  h_92c7f15f5e2db7 149-150,197,204-206
+megatron/core/distributed/param_and_grad_buffer.py
+  h_92c7f15f5e2db7 177-178,180,312,326-328,415,459-463,518-525,682,720-737,740,969
+megatron/core/optimizer/optimizer.py
+  h_92c7f15f5e2db7 602-604,1336
+megatron/core/optimizer/optimizer_config.py
+  h_92c7f15f5e2db7 69-70,187,340-341
+megatron/training/arguments.py
+  h_92c7f15f5e2db7 565-566
+tests/unit_tests/distributed/test_layerwise_param_gather_memory.py
+  h_92c7f15f5e2db7 4,27,46,56,286-295,331-334,358,381,385-389,393-396,441-445,460,490-492,537-653
+tests/unit_tests/distributed/test_mxfp8_weight_2d_grad_buffer_cuda.py
+  h_92c7f15f5e2db7 1-198
+tests/unit_tests/test_mxfp8_weight_2d_init.py
+  h_92c7f15f5e2db7 68-88,315,326,328,342
+tests/unit_tests/test_mxfp8_weight_2d_optimizer.py
+  h_92c7f15f5e2db7 99-100,123-127
+tools/compare_tensor_inspector.py
+  h_92c7f15f5e2db7 1-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "4d4342d323e2c80360c86f40e9f1fb9aadedaf00",
+  "prompts": {},
+  "humans": {
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    }
+  }
+}

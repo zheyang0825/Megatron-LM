@@ -1,0 +1,25 @@
+components/antmmf/tests/antvl/data/dataset/test_ratio_dataset.py
+  s_4d05e710f8401e::t_0c751c2b52374e 2409,2413
+  s_4d05e710f8401e::t_f9b5ceab4337cf 19,2407-2408,2410-2412,2414-2433
+  s_4d05e710f8401e::t_4cd726d5900a23 2434-2435
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e2414f4a77696e799e44c9b7dce6c9f54cdb2e03",
+  "prompts": {},
+  "sessions": {
+    "s_4d05e710f8401e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277ac-af1d-7451-914b-387f01f61949",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c751c2b52374e": 127,
+    "t_f9b5ceab4337cf": 126
+  }
+}

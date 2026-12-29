@@ -1,0 +1,30 @@
+megatron/core/transformer/decoder_loop_alf.py
+  s_227e5b5cf83ca3::t_8007c4ea107b60 23-191,371-372,374,532,535-555,557-564
+tests/unit_tests/transformer/test_decoder_loop.py
+  s_227e5b5cf83ca3::t_1034ab246e5c55 2163-2236,2238-2241,2243-2291
+  s_227e5b5cf83ca3::t_4cc3970ed34f75 2237,2242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "fc5a413e90104f40da7c6d063e537605f60c2a65",
+  "prompts": {},
+  "sessions": {
+    "s_227e5b5cf83ca3": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "6476d4e7-8126-4ecb-ada2-d246a6284489",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "tangxuan.tx <tx554806@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1034ab246e5c55": 143,
+    "t_4cc3970ed34f75": 143,
+    "t_51dc149c596c26": 142,
+    "t_8007c4ea107b60": 143,
+    "t_d0255f986c090a": 143,
+    "t_f67b78acfbac67": 140
+  }
+}

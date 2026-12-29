@@ -1,0 +1,18 @@
+docs/lingep_paper_archive/experiments/E4_network_and_sync_ablation.md
+  h_11c2160c4efe2b 1-8,10,14,16-19,23,25,27-32,34,36-37,39,41,43,45-51,57-60
+docs/lingep_paper_archive/figures/Fig06_network_auto_and_barrier_free.md
+  h_11c2160c4efe2b 1,4-5,10,12-15,19-32,38-40
+docs/lingep_paper_archive/figures/README.md
+  h_11c2160c4efe2b 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "3a56192968ba5f90e837f02dcb9c054b1d210947",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

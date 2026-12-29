@@ -1,0 +1,25 @@
+megatron/core/transformer/moe/r3_fusion.py
+  s_cb97a77236bf4f::t_dd0381423637c2 4,22-25,86-92,94-97
+tests/unit_tests/transformer/moe/test_moe_router_r3_fusion.py
+  s_cb97a77236bf4f::t_dd0381423637c2 3,240-242,284-289
+  s_cb97a77236bf4f::t_37866a223a29a7 290-291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "dd936403a128076a19dfb59d1326bed86c472501",
+  "prompts": {},
+  "sessions": {
+    "s_cb97a77236bf4f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fa376-fcc4-7592-ade9-ffb48d02fabe",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_dd0381423637c2": 61
+  }
+}

@@ -1,0 +1,29 @@
+tests/unit_tests/transformer/moe/test_deepep_buffer_prewarm.py
+  s_e00d49adfdf7e0::t_e7bc2164c2ee34 1-230
+megatron/core/transformer/moe/token_dispatcher.py
+  s_e00d49adfdf7e0::t_bd9a54af20c33a 1583,1588-1596,2040-2043,2047-2057
+  s_e00d49adfdf7e0::t_c2b7958624a6dc 26,33
+  s_e00d49adfdf7e0::t_b52d43f849da8b 2409-2421,2423,2426-2437,2439-2448,2450-2460,2468-2471,2476-2489
+  s_e00d49adfdf7e0::t_bfe2c0830003a4 1584-1587,2044-2046
+  s_e00d49adfdf7e0::t_27a53f2407d747 2422,2424-2425,2438,2449,2461-2467
+  s_e00d49adfdf7e0::t_1da76008ce989b 2472-2475
+  s_e00d49adfdf7e0::t_be9bb14410d936 2058
+megatron/training/training.py
+  s_e00d49adfdf7e0::t_40164063208744 1767-1771,1776-1781,1783-1786
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "04b34870392a92d93dd2f64031ab424324ec6e65",
+  "prompts": {},
+  "sessions": {
+    "s_e00d49adfdf7e0": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a27da8-34ad-76cd-b967-b58f3c815a16",
+        "model": "claude-opus-5"
+      },
+      "human_author": null
+    }
+  }
+}

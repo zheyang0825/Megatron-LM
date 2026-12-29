@@ -1,0 +1,58 @@
+megatron/core/ssm/kda.py
+  s_23c5692385e433::t_cdb0590ae0944f 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "12232a8b42032a1cf61185291ec8c36c1063f026",
+  "prompts": {},
+  "sessions": {
+    "s_23c5692385e433": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2822e-3d6e-7170-bf09-1819a915236e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "卧云 <yyf548747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_051d38e5adb77a": 5,
+    "t_06dc3171f21ec0": 5,
+    "t_0bfa942873dd7e": 5,
+    "t_0db8b4f856a660": 5,
+    "t_2b7a3a0cc4a066": 6,
+    "t_341c72ae757e54": 4,
+    "t_37c2530a5ba0a6": 6,
+    "t_3d71f951215c7c": 5,
+    "t_4373325dc69379": 6,
+    "t_458d9435764e71": 5,
+    "t_4bcee6d49cac3c": 5,
+    "t_52d39a535e8592": 5,
+    "t_5e33c9491544a6": 6,
+    "t_62b383e7c95d72": 5,
+    "t_6726add7444245": 6,
+    "t_6fc8b7926864fa": 6,
+    "t_8795cb4b882483": 5,
+    "t_94b65bcfb0f29e": 5,
+    "t_99e0b77d53b7e4": 5,
+    "t_a5e66b5e259407": 4,
+    "t_b2e3d471ab755c": 5,
+    "t_b38b4a7380c9b8": 6,
+    "t_b4de7532a178fa": 5,
+    "t_b9d0b987434f02": 5,
+    "t_ba4349f5bd2ab9": 6,
+    "t_bcca260e19f554": 5,
+    "t_c3771b9749ba56": 4,
+    "t_c5297204586550": 6,
+    "t_c99ae593771857": 6,
+    "t_d0cd344a2112b6": 6,
+    "t_d29c95755ae0b8": 5,
+    "t_e519a41a1eb6f1": 5,
+    "t_f28e486add6c1f": 6,
+    "t_f54a0974e57a2c": 5,
+    "t_f6a6a8c306120b": 6,
+    "t_f879b2cd9419e2": 6,
+    "t_fb781ef41bbc7e": 5
+  }
+}

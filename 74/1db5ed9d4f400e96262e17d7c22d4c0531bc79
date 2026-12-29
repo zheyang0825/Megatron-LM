@@ -1,0 +1,31 @@
+megatron/core/transformer/transformer_config.py
+  s_8fada893402925::t_6a9ebfbf3fb763 736-741,2673
+tests/standalone/test_mok_backend_cpu.py
+  s_8fada893402925::t_73848bbc2761ab 64-94
+megatron/training/arguments.py
+  s_8fada893402925::t_6a9ebfbf3fb763 3944-3947
+megatron/core/transformer/moe/mok_routed.py
+  s_8fada893402925::t_6a9ebfbf3fb763 38-50,111-112
+tests/standalone/test_mok_grouped_wgrad_cpu.py
+  s_8fada893402925::t_73848bbc2761ab 186-187,220,257-258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "741db5ed9d4f400e96262e17d7c22d4c0531bc79",
+  "prompts": {},
+  "sessions": {
+    "s_8fada893402925": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a108-7006-7841-b1b1-769fe17d70dc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6a9ebfbf3fb763": 4,
+    "t_73848bbc2761ab": 4
+  }
+}

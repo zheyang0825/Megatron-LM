@@ -1,0 +1,24 @@
+megatron/core/transformer/moe/lingep/rdma_calibration.py
+  h_2de9348b9ff0be 1-114
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_2de9348b9ff0be 3,164-179
+megatron/core/transformer/moe/lingep/training.py
+  h_2de9348b9ff0be 390-395,452-470,591
+megatron/core/transformer/transformer_config.py
+  h_2de9348b9ff0be 1787-1792
+megatron/training/arguments.py
+  h_2de9348b9ff0be 4385-4388
+tests/unit_tests/transformer/moe/test_lingep_rdma_calibration.py
+  h_2de9348b9ff0be 1-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e20742cc63233c84d0ade84fc990d8015d460135",
+  "prompts": {},
+  "humans": {
+    "h_2de9348b9ff0be": {
+      "author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

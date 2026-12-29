@@ -1,0 +1,39 @@
+megatron/core/cp_training_comparison.py
+  s_265c708da658f1::t_80422bee5d0960 12,86-87,92-93
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_265c708da658f1::t_e5850ac33b4762 96,374
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_265c708da658f1::t_ce815fc400a41d 219,1473,1491-1495,3052,3206,4449-4450,4932,4934-4935,4938-4941,4944
+megatron/core/extensions/sparse_attention/dsa_mxfp8_cp.py
+  s_265c708da658f1::t_073c4f688f01ef 107-217
+megatron/core/extensions/transformer_engine.py
+  s_265c708da658f1::t_fe4c59c40f5953 1347-1348,1351-1353,1393,1395
+megatron/core/ssm/fla_kda_dispatch.py
+  s_265c708da658f1::t_8cd9a79ea15a12 51,108-109
+megatron/core/ssm/kda.py
+  s_265c708da658f1::t_6d5a452321af67 1526,1536
+megatron/core/transformer/transformer_config.py
+  s_265c708da658f1::t_94baba6e1a52ad 678-680,2244-2245
+megatron/training/arguments.py
+  s_265c708da658f1::t_98ffb0a25b8a46 3207-3209
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_265c708da658f1::t_1a75064ef26c1e 287
+tests/unit_tests/extensions/test_dsa_mxfp8_cp.py
+  s_265c708da658f1::t_33b24beddcaf00 66-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "ef7230f44654ec9944fbf23e258201f8556f5958",
+  "prompts": {},
+  "sessions": {
+    "s_265c708da658f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298c5-8399-7570-a573-9b9d58fb3e4c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+megatron/training/training.py
+  s_1412b8788eb0d2::t_66e5b63cd894ee 1432-1433
+tests/unit_tests/pipeline_parallel/test_bootstrap_warmup_sideband_cpu.py
+  s_1412b8788eb0d2::t_7004f21249aa42 11,94,97,348-370,375-377,379-380
+  s_1412b8788eb0d2::t_66e5b63cd894ee 371-374,378
+  s_1412b8788eb0d2::t_dee341bc264214 381-382
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "993e32594d2595e00333554f5c6844667a2a987d",
+  "prompts": {},
+  "sessions": {
+    "s_1412b8788eb0d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29b72-d30e-7563-8c7e-16e88ef1a8e5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_66e5b63cd894ee": 1,
+    "t_7004f21249aa42": 1
+  }
+}

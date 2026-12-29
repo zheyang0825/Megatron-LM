@@ -1,0 +1,38 @@
+tests/unit_tests/test_layer_wise_muon_optimizer.py
+  s_034bf1f9e6576e::t_8c94dfb8a1aa12 930-931,969-980,983-984
+components/atorch/atorch/utils/virtual_optimizer/patch_utils.py
+  s_034bf1f9e6576e::t_d7695b4d2b05d7 357-359,362-365,371-372,402-409
+  s_034bf1f9e6576e::t_c775c1bff7e4a9 410
+megatron/core/optimizer/__init__.py
+  s_034bf1f9e6576e::t_9b9b9272815b30 812-813
+  s_034bf1f9e6576e::t_d7695b4d2b05d7 831-832,851
+megatron/core/optimizer/replica_sync.py
+  s_034bf1f9e6576e::t_d7695b4d2b05d7 57-59
+  s_034bf1f9e6576e::t_8c94dfb8a1aa12 56
+components/atorch/atorch/tests/common_tests/layerwise_virtual_optimizer_test.py
+  s_034bf1f9e6576e::t_8c94dfb8a1aa12 25-26,71-82,84-86,122
+  s_034bf1f9e6576e::t_d7695b4d2b05d7 107,116,183-185,187-190,198,237-241,243-249
+components/atorch/atorch/utils/virtual_optimizer/megatron_virtual_optimizer.py
+  s_034bf1f9e6576e::t_d7695b4d2b05d7 293,301
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "279238a05378ce2be24c180f1b75d05e3beabd17",
+  "prompts": {},
+  "sessions": {
+    "s_034bf1f9e6576e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac79-e304-7c51-9e27-0e0ec3d0122f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8c94dfb8a1aa12": 169,
+    "t_9b9b9272815b30": 169,
+    "t_d7695b4d2b05d7": 169
+  }
+}

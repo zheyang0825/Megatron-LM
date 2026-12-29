@@ -1,0 +1,19 @@
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_cb3aadc5a7d0ac::t_0adc8070351eba 517-518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "94138b0eab874ce12c227765e9364ac1e1b9e489",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

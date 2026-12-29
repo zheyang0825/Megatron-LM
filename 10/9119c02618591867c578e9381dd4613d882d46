@@ -1,0 +1,32 @@
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_564b6d8ac39f0b::t_59ec05c4848b0f 1527-1528,1531,1539,2198-2200,2219,2225-2230
+  s_564b6d8ac39f0b::t_a5efb8d5366825 1534-1537,2135-2140,2173-2176,2178-2179
+  s_564b6d8ac39f0b::t_b10afc0a521111 2121-2122,2127-2134,2141,2189-2191,2201,2203-2208,2211,2220-2223
+docs/moe_scheduler_lingep.md
+  s_564b6d8ac39f0b::t_2868db15cbeefc 98-104
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_564b6d8ac39f0b::t_347711d166747d 1109-1110,1657-1660,1670-1671,1680,1703-1707,1709-1711,1797-1800,1802,1804-1805,1840
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "109119c02618591867c578e9381dd4613d882d46",
+  "prompts": {},
+  "sessions": {
+    "s_564b6d8ac39f0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b403-c8a7-7df2-9789-9d14af307b26",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_2868db15cbeefc": 11,
+    "t_347711d166747d": 11,
+    "t_59ec05c4848b0f": 11,
+    "t_a5efb8d5366825": 20,
+    "t_b10afc0a521111": 11
+  }
+}

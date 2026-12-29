@@ -1,0 +1,23 @@
+tests/unit_tests/extensions/test_dsa_sparse_backward.py
+  s_d67390870eba46::t_12629d42e1a830 97-98,103,146-149
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_d67390870eba46::t_12629d42e1a830 334,340,365,2468-2475
+tests/unit_tests/extensions/test_flash_mla_native_h96_adapter.py
+  s_d67390870eba46::t_12629d42e1a830 1-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eb0d8e7e2c82fa3ca9b451d29b7fd077ab9c0fb8",
+  "prompts": {},
+  "sessions": {
+    "s_d67390870eba46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c2e-6014-72c2-8b4a-54ba4303616f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

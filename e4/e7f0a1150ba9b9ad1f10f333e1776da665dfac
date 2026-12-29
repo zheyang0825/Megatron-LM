@@ -1,0 +1,129 @@
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_5e1a7d85ffd69e::t_cc91784d7cd370 562-570
+  s_5e1a7d85ffd69e::t_c34f62cc7db9f8 556
+  s_5e1a7d85ffd69e::t_d47fe554b10b5f 571-576
+  s_5e1a7d85ffd69e::t_eb622ed54c7bec 647-652
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 82-86,530-555,557-561,577-635
+  s_5e1a7d85ffd69e::t_7aea65802d0982 636-637
+megatron/training/arguments.py
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 4566-4571
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_5e1a7d85ffd69e::t_64b523ffdd8117 101-102
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 103-104,108,223-228,230,232,244-246,492,497-498,548-552,563,565-566,737-741
+megatron/core/transformer/moe/deepep_overlap.py
+  s_5e1a7d85ffd69e::t_d67637cb2d9d55 44-60,80-84,86-88,90-95
+  s_5e1a7d85ffd69e::t_5ab89100b6253c 61,73-75
+  s_5e1a7d85ffd69e::t_cc91784d7cd370 62-72,76-79,85
+  s_5e1a7d85ffd69e::t_c29781d28f9a33 89,267-268
+megatron/core/transformer/moe/router.py
+  s_5e1a7d85ffd69e::t_c34f62cc7db9f8 538-539,1754-1756
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 38,61,65,67-68,71,75-83,94,96-97,100-107,109,1165,1179-1181,1240,1242,1465-1469,1485-1486,1581-1583,1642-1644,1646,1649-1652,1793-1796,1903-1906,2074,2098,2139-2141,2176,2223-2225
+  s_5e1a7d85ffd69e::t_cc91784d7cd370 1161-1163,1177-1178
+  s_5e1a7d85ffd69e::t_c29781d28f9a33 2130-2131,2133,2136-2137,2172
+megatron/core/transformer/moe/moe_scheduler_shadow.py
+  s_5e1a7d85ffd69e::t_c29781d28f9a33 57-61
+tests/unit_tests/transformer/test_decoder_loop.py
+  s_5e1a7d85ffd69e::t_60f8f180e089b3 175,191-208
+  s_2da2c8fe3662ac::t_5900d4bfc0bd8c 209-210
+megatron/core/transformer/moe/moe_layer.py
+  s_5e1a7d85ffd69e::t_5ab89100b6253c 902-906
+  s_5e1a7d85ffd69e::t_c29781d28f9a33 900-901,907,1733-1735
+  s_5e1a7d85ffd69e::t_c34f62cc7db9f8 96,102,1875,1878-1879
+  s_5e1a7d85ffd69e::t_d67637cb2d9d55 97-101,103,833-837,846-850,1866-1872,1876-1877
+  s_61f62b47908c19::t_248ca22e5f5888 1880
+megatron/core/transformer/moe/moe_utils.py
+  s_5e1a7d85ffd69e::t_40fcf9ccb21c07 929-933,935,939-940,942,944,948-950,955-957,1010,1013-1016,1027-1042,1046-1047,1103-1104
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 7,157-158,177-179,208,213,852-928,934,936-938,941,943,945-947,951-954,958-960,976-977,997-1000,1004-1007,1018-1025,1084-1090,1092-1098,1894-1896,2048-2053
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  s_5e1a7d85ffd69e::t_7791858e92d711 159-167,180,195
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 152-154
+megatron/core/transformer/transformer_config.py
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 1698-1701,2498,2506
+  s_5e1a7d85ffd69e::t_c29781d28f9a33 3235-3237
+megatron/core/transformer/moe/token_dispatcher.py
+  s_5e1a7d85ffd69e::t_64b523ffdd8117 2422-2424
+  s_5e1a7d85ffd69e::t_c29781d28f9a33 117-118,196,208,212
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 84,113-116,129,134-136,149,154-195,197-207,209-211,213-246,1268-1273,1416-1421,1729-1734,2375-2380,2386-2388,2390-2397,2400,2409
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_5e1a7d85ffd69e::t_c29781d28f9a33 1195,1300,1305,1330
+megatron/core/transformer/decoder_loop_metrics.py
+  s_5e1a7d85ffd69e::t_60f8f180e089b3 110-116
+tests/unit_tests/transformer/moe/test_moe_scheduler.py
+  s_5e1a7d85ffd69e::t_a6c0b1264c51ff 17,232-260
+  s_5e1a7d85ffd69e::t_dbf7f6ca6c91ee 261-262
+tests/unit_tests/transformer/moe/test_deepep_compact_metadata.py
+  s_5e1a7d85ffd69e::t_5ab89100b6253c 223-249
+  s_5e1a7d85ffd69e::t_c29781d28f9a33 835
+  s_5e1a7d85ffd69e::t_cc91784d7cd370 869-890
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 7,17,22,29,40,43-71,75-76,80-122,128-141,169,175-222,250-332,345-648,696,716-717,721,724,729-750,775,778-800,802-803,806-834,836-859,862-864,866
+  s_5e1a7d85ffd69e::t_a6c0b1264c51ff 333-344,865
+  s_5e1a7d85ffd69e::t_31f002c68c5e72 891-917
+  s_61f62b47908c19::t_8733b0a60bdf2f 867-868
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_5e1a7d85ffd69e::t_a6c0b1264c51ff 629-650
+tests/unit_tests/transformer/moe/test_save_router_monitor_metrics_triton_opt.py
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 228
+  s_5e1a7d85ffd69e::t_eb622ed54c7bec 102,105-106,151-157
+  s_5e1a7d85ffd69e::t_bc75574b97f0eb 158
+tests/unit_tests/transformer/moe/test_token_dispatcher.py
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 136,443,481-483,567-575,577-648
+  s_5e1a7d85ffd69e::t_c34f62cc7db9f8 576
+  s_5e1a7d85ffd69e::t_eb622ed54c7bec 462-463
+  s_5e1a7d85ffd69e::t_d979451e0e7de3 649
+megatron/core/transformer/moe/moe_scheduler.py
+  s_5e1a7d85ffd69e::t_c29781d28f9a33 272-285,287-291
+megatron/core/transformer/moe/README.md
+  s_5e1a7d85ffd69e::t_d67637cb2d9d55 549,566-570,573-581
+  s_5e1a7d85ffd69e::t_eb622ed54c7bec 571-572
+  s_5e1a7d85ffd69e::t_2f4be90be52cc5 582
+tests/unit_tests/transformer/moe/test_routers.py
+  s_5e1a7d85ffd69e::t_384656fcdbacd3 612,616-617,645,649-650,675,679-680,766-769,772,786-788,790
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e4e7f0a1150ba9b9ad1f10f333e1776da665dfac",
+  "prompts": {},
+  "sessions": {
+    "s_2da2c8fe3662ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb79-d6cb-77e3-aec9-3c322ae18cd2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_5e1a7d85ffd69e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb78-7853-7252-b261-4fdd7614d7ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_61f62b47908c19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b154-4f73-7c02-9be7-8a2b850bb16c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_31f002c68c5e72": 1,
+    "t_384656fcdbacd3": 1,
+    "t_40fcf9ccb21c07": 1,
+    "t_5ab89100b6253c": 1,
+    "t_60f8f180e089b3": 1,
+    "t_64b523ffdd8117": 1,
+    "t_7791858e92d711": 1,
+    "t_a6c0b1264c51ff": 1,
+    "t_c29781d28f9a33": 1,
+    "t_c34f62cc7db9f8": 1,
+    "t_cc91784d7cd370": 1,
+    "t_d47fe554b10b5f": 1,
+    "t_d67637cb2d9d55": 1,
+    "t_eb622ed54c7bec": 1
+  }
+}

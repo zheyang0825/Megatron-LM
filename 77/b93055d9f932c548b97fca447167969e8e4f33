@@ -1,0 +1,22 @@
+megatron/core/transformer/dualsplit.py
+  s_c819aac9096ed1::t_0fc8238b534fcd 1712-1715,1717,1734-1736
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "77b93055d9f932c548b97fca447167969e8e4f33",
+  "prompts": {},
+  "sessions": {
+    "s_c819aac9096ed1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f226cf41-ecd6-4ab6-be0f-5533d11628f6",
+        "model": "antchat/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "鑫合 <jiangxiaowen.jxw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0fc8238b534fcd": 64
+  }
+}

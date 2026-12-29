@@ -1,0 +1,36 @@
+components/atorch/atorch/ops/__init__.py
+  s_17b39c8a888443::t_03c40ceace9e2a 15-20
+components/atorch/atorch/ops/cublast/cublaslt_ops_bind.cpp
+  s_17b39c8a888443::t_e9bc8d6bc3ae0d 5,16-17,62,66-87,89,92-108,116,118-119,138-151,156,166,183-190,192-195,213-227,236,239-240,254-255,257,272,274-276,281-290,292-301,303-312,314-322
+components/atorch/atorch/ops/cublast/grouped_mxfp8_matmul.cu
+  s_17b39c8a888443::t_5b1d60060cffd4 14,18,24-26,35-36,38-39,42,46,67-71,75,88-97,99-103,105-107,114-116,119-122,124,126-132,137-138,161,165-166,188-194,197-198,201-202,220,223-224,240,243-248,250-251,254
+components/atorch/atorch/ops/cublast/grouped_mxfp8_matmul.h
+  s_17b39c8a888443::t_081176c368c4e8 10,16,22-28
+components/atorch/atorch/tests/common_tests/fp8/test_act_grouped_mxfp8_gemm.py
+  s_17b39c8a888443::t_96aac00ffeec98 1,9-16,20-21,24-26,28,30-31,35-44,59,74-76,108,112,116,122,125,128-130,133-134,136-139,142,144-145,159-161,164,170-171,176-178,181-182,187-202,204,209-215,218,236-237,240-241,247,276-279,282,287,291,298,305-307,310-316
+components/atorch/atorch/tests/common_tests/test_mxfp8_ops_interface.py
+  s_17b39c8a888443::t_8b73e55b959298 1,7-11,13-21,23-25
+components/atorch/setup.py.tpl
+  s_17b39c8a888443::t_66f46f8367f8d6 73-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a14272a83aa71b58ef8cc492dbb72b6f37d3b6bc",
+  "prompts": {},
+  "humans": {
+    "h_10bed068909023": {
+      "author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_17b39c8a888443": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb27-6a55-7ea2-ab1b-d8fc10db5ec1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+tests/unit_tests/diagnostics/test_external_cuda_memory.py
+  s_c8143354274f3d::t_6f3e5edc506f41 297-299
+tests/unit_tests/transformer/moe/test_deepep_timeout.py
+  s_c8143354274f3d::t_7f394106547ca7 82
+tests/unit_tests/distributed/test_comm_bootstrap.py
+  s_4d05e710f8401e::t_d85576edab5883 28-141
+megatron/core/distributed/comm_bootstrap.py
+  s_4d05e710f8401e::t_d85576edab5883 46,72,150-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1d3d34d85ad5861799c90ded57e318caefe25b21",
+  "prompts": {},
+  "humans": {
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_4d05e710f8401e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277ac-af1d-7451-914b-387f01f61949",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    },
+    "s_c8143354274f3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283ca-22b8-7820-849b-07b5065dafbc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00d9e9bfa45a39": 97,
+    "t_10866d48e56a45": 97,
+    "t_20f0871fde0e37": 96,
+    "t_29feb0fd0d9696": 83,
+    "t_3454f3028eed26": 90,
+    "t_4474504ca620b5": 83,
+    "t_46e66fb0f3fe2e": 92,
+    "t_4aac35116e96dc": 96,
+    "t_6523f3b5857a9c": 75,
+    "t_68d7bf3dd13f64": 75,
+    "t_7e8f6af480b2d5": 83,
+    "t_9aa6b27a2a13d5": 89,
+    "t_a134dcf2cfdc48": 96,
+    "t_b5c15d437d02ba": 97,
+    "t_b80ff86aa661a2": 75,
+    "t_c0b7e66a453f3f": 75,
+    "t_d85576edab5883": 111,
+    "t_e0820997b5e589": 96,
+    "t_f40c37d83c62d8": 84
+  }
+}

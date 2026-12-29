@@ -1,0 +1,31 @@
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_9c195783609123::t_1335b88875a0eb 7,534-575,584,589-608,658,664-665,684,716-718,750-753,759,761-762,767,769,775,779-781,793-812,817,819,826,830-834,853-854,856,860,862-863,872-873,877-878,881,884,886,993,1009,1029-1033,1055,1058,1063,1103,1123-1125,1194,1208,1219,1226,1230,1242,1292,1297,1305,1315,1324,1330,1334,1336,1348,1350-1351,1368,1370,1372,1374,1378,1387,1390,1406,1410,1412,1417,1421,1423,1434,1453,1462-1463,1479-1480,1502,1518,1548,1556,1562,1575,1584,1623,1639,1659,1677
+megatron/core/transformer/moe/lingep/flexible_gemm.py
+  s_9c195783609123::t_e44566d107b813 20-23,37-41
+megatron/core/transformer/moe/lingep/calibration.py
+  s_9c195783609123::t_1092ddfdf90af6 51,114,120,122,128,134,136,151
+megatron/core/transformer/moe/lingep/prefetch_schedule.py
+  s_9c195783609123::t_d41d37ffcc90d2 344-346,352-355
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d4966ccbc8aae80eb2958bb361903c51c8d7fbbb",
+  "prompts": {},
+  "sessions": {
+    "s_9c195783609123": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "fd8112a8-2a2c-4e4f-a54d-f23021d3161a",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_1092ddfdf90af6": 2,
+    "t_1335b88875a0eb": 2,
+    "t_d41d37ffcc90d2": 2,
+    "t_e44566d107b813": 2
+  }
+}

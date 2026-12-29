@@ -1,0 +1,69 @@
+megatron/core/dist_checkpointing/strategies/filesystem_async.py
+  h_9df5503c94b8f9 39-43,45,90
+megatron/training/arguments.py
+  h_9df5503c94b8f9 3576-3578
+tests/unit_tests/dist_checkpointing/test_filesystem_async.py
+  h_9df5503c94b8f9 13,17,19,40-90
+megatron/core/models/vision/qwen3_vit_model.py
+  s_416879418d52d2::t_baefbcac4230f0 19,57-101,1263-1270,1274-1276,1284-1285,1308,1310
+tests/unit_tests/models/test_qwen3_vit_local_merger_cp.py
+  s_416879418d52d2::t_005fa9513a624f 168
+tests/unit_tests/models/test_qwen3_vit_reorder_cpu.py
+  s_416879418d52d2::t_d74db49f629b91 14,188-190,193,216,238,324-326,330-373
+megatron/core/ssm/cudnn_kda_cp.py
+  s_30841fc8bd9c5d::t_abf701deb4bab3 62-63,255-256,259-260,382-383,396-403,458-459,463-470,536-537,547-548,576-577,595-602,653-654,672-679,697-698,715-716,755-756,778-779,834-835
+tests/unit_tests/ssm/test_cudnn_kda_cp_boundaries.py
+  s_30841fc8bd9c5d::t_acffb34e3c74ea 572-681
+megatron/core/ssm/kda.py
+  s_30841fc8bd9c5d::t_78992dfca21566 1429-1433,1481-1486,1521-1522,1537-1538
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "351671f98a2a68cdf2ccc974607cb814f3692c54",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    },
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    },
+    "h_7615000277fe62": {
+      "author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    },
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    },
+    "h_e08869d2f317ec": {
+      "author": "泽艎 <zhenghuihuang.zhh@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_30841fc8bd9c5d": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "452e91d0-54de-4984-9bc2-6b11d8c831fc",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    },
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  }
+}

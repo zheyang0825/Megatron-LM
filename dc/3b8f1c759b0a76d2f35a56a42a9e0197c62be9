@@ -1,0 +1,25 @@
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_9c7a29780a98ba::t_29d05cea19c751 930,935,942-944,1007-1017
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_9c7a29780a98ba::t_942ccc1ba89c06 16,109-111,140-143,415-418,484-491
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "dc3b8f1c759b0a76d2f35a56a42a9e0197c62be9",
+  "prompts": {},
+  "sessions": {
+    "s_9c7a29780a98ba": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "5b56149e-b5be-4f17-a80b-25d92382bd82",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_29d05cea19c751": 10,
+    "t_942ccc1ba89c06": 10
+  }
+}

@@ -1,0 +1,31 @@
+megatron/core/extensions/fla.py
+  s_661ebccf727fae::t_6f86a9f0687d9d 1-24
+megatron/core/ssm/kda.py
+  s_661ebccf727fae::t_6f86a9f0687d9d 30,73
+tests/unit_tests/extensions/test_fla_import.py
+  s_661ebccf727fae::t_60438e6f57f9f7 1-20,24-52
+  s_661ebccf727fae::t_c1dfe3f8507fe7 21-23
+megatron/core/models/gpt/gpt_model.py
+  s_661ebccf727fae::t_6f86a9f0687d9d 14,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "812b3cf0c1e51d86c73287d0186c88f8073978e7",
+  "prompts": {},
+  "sessions": {
+    "s_661ebccf727fae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2995b-724f-7880-88e8-0950b64b957d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "卧云 <yyf548747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_60438e6f57f9f7": 16,
+    "t_6f86a9f0687d9d": 16,
+    "t_c1dfe3f8507fe7": 16
+  }
+}

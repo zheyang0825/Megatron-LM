@@ -1,0 +1,30 @@
+docs/lingep_paper_archive/01_experiment_ledger.md
+  h_11c2160c4efe2b 1,4-5
+docs/lingep_paper_archive/05_reproducibility_manifest.md
+  h_11c2160c4efe2b 1-134
+docs/lingep_paper_archive/README.md
+  h_11c2160c4efe2b 7-8,15,19-20
+docs/lingep_paper_archive/scripts/exp_a_arena_hbm.py
+  h_11c2160c4efe2b 1-141
+docs/lingep_paper_archive/scripts/exp_b1_arena_iso_hbm_v4.py
+  h_11c2160c4efe2b 1-360
+docs/lingep_paper_archive/scripts/parse_b200_v2.py
+  h_11c2160c4efe2b 1-102
+docs/lingep_paper_archive/scripts/run_b200_gpt_v3.sh
+  h_11c2160c4efe2b 1-126
+docs/lingep_paper_archive/scripts/run_b200_ling3_v3.sh
+  h_11c2160c4efe2b 1-214
+docs/lingep_paper_experiment_and_comparison_plan.md
+  h_11c2160c4efe2b 700-705
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "1f25cba9546a1e9f55d0d542ff339bfe5051f1f0",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

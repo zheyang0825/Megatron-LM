@@ -1,0 +1,38 @@
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_bea73bf63e0218::t_0061a91849dea3 180-183,234-243
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_bea73bf63e0218::t_0061a91849dea3 4878
+tests/unit_tests/extensions/test_dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_0061a91849dea3 513,623,1044,1380,1382-1387,1740,1742,1800-1803
+  s_bea73bf63e0218::t_47fce819f517b3 1107-1113,1115-1119,1121-1126,1128-1129,1132-1135,1137-1138,1140-1144,1148-1151,1153-1203
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_bea73bf63e0218::t_0061a91849dea3 1442-1447
+megatron/core/parallel_state.py
+  s_bea73bf63e0218::t_49372540e1f3ac 217-239,1131
+  s_bea73bf63e0218::t_0061a91849dea3 114-117,247,262-267,649-651,1083,1089-1091,1113-1130,1132-1134,1138,1785-1793,2580-2581
+  s_bea73bf63e0218::t_fd6b7bd4400ecd 2582
+megatron/core/extensions/sparse_attention/dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_0061a91849dea3 252,378-415,420-426,429-458,466,468,473-474,481-483,494,500,517,540-577,592,607,618,648,653,685,689,693-695,711,720,727,731,762,766,772-774,790,809,821,838,842,849,858,889,903,920,925
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b010a0e98bd65a234f3574940615120b96697e14",
+  "prompts": {},
+  "sessions": {
+    "s_bea73bf63e0218": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9cf5f495-75ba-4f67-993d-762f7c11c3e9",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0061a91849dea3": 45,
+    "t_3669b692f1e5cc": 45,
+    "t_47fce819f517b3": 45,
+    "t_49372540e1f3ac": 45
+  }
+}

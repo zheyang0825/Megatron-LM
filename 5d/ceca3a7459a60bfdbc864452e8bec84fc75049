@@ -1,0 +1,31 @@
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_cb3aadc5a7d0ac::t_401bcee3267e1b 1469,1771-1774
+megatron/core/transformer/moe/lingep/calibration.py
+  s_cb3aadc5a7d0ac::t_069ec94d75b329 1-240
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_cb3aadc5a7d0ac::t_fd23187561caf1 30,161-162,613-614,824-825,834,851-852,936-947,998,1065-1066,1111-1119,1125-1140,1408-1413,1419-1426,1428-1431,1448-1454,1460,1462-1472,1484-1486,1497-1499,1620,1626,1645,1650,1672,1678,1682-1717,1733-1734
+megatron/core/transformer/moe/lingep/training.py
+  s_cb3aadc5a7d0ac::t_9b13a3619902ed 17-22,359-364,393-401,1000-1001,1364-1405,1531-1534,1621-1622,1631-1633,1659-1662
+megatron/core/transformer/transformer_config.py
+  s_cb3aadc5a7d0ac::t_a59d0522489d60 1778-1783
+megatron/training/arguments.py
+  s_cb3aadc5a7d0ac::t_4e5bd24135344e 4378-4382
+tests/unit_tests/transformer/moe/test_lingep_online_calibration.py
+  s_cb3aadc5a7d0ac::t_93baa33079d861 1-433
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "5dceca3a7459a60bfdbc864452e8bec84fc75049",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+megatron/core/startup_timing.py
+  s_ae481bf61a56e9::t_7bcad5d0ef8885 6,13
+tests/unit_tests/dist_checkpointing/test_startup_timing.py
+  s_ae481bf61a56e9::t_6837b662e1174b 3-4,23,27-28,41,45-48,50-53,56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e7caf386c8b9be1df89a473350e1598eb36a6f81",
+  "prompts": {},
+  "sessions": {
+    "s_ae481bf61a56e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a35f-b56e-7d01-9e1d-7e9d7627911b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "qiukaida.qkd <qiukaida.qkd@antgroup.com>"
+    }
+  }
+}

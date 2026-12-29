@@ -1,0 +1,26 @@
+megatron/core/transformer/moe/fused_a2a.py
+  s_5e1a7d85ffd69e::t_82e7292934e0b0 496,532-536
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "807f2bc949e6d87f65f08b0350f74b30b3934101",
+  "prompts": {},
+  "sessions": {
+    "s_5e1a7d85ffd69e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb78-7853-7252-b261-4fdd7614d7ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_34481757f9b2a2": 1,
+    "t_82e7292934e0b0": 11,
+    "t_d078841c52ee73": 1,
+    "t_f3d116815195fc": 1,
+    "t_f79a153fb818af": 1
+  }
+}

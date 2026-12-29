@@ -1,0 +1,28 @@
+megatron/core/ssm/cudnn_kda_cp.py
+  s_30841fc8bd9c5d::t_abf701deb4bab3 62-63,255-256,259-260,382-383,396-403,458-459,463-470,536-537,547-548,576-577,595-602,653-654,672-679,697-698,715-716,755-756,778-779,834-835
+tests/unit_tests/ssm/test_cudnn_kda_cp_boundaries.py
+  s_30841fc8bd9c5d::t_acffb34e3c74ea 572-681
+megatron/core/ssm/kda.py
+  s_30841fc8bd9c5d::t_78992dfca21566 1429-1433,1481-1486,1521-1522,1537-1538
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "af902b62e488885f34364047feb878cb7d72064b",
+  "prompts": {},
+  "sessions": {
+    "s_30841fc8bd9c5d": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "452e91d0-54de-4984-9bc2-6b11d8c831fc",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_78992dfca21566": 31,
+    "t_abf701deb4bab3": 31,
+    "t_acffb34e3c74ea": 31
+  }
+}

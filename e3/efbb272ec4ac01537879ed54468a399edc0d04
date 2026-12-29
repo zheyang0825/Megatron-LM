@@ -1,0 +1,21 @@
+megatron/training/arguments.py
+  s_916369d6c3a82d::t_b62ec95ecb36b9 1357-1358,1361-1362,2920-2924
+tests/unit_tests/test_deterministic.py
+  s_916369d6c3a82d::t_4204bb214a11a8 71-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e3efbb272ec4ac01537879ed54468a399edc0d04",
+  "prompts": {},
+  "sessions": {
+    "s_916369d6c3a82d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a605-2c04-7c71-a3f4-360bf4c7788e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

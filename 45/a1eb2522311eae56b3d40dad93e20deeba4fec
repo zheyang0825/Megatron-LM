@@ -1,0 +1,27 @@
+megatron/core/transformer/moe/megakernel/README.md
+  s_eebdd8ec04ee92::t_49ae2a23c675c7 10-17
+megatron/core/transformer/moe/megakernel/mok/backend.py
+  s_eebdd8ec04ee92::t_e8c9b7bdf63d4a 11,93
+megatron/core/transformer/moe/megakernel/mok/environment.py
+  s_eebdd8ec04ee92::t_7195b430289018 1-107
+tests/unit_tests/transformer/moe/test_mok_backend_contracts.py
+  s_eebdd8ec04ee92::t_208c8e0862e578 27-31
+tests/unit_tests/transformer/moe/test_mok_backport.py
+  s_eebdd8ec04ee92::t_1f32605d45b677 5,7,12,162-166,207-284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "45a1eb2522311eae56b3d40dad93e20deeba4fec",
+  "prompts": {},
+  "sessions": {
+    "s_eebdd8ec04ee92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b5a8-f865-75a3-a64a-4fb2ab41700d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "梨茄 <hermit.ljy@antgroup.com>"
+    }
+  }
+}

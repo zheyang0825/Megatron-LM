@@ -1,0 +1,31 @@
+docs/lingep_paper_archive/figures/Fig07_overlap_waterfall_and_breakdown.md
+  s_b11c3a70af1265::t_d79413f5c6a6ba 4-5,34
+docs/lingep_paper_archive/figures/README.md
+  s_b11c3a70af1265::t_d4b9ffdcd57fd7 18
+docs/lingep_paper_archive/experiments/E5_overlap_and_quantization.md
+  s_b11c3a70af1265::t_66d4f98c3effa7 3,11,62-73,76,87
+docs/lingep_paper_archive/data/e5_overlap_e2e_summary.json
+  s_b11c3a70af1265::t_89ba0d246059ac 1-405
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bc35dc916746caa59527792da7dd26719265f972",
+  "prompts": {},
+  "sessions": {
+    "s_b11c3a70af1265": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "57582a05-ade9-49eb-a5ae-952206d83691",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_66d4f98c3effa7": 112,
+    "t_89ba0d246059ac": 112,
+    "t_d4b9ffdcd57fd7": 112,
+    "t_d79413f5c6a6ba": 112
+  }
+}

@@ -1,0 +1,32 @@
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_416879418d52d2::t_f6febf375bccfc 584-589,591-603
+tests/unit_tests/transformer/test_dsa_indexer_fp8_shapes.py
+  s_416879418d52d2::t_965499bcbea7db 3,12-13,51,69-73,78-103
+tests/unit_tests/transformer/test_dspark_swa_architecture.py
+  s_416879418d52d2::t_0dae44a7cc3e4d 5,99
+tests/test_dsa_multimodal_rope.py
+  s_416879418d52d2::t_8ffed5cda50ed1 15,187-213
+  s_416879418d52d2::t_6163f4835e65ce 214-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "ddede265a786655d5f655695622eb896613f011b",
+  "prompts": {},
+  "sessions": {
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0dae44a7cc3e4d": 212,
+    "t_8ffed5cda50ed1": 212,
+    "t_965499bcbea7db": 212,
+    "t_f6febf375bccfc": 212
+  }
+}

@@ -1,0 +1,53 @@
+tests/unit_tests/extensions/test_jit_utils.py
+  s_d881782059b826::t_ebda61a4568678 1-106
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_d881782059b826::t_158b96654626de 10-12,83-86,140-144,150-163,210-211
+  s_d881782059b826::t_4429b517a6a1a5 13,146-149,168-173
+  s_d881782059b826::t_71e542a7428d7e 166-167
+  s_d881782059b826::t_723a708defbdb3 164-165
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_d881782059b826::t_b0a5a45e39839d 487,489,494-495
+  s_d881782059b826::t_7f7d970b0b55be 395-397,399-404,421-424,429,433,435,440,447,452,456-459,461,490
+  s_d881782059b826::t_deaa66b15f4ab1 398
+  s_d881782059b826::t_ac58ccc604c61b 414,478-481
+  s_d881782059b826::t_158b96654626de 1,348,372-392
+  s_d881782059b826::t_6d5b8b82995c07 2,393-394,405-413,415-420,425-428,430-432,434,436-439,441-446,448-451,453-455,460,462-477,482-486,488,491-493
+  s_d881782059b826::t_e93af8a4dec7bd 496-497
+megatron/core/extensions/jit_utils.py
+  s_d881782059b826::t_158b96654626de 1-90
+aci_pipeline/config.yaml
+  s_d881782059b826::t_ebda61a4568678 163
+megatron/training/initialize.py
+  s_d881782059b826::t_71e542a7428d7e 403-414,416-425,429-436,438-444,498-502
+  s_d881782059b826::t_f8542106d0c0ea 415,426-428,437
+megatron/core/extensions/sparse_attention/dsa_cudnn_teacher_av.py
+  s_d881782059b826::t_158b96654626de 73,75-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "aed241c2616e079b3b5f457ea45773e23be0ee90",
+  "prompts": {},
+  "sessions": {
+    "s_d881782059b826": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a288cc-abe0-77a3-b456-97f752cdfcd0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_158b96654626de": 8,
+    "t_4429b517a6a1a5": 8,
+    "t_6d5b8b82995c07": 8,
+    "t_71e542a7428d7e": 8,
+    "t_7f7d970b0b55be": 8,
+    "t_ac58ccc604c61b": 8,
+    "t_b0a5a45e39839d": 8,
+    "t_deaa66b15f4ab1": 8,
+    "t_ebda61a4568678": 1,
+    "t_f8542106d0c0ea": 8
+  }
+}

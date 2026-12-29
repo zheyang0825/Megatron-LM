@@ -1,0 +1,64 @@
+docs/moe_scheduler_lingep.md
+  h_11c2160c4efe2b 8-10,13-30,36-51,92-102,127-130,162,178-182,198-204
+megatron/core/pipeline_parallel/schedules.py
+  h_11c2160c4efe2b 61-63,1616-1618,1657,1739-1741
+megatron/core/profiling.py
+  h_11c2160c4efe2b 199,212
+megatron/core/transformer/moe/README.md
+  h_11c2160c4efe2b 187-212
+megatron/core/transformer/moe/fused_moe_expert.py
+  h_11c2160c4efe2b 1589-1591,1600
+megatron/core/transformer/moe/lingep/calibration.py
+  h_11c2160c4efe2b 30,34,43,45,51,53
+megatron/core/transformer/moe/lingep/overlap.py
+  h_11c2160c4efe2b 1-221
+megatron/core/transformer/moe/lingep/prefetch_schedule.py
+  h_11c2160c4efe2b 66,75-76,105,117-118,244,248,281,288,308-309
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_11c2160c4efe2b 41-46,75,78,85-86,88-89,92-94,136-164,166-168,184-186,189,199-230,245-246,249,508-510,513,515-517,608,615,620-621,849-850,871-872,913,936,1076-1077,1106,1516-1523,1635,1724,1728
+megatron/core/transformer/moe/lingep/training.py
+  h_11c2160c4efe2b 30-31,146,152-172,192,237-238,247,253,261-266,268,272-280,303,308-309,311,332-341,345,347,349,361,367,384-385,387,405,407,411-413,417-443,459-463,491,512-521,523-529,531,860,1140,1145,1147-1152,1156,1166-1167,1196,1227-1228,1262-1266,1280-1281,1283,1298,1301-1304,1319,1321-1323,1325,1338-1346,1348,1351,1355-1356,1359-1360,1362,1365-1366,1448,1464-1467,1469-1471,1516,1521,1534
+megatron/core/transformer/moe/moe_scheduler.py
+  h_11c2160c4efe2b 31-40,865-872,879,884-887
+megatron/core/transformer/transformer_config.py
+  h_11c2160c4efe2b 1750-1752,1756,1762-1763,1765,1768-1769,1771-1772,1774-1775,1777-1778,1780-1781,1783-1784,1786-1787,1789-1790,1795-1796,1798-1799,1801-1802,1804-1805,1807-1808,3266-3296,3310-3313,3323-3324,3329-3332,3721,3724,3728-3731,3735,3737
+megatron/training/arguments.py
+  h_11c2160c4efe2b 4357-4359,4364,4370-4372,4374-4387,4389-4398,4403-4404
+megatron/training/yaml_arguments.py
+  h_11c2160c4efe2b 422,424
+tests/unit_tests/transformer/moe/lingep/test_flexible_gemm.py
+  h_11c2160c4efe2b 24,30-34,36-37
+tests/unit_tests/transformer/moe/lingep/test_prefetch_execution.py
+  h_11c2160c4efe2b 89,105,112,116,173
+tests/unit_tests/transformer/moe/lingep/test_prefetch_schedule.py
+  h_11c2160c4efe2b 13,16,60,74-79,90,97,142,147-148,150,162,164,170,191,194,196-197
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  h_11c2160c4efe2b 276-280,291
+tests/unit_tests/transformer/moe/test_lingep_arena_transport.py
+  h_11c2160c4efe2b 18-19,24-26,36,106,108-109,112-114,197-198,203-204,367,373,375-381,505-513,520-522,524,527-533
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  h_11c2160c4efe2b 37-41,116,118,121,131,140,166,169,178-201,204-205,250-251,262-269,275-280,283-285,287,385,418,549,553-555,557-562,566-567,570,599-602,606-607,609-614,616-619,621-622,624-626,628-629,632,636-646,649,652,665-667,675,688-689,692-694,704-705,713,718,720-723,726,733-734,736,738,747,752-753,755-756,830,981
+tests/unit_tests/transformer/moe/test_lingep_dispatch_overlap.py
+  h_11c2160c4efe2b 48-51,77,82,86-87
+tests/unit_tests/transformer/moe/test_lingep_fp4_transport.py
+  h_11c2160c4efe2b 107-109,134,141-143,145,148,151
+tests/unit_tests/transformer/moe/test_lingep_fp8_transport.py
+  h_11c2160c4efe2b 51,54,56-62,131-134,161-163,166-169,175,181
+tests/unit_tests/transformer/moe/test_lingep_online_calibration.py
+  h_11c2160c4efe2b 70,73-74,80,83,85,310,325-326,345,383,386
+tests/unit_tests/transformer/moe/test_lingep_pull_to_source.py
+  h_11c2160c4efe2b 15-16,19-20,23-28,34-36,59-64,73,81-83,88,94-100,107-117,119-122,126-127,132-142,160,182,186-188,190-191,193,196-198,200-205,211-216,219,221,225-227,229,239,255-256
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  h_11c2160c4efe2b 88,142-146,148-151,153-156,158,161-164,167,169-173,178-180,187-194,202-281,288,299-300,308,537,541-542,1152-1154,1989-1994,1997,2017,2019-2020,2030,2032,2034,2048-2071,2073-2074,2077,2096-2097,2359,2412-2413,2415-2416,2420,2451-2452,2454-2470
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "19f7551afe6f8c91559310909a4003173bc23100",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

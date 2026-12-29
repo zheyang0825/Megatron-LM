@@ -1,0 +1,41 @@
+megatron/core/transformer/moe/mok_routed.py
+  s_64281be4a3b9d8::t_e7a8af1d00465b 134-136
+  s_64281be4a3b9d8::t_ca8b025201fed9 9
+megatron/core/transformer/moe/mok_timeline.py
+  s_64281be4a3b9d8::t_ad2c62f4d04186 103
+  s_64281be4a3b9d8::t_e7a8af1d00465b 1-102,104-200
+  s_64281be4a3b9d8::t_0dec050c8f378b 201-207
+tools/mok_367507391/check_timeline.py
+  s_64281be4a3b9d8::t_e7a8af1d00465b 26-32,46
+  s_64281be4a3b9d8::t_9799a21212a001 23-25,39-44,49-50
+  s_64281be4a3b9d8::t_f6cc243f9dcec7 1-22,33-38,45,47-48,51-54
+tests/standalone/test_mok_timeline_cpu.py
+  s_64281be4a3b9d8::t_963e51038e5376 4-33,98-208
+  s_64281be4a3b9d8::t_9a7647d81ff9c0 66
+  s_64281be4a3b9d8::t_844751d2d00f9f 1-3,34-65,67-97,209-214
+megatron/core/transformer/moe/mok_backend.py
+  s_64281be4a3b9d8::t_41738fca8f6a5c 8,100,109-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "325eea3c78c97b2937e8c0cdc635a501cbe6bcf3",
+  "prompts": {},
+  "sessions": {
+    "s_64281be4a3b9d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d01-d4ba-7953-b87b-e8ee4a4cf1d7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_963e51038e5376": 9,
+    "t_9799a21212a001": 9,
+    "t_9a7647d81ff9c0": 9,
+    "t_ad2c62f4d04186": 9,
+    "t_e7a8af1d00465b": 9
+  }
+}

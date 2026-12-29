@@ -1,0 +1,30 @@
+megatron/core/distributed/comm_bootstrap.py
+  s_c8143354274f3d::t_f00469a7b93d7b 231,234,284,292,296,301-306,308-312,408,505,508,525,593,603,617,621
+tests/standalone/test_symmetric_bootstrap_p2p_cpu.py
+  s_c8143354274f3d::t_b4c9c8e7cb23d3 73,98-99,109,286,299,301,418,420
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "26bc802a61b30eff48d5933cd1c51eb15afdadb7",
+  "prompts": {},
+  "humans": {
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c8143354274f3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283ca-22b8-7820-849b-07b5065dafbc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b4c9c8e7cb23d3": 47,
+    "t_f00469a7b93d7b": 47
+  }
+}

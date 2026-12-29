@@ -1,0 +1,29 @@
+megatron/core/pipeline_parallel/schedules.py
+  s_0db0d4655d3b9f::t_c9de58047aff85 2074-2099,2101-2125
+megatron/core/tensor_parallel/checkpoint_manager.py
+  s_0db0d4655d3b9f::t_601026a6d3750a 931-934,936-937
+megatron/core/transformer/moe/README.md
+  s_0db0d4655d3b9f::t_6c404cf9a329c7 219,221-227
+megatron/core/transformer/transformer_config.py
+  s_0db0d4655d3b9f::t_0a85c19e66b8ae 1956,1958-1962,1971-1981
+tests/unit_tests/pipeline_parallel/test_noninterleaved_ep_recompute.py
+  s_0db0d4655d3b9f::t_70cbb16055f349 34,48-50,71,83,87-91,132-143,167-181,188-189,197-200,230,257-259,278-304
+tests/unit_tests/tensor_parallel/test_checkpoint_manager.py
+  s_0db0d4655d3b9f::t_97fbee122b3088 1366,1377-1387
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "56e4001c2375c792222205052fa1700fc6672bc5",
+  "prompts": {},
+  "sessions": {
+    "s_0db0d4655d3b9f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25de3-d1f4-7af2-9516-8e65c3f35850",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "ningyi <wangrao.wang@antgroup.com>"
+    }
+  }
+}

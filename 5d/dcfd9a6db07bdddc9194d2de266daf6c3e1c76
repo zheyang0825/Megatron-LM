@@ -1,0 +1,30 @@
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_564b6d8ac39f0b::t_347711d166747d 1109-1110,1657-1660,1670-1671,1680,1703-1707,1709-1711,1797-1800,1802,1804-1805,1840
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_564b6d8ac39f0b::t_b10afc0a521111 2119-2120,2125-2135,2167,2169,2179-2181,2191,2193-2198,2201,2210-2213
+  s_564b6d8ac39f0b::t_59ec05c4848b0f 1527-1528,1531,1534-1535,1537,2188-2190,2209,2215-2220
+docs/moe_scheduler_lingep.md
+  s_564b6d8ac39f0b::t_2868db15cbeefc 98-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5ddcfd9a6db07bdddc9194d2de266daf6c3e1c76",
+  "prompts": {},
+  "sessions": {
+    "s_564b6d8ac39f0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b403-c8a7-7df2-9789-9d14af307b26",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2868db15cbeefc": 11,
+    "t_347711d166747d": 11,
+    "t_59ec05c4848b0f": 11,
+    "t_b10afc0a521111": 11
+  }
+}

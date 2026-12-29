@@ -1,0 +1,22 @@
+megatron/core/optimizer_param_scheduler.py
+  s_b09ccf34c3b6e7::t_be43a52ca34e5b 286,288,295,302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6d4adc3f7c3d77f0ca7f97de5d552cf23e438782",
+  "prompts": {},
+  "sessions": {
+    "s_b09ccf34c3b6e7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69e2866a-ee8a-4583-8de2-3e88d1006c74",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "meilanyin.mly <meilanyin.mly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_be43a52ca34e5b": 17
+  }
+}

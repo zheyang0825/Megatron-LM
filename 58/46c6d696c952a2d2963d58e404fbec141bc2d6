@@ -1,0 +1,57 @@
+docs/lingep_paper_archive/TODO_optimizations_and_paper_fixes.md
+  s_b11c3a70af1265::t_24fab50ccb2360 110,116-117
+  s_9b06ffe3657ff2::t_932b44f3e77170 194-213,229
+  s_7f64e5ffe0e101::t_e13167749d2f37 11,13,16-17,214-228
+docs/lingep_paper_archive/experiments/E6_scalability_drift_overhead.md
+  s_b11c3a70af1265::t_07c96e2cce4341 3,87-119
+docs/lingep_paper_archive/figures/Fig08_ablation_drift_micro_and_overhead.md
+  s_b11c3a70af1265::t_c2ec5499ebfa50 4-5,36,38-46,53-54
+docs/lingep_paper_archive/data/e6_quant_directional_ablation.json
+  s_b11c3a70af1265::t_d87a5c11afe0b9 2-4,6-9,11-73,75-128,130-142,144-209,211
+docs/lingep_paper_archive/data/e6_quant_e2e_summary.json
+  s_b11c3a70af1265::t_d87a5c11afe0b9 2-10,12-60,62-63,65-119,135-138,140-191,193-196,198-260,262-329,331-334,336-387,389-456,458-525
+  s_b11c3a70af1265::t_d2fc2aee23b8fc 120-130,132-133
+docs/lingep_paper_archive/figures/README.md
+  s_b11c3a70af1265::t_8c48e55c1ab6a0 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5846c6d696c952a2d2963d58e404fbec141bc2d6",
+  "prompts": {},
+  "sessions": {
+    "s_7f64e5ffe0e101": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "90e3c8d9-0ab2-4ea6-8c5f-25743f9956b8",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_9b06ffe3657ff2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b7d4-ddd3-7042-84f2-27f9bd2291b8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_b11c3a70af1265": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "57582a05-ade9-49eb-a5ae-952206d83691",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_07c96e2cce4341": 112,
+    "t_24fab50ccb2360": 112,
+    "t_8c48e55c1ab6a0": 112,
+    "t_c2ec5499ebfa50": 112,
+    "t_d2fc2aee23b8fc": 112,
+    "t_d87a5c11afe0b9": 112,
+    "t_e13167749d2f37": 53
+  }
+}

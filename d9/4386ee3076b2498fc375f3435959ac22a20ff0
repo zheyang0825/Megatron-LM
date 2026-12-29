@@ -1,0 +1,30 @@
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_e7f4a745bfdb66::t_dbde96c8b03740 159-167,2591-2698
+megatron/core/transformer/transformer_config.py
+  s_e7f4a745bfdb66::t_dbde96c8b03740 1753-1754,1769,1784-1785,1790-1791,1794-1795,1807-1808,2247-2291,3337-3341,3745,3766,3772-3773
+megatron/training/yaml_arguments.py
+  s_e7f4a745bfdb66::t_dbde96c8b03740 423
+megatron/training/arguments.py
+  s_e7f4a745bfdb66::t_dbde96c8b03740 4361-4362,4367-4416
+megatron/core/transformer/moe/README.md
+  s_e7f4a745bfdb66::t_dbde96c8b03740 180-225,233-236,244-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d94386ee3076b2498fc375f3435959ac22a20ff0",
+  "prompts": {},
+  "sessions": {
+    "s_e7f4a745bfdb66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a01435-55be-7382-801c-39d105367cdd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "linying <linying.zcy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_dbde96c8b03740": 2056
+  }
+}

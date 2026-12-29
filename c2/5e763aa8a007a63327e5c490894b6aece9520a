@@ -1,0 +1,31 @@
+tests/unit_tests/test_mxfp8_checkpoint_materialize.py
+  s_b3f6f2b549eed8::t_6c964549bfe25a 10-14,92-171
+tests/unit_tests/test_checkpointing.py
+  s_b3f6f2b549eed8::t_102082faa9b6cd 60-111
+megatron/core/transformer/module.py
+  s_b3f6f2b549eed8::t_2a4c446230ecdb 54-63
+megatron/core/dist_checkpointing/state_dict_utils.py
+  s_b3f6f2b549eed8::t_f6a8858450841a 23-25,28-31,35,38-41,86-88,126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "c25e763aa8a007a63327e5c490894b6aece9520a",
+  "prompts": {},
+  "sessions": {
+    "s_b3f6f2b549eed8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258fb-90ef-74d0-8de0-598c8a4f47e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_102082faa9b6cd": 6,
+    "t_2a4c446230ecdb": 6,
+    "t_6c964549bfe25a": 6,
+    "t_f6a8858450841a": 177
+  }
+}

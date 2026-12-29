@@ -1,0 +1,16 @@
+megatron/core/parallel_state.py
+  h_283ce2169356b7 2757-2778,2780,2782-2783,2785-2789,2793-2797,2800,2820,2823,2829-2832,2865,2867,2871-2873
+tests/unit_tests/pipeline_parallel/test_bootstrap_communicators.py
+  h_283ce2169356b7 1519-1586
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0c40dfd31d5b1ef446b00bf96d52507d0ebd5f42",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

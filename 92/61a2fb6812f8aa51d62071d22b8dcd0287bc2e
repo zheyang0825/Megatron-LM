@@ -1,0 +1,52 @@
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/13350a400m/model_config.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-361
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/44aa1p3b/k8s.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-126
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/1790a50m/k8s.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-126
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/5740a200m/model_config.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-357
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/3380a100m/model_config.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-352
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/44aa1p3b/model_config.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-371
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/vl/tiny_e128a2/k8s.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-128
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/105a3b_16gpu_vo/model_config.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-392
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/vl/tiny_e128a2/model_config.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-524
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/25860a700m/k8s.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-120
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/13350a400m/k8s.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-126
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/1790a50m/model_config.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-362
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/25860a700m/model_config.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-357
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/5740a200m/k8s.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-120
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/105a3b_16gpu_vo/k8s.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-127
+components/antmmf/tutorial_examples/ling_vl_v3/tiny_vl_exp/tiny_perf_rc2101/lingb/nlp/3380a100m/k8s.yaml
+  s_e3d486b7c4c345::t_9ef80719cc6444 1-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "9261a2fb6812f8aa51d62071d22b8dcd0287bc2e",
+  "prompts": {},
+  "sessions": {
+    "s_e3d486b7c4c345": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb9c-915f-7eb1-8490-e701b3e64543",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yanxiu <yanxiu.yyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9ef80719cc6444": 35
+  }
+}

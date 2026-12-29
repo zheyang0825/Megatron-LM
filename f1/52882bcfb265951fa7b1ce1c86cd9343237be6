@@ -1,0 +1,16 @@
+megatron/core/fp8_utils.py
+  h_92c7f15f5e2db7 142-143,208
+tests/unit_tests/test_mxfp8_weight_2d_megatron.py
+  h_92c7f15f5e2db7 4,533-548,556,565-568,590,594
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "f152882bcfb265951fa7b1ce1c86cd9343237be6",
+  "prompts": {},
+  "humans": {
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    }
+  }
+}

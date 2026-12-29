@@ -1,0 +1,25 @@
+megatron/core/optimizer/layer_wise_muon.py
+  s_452ad451bfedee::t_6b6a93fbd113a5 1203-1206
+megatron/core/optimizer/muon.py
+  s_452ad451bfedee::t_5e1eddff1dd1a1 194
+tests/unit_tests/test_layer_wise_muon_optimizer.py
+  s_452ad451bfedee::t_8f5925b96bb189 925-1006
+tests/unit_tests/test_muon_fused_expert.py
+  s_452ad451bfedee::t_b2d956e20ca617 119-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "5a3251ad4abce2117c0b44708a25d589e940dd19",
+  "prompts": {},
+  "sessions": {
+    "s_452ad451bfedee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab02-2738-78e0-b4d9-1b2164a7fa0a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

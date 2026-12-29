@@ -1,0 +1,19 @@
+components/antmmf/docs/antvl/video_prefetch.md
+  s_40f8245bd9fc89::t_f1680a5c56427e 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a941ca4a48e7e5649657578bcc98312fcc07e37b",
+  "prompts": {},
+  "sessions": {
+    "s_40f8245bd9fc89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bf87-abc0-7330-b1b5-d76ccc839529",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

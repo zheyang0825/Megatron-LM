@@ -1,0 +1,217 @@
+AGENTS.md
+  s_cb3aadc5a7d0ac::t_bf0c8f22fb6567 7-13
+docs/lingep_ep_survey_and_eval_plan.md
+  s_cb3aadc5a7d0ac::t_88913d19ec98a3 1-260
+docs/lingep_paper_archive/01_experiment_ledger.md
+  s_cb3aadc5a7d0ac::t_fe3d4615df4342 1-169
+docs/lingep_paper_archive/02_architecture_and_code_review.md
+  s_cb3aadc5a7d0ac::t_4d196592872a55 1-154
+docs/lingep_paper_archive/03_related_work_matrix.md
+  s_cb3aadc5a7d0ac::t_5bca85e15e7522 1-36
+docs/lingep_paper_archive/04_arena_vs_slot_evaluation.md
+  s_cb3aadc5a7d0ac::t_bb9cd2909480b2 1-91
+docs/lingep_paper_archive/05_reproducibility_manifest.md
+  s_cb3aadc5a7d0ac::t_70d493147037a2 1-134
+docs/lingep_paper_archive/README.md
+  s_cb3aadc5a7d0ac::t_285941f7bb0a10 1-49
+docs/lingep_paper_archive/TODO_optimizations_and_paper_fixes.md
+  s_cb3aadc5a7d0ac::t_6701118886cddc 1-154
+docs/lingep_paper_archive/data/b200_369965419_summary.json
+  s_cb3aadc5a7d0ac::t_98b265e19096ef 1-2785
+docs/lingep_paper_archive/data/b200_369992371_summary.json
+  s_cb3aadc5a7d0ac::t_7359c90ee47f60 1-1193
+docs/lingep_paper_archive/data/b200_370022333_summary.json
+  s_cb3aadc5a7d0ac::t_6580732b3a2c7c 1-1190
+docs/lingep_paper_archive/data/e1_3_qwen3_openthoughts_summary.json
+  s_cb3aadc5a7d0ac::t_9d365d86be90fb 1-277
+docs/lingep_paper_archive/data/e1_4_gmv_sweep_summary.json
+  s_cb3aadc5a7d0ac::t_d4a736730d0504 1-2762
+docs/lingep_paper_archive/data/e2_3_ling3_same_backend.json
+  s_cb3aadc5a7d0ac::t_ac3f70ba989f19 1-932
+docs/lingep_paper_archive/data/e2_bench_ep16_192e.json
+  s_cb3aadc5a7d0ac::t_99935d7f65a77e 1-1167
+docs/lingep_paper_archive/data/e2_bench_ep16_192e.md
+  s_cb3aadc5a7d0ac::t_44d3216a0380c0 1-111
+docs/lingep_paper_archive/data/e2_bench_ep32_256e.json
+  s_cb3aadc5a7d0ac::t_a10b5a584c2ae0 1-1167
+docs/lingep_paper_archive/data/e2_bench_ep32_256e.md
+  s_cb3aadc5a7d0ac::t_573f8387f2e74d 1-111
+docs/lingep_paper_archive/data/e2_bench_ep64_512e.json
+  s_cb3aadc5a7d0ac::t_c452c7f35407c1 1-1167
+docs/lingep_paper_archive/data/e2_bench_ep64_512e.md
+  s_cb3aadc5a7d0ac::t_fb25eacb3ae1a9 1-111
+docs/lingep_paper_archive/data/e3_arena_gpu_anchor.json
+  s_cb3aadc5a7d0ac::t_5f1ad2eca54a1e 1-1073
+docs/lingep_paper_archive/data/e3_arena_param_sweep.json
+  s_cb3aadc5a7d0ac::t_467be2ba502853 1-9076
+docs/lingep_paper_archive/data/e4_sparse_net_bf16_b200.json
+  s_cb3aadc5a7d0ac::t_4ee7d4bb93e9c1 1-865
+docs/lingep_paper_archive/data/e6_quant_directional_ablation.json
+  s_cb3aadc5a7d0ac::t_88e9d1fbaadc46 1-283
+docs/lingep_paper_archive/data/e6_quant_e2e_summary.json
+  s_cb3aadc5a7d0ac::t_c4c6113953c19e 1-551
+docs/lingep_paper_archive/data/exp_a_arena_hbm.json
+  s_cb3aadc5a7d0ac::t_4380bc6450c36d 1-444
+docs/lingep_paper_archive/data/exp_b1_arena_iso_hbm.json
+  s_cb3aadc5a7d0ac::t_8c91d6a9dded0c 1-474
+docs/lingep_paper_archive/data/offline_ep16_192e.json
+  s_cb3aadc5a7d0ac::t_f75eb212c4904b 1-2047
+docs/lingep_paper_archive/data/offline_ep16_192e.md
+  s_cb3aadc5a7d0ac::t_205dadfeee6a6a 1-121
+docs/lingep_paper_archive/data/offline_ep16_256e.json
+  s_cb3aadc5a7d0ac::t_68657f6a2fdbe9 1-2047
+docs/lingep_paper_archive/data/offline_ep16_256e.md
+  s_cb3aadc5a7d0ac::t_206b62e2587a43 1-121
+docs/lingep_paper_archive/data/offline_ep32_256e.json
+  s_cb3aadc5a7d0ac::t_025006fd221fc0 1-2047
+docs/lingep_paper_archive/data/offline_ep32_256e.md
+  s_cb3aadc5a7d0ac::t_d7f98b72457bad 1-121
+docs/lingep_paper_archive/data/offline_ep64_256e.json
+  s_cb3aadc5a7d0ac::t_266d02b5571f8a 1-1887
+docs/lingep_paper_archive/data/offline_ep64_256e.md
+  s_cb3aadc5a7d0ac::t_f52c58431bd4ef 1-113
+docs/lingep_paper_archive/data/offline_real_sft_66_76.json
+  s_cb3aadc5a7d0ac::t_fc22d8fd2a6ca3 1-236
+docs/lingep_paper_archive/experiments/E1_end_to_end_main.md
+  s_cb3aadc5a7d0ac::t_3686a51e0a3a8e 1-111
+docs/lingep_paper_archive/experiments/E2_planner_comparison.md
+  s_cb3aadc5a7d0ac::t_7a84f1a8f03b3b 1-113
+docs/lingep_paper_archive/experiments/E3_arena_vs_slot_storage.md
+  s_cb3aadc5a7d0ac::t_1c2c6f731bed4d 1-152
+docs/lingep_paper_archive/experiments/E4_network_and_sync_ablation.md
+  s_cb3aadc5a7d0ac::t_824074d8d6237c 1-78
+docs/lingep_paper_archive/experiments/E5_overlap_and_quantization.md
+  s_cb3aadc5a7d0ac::t_8513efb136f47d 1-63
+docs/lingep_paper_archive/experiments/E6_scalability_drift_overhead.md
+  s_cb3aadc5a7d0ac::t_405c3479d8191b 1-138
+docs/lingep_paper_archive/figures/Fig01_e2e_real_workloads.md
+  s_cb3aadc5a7d0ac::t_f29b2bc5c8bcee 1-27
+docs/lingep_paper_archive/figures/Fig02_e2e_synthetic_gmv_sweep.md
+  s_cb3aadc5a7d0ac::t_c252aed14cea07 1-32
+docs/lingep_paper_archive/figures/Fig03_planner_offline_and_tradeoff.md
+  s_cb3aadc5a7d0ac::t_8d857bcffca62d 1-32
+docs/lingep_paper_archive/figures/Fig04_arena_hbm_and_hit_rate.md
+  s_cb3aadc5a7d0ac::t_d289f3b63727a6 1-33
+docs/lingep_paper_archive/figures/Fig05_dynamic_gemm_and_wave_overlap.md
+  s_cb3aadc5a7d0ac::t_fd12a59ea80839 1-30
+docs/lingep_paper_archive/figures/Fig06_network_auto_and_barrier_free.md
+  s_cb3aadc5a7d0ac::t_e08c9ea514d99a 1-44
+docs/lingep_paper_archive/figures/Fig07_overlap_waterfall_and_breakdown.md
+  s_cb3aadc5a7d0ac::t_6d7bf4cb900357 1-27
+docs/lingep_paper_archive/figures/Fig08_ablation_drift_micro_and_overhead.md
+  s_cb3aadc5a7d0ac::t_69e90165ff420e 1-52
+docs/lingep_paper_archive/figures/Fig09_scaling_and_loss_convergence.md
+  s_cb3aadc5a7d0ac::t_7080a00174fa5c 1-28
+docs/lingep_paper_archive/figures/README.md
+  s_cb3aadc5a7d0ac::t_5c63f90b36d707 1-20
+docs/lingep_paper_archive/figures/Tab01_e2e_real_and_synthetic.md
+  s_cb3aadc5a7d0ac::t_70f7a712de545d 1-56
+docs/lingep_paper_archive/scripts/exp_a_arena_hbm.py
+  s_cb3aadc5a7d0ac::t_10e0cda939e2a9 1-141
+docs/lingep_paper_archive/scripts/exp_b1_arena_iso_hbm_v4.py
+  s_cb3aadc5a7d0ac::t_0403a724a8a21e 1-360
+docs/lingep_paper_archive/scripts/exp_e3_arena_gpu_anchor_b200.py
+  s_cb3aadc5a7d0ac::t_ee8c1e2cd0609d 1-30,32-102,104-172,174-225,227-239,241-346,348-371,373-433,436-459
+docs/lingep_paper_archive/scripts/exp_e3_arena_param_sweep.py
+  s_cb3aadc5a7d0ac::t_3b275ade5d78ee 1-1153
+docs/lingep_paper_archive/scripts/exp_e4_sparse_net_b200.py
+  s_cb3aadc5a7d0ac::t_579c9885956d2a 1-728
+docs/lingep_paper_archive/scripts/parse_b200_v2.py
+  s_cb3aadc5a7d0ac::t_8cf23b58a0330e 1-102
+docs/lingep_paper_archive/scripts/parse_e1_sweep.py
+  s_cb3aadc5a7d0ac::t_ec3096413737f7 1-131
+docs/lingep_paper_archive/scripts/prepare_e1_3_qwen3_data.sh
+  s_cb3aadc5a7d0ac::t_e57e32a9344060 1-120
+docs/lingep_paper_archive/scripts/run_b200_gpt_v3.sh
+  s_cb3aadc5a7d0ac::t_7598f2b4446a34 1-127
+docs/lingep_paper_archive/scripts/run_b200_ling3_v3.sh
+  s_cb3aadc5a7d0ac::t_869205139509dd 1-218
+docs/lingep_paper_archive/scripts/run_e1_sweep_b200.sh
+  s_cb3aadc5a7d0ac::t_f873e9a9ed6f27 1-157
+docs/lingep_paper_archive/scripts/run_e2_3_same_backend_b200.sh
+  s_cb3aadc5a7d0ac::t_58cfab2f0661ba 1-90
+docs/lingep_paper_archive/scripts/run_e6_quant_b200.sh
+  s_cb3aadc5a7d0ac::t_701996957563e7 1-188
+docs/lingep_paper_experiment_and_comparison_plan.md
+  s_cb3aadc5a7d0ac::t_2c263150cb4751 1-738
+docs/moe_rank_gmv.md
+  s_cb3aadc5a7d0ac::t_db0c562d19d6ae 125-127,129-131,149-167
+docs/moe_scheduler_lingep.md
+  s_cb3aadc5a7d0ac::t_a3728b5a2ae320 118-119,123-124
+examples/lingep_paper/README.md
+  s_cb3aadc5a7d0ac::t_ddb11f7867d4fa 1-35
+examples/lingep_paper/deepseek_v3_proxy_ep16_bf16.yaml
+  s_cb3aadc5a7d0ac::t_53c87fa5abc9b6 1-112
+examples/lingep_paper/launch_pretrain_gpt.sh
+  s_cb3aadc5a7d0ac::t_1258a9c959ce10 1-145
+examples/lingep_paper/qwen3_30b_a3b_ep16_bf16.yaml
+  s_cb3aadc5a7d0ac::t_706b9e3c5c338b 1-95
+examples/lingep_paper/staged_paper_10load.yaml
+  s_cb3aadc5a7d0ac::t_e102e4c48aadfd 1-205
+megatron/core/pipeline_parallel/schedules.py
+  s_cb3aadc5a7d0ac::t_314974886d82d9 1627,1629-1653
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_cb3aadc5a7d0ac::t_150a162e8bc34a 1469
+megatron/core/transformer/moe/lingep/external_planners.py
+  s_cb3aadc5a7d0ac::t_2d97e1fc0f6e4e 1-1421
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_cb3aadc5a7d0ac::t_0a1856d949468c 437,488,490-492,499-524,955-957,959-961,1079,1124-1125,1398-1401,1408,1430,1684
+megatron/core/transformer/moe/lingep/trace_replay.py
+  s_cb3aadc5a7d0ac::t_789dc83c350e49 1,3-9,11,13-16,18,21-29,31-37,39-56,60-65,67-72,75-131,133-248,252,254-297,300-348,350-354,356,358-366,368-374,376-388,390-411,413-434
+megatron/core/transformer/moe/lingep/training.py
+  s_cb3aadc5a7d0ac::t_ca21d4a0de3ed1 5,167-181,216-221,226-230,1138-1141,1154-1162,1390-1391,1394,1593-1630,1635,1639,1641-1659,1661
+megatron/core/transformer/moe/moe_scheduler.py
+  s_cb3aadc5a7d0ac::t_0a4e50ad313b09 411-412
+megatron/core/transformer/moe/router.py
+  s_cb3aadc5a7d0ac::t_4b091ee976ff30 324-329,335-336,401,796-801,818-879,886,891,893,1630,1828,1950-1956
+megatron/core/transformer/moe/routing_profiles.py
+  s_cb3aadc5a7d0ac::t_7fddbfd7a92a5d 4-5,7,21-61,86-98,120-121,124-125,136-155,170-175,177-241,243-244,246-369,372-466,469-472,684-687,702-722,731-749,755-768,850,872-878,888-913,920-927,930
+megatron/core/transformer/transformer_config.py
+  s_cb3aadc5a7d0ac::t_d5409e287ee659 1624-1626,1636-1650,1799-1832,2583,2586,2589-2590,2602-2604
+megatron/training/arguments.py
+  s_cb3aadc5a7d0ac::t_d1da1358196a88 4294-4302,4309-4312,4392-4414
+megatron/training/global_vars.py
+  s_cb3aadc5a7d0ac::t_00d842ed79c038 97-98,103-115
+megatron/training/yaml_arguments.py
+  s_cb3aadc5a7d0ac::t_5d20beb38d89cb 417,421-422
+tests/unit_tests/transformer/moe/routing_profiles.yaml
+  s_cb3aadc5a7d0ac::t_b50313ddf34393 82-137
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_cb3aadc5a7d0ac::t_6ddbdfb5fd54d4 286,316,332
+tests/unit_tests/transformer/moe/test_lingep_external_planners.py
+  s_cb3aadc5a7d0ac::t_5f115d7b788235 1-196
+tests/unit_tests/transformer/moe/test_lingep_paper_ablations.py
+  s_cb3aadc5a7d0ac::t_8a3ef2c1249b60 1-350
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_cb3aadc5a7d0ac::t_8387b189d82d8b 152
+tests/unit_tests/transformer/moe/test_planner_benchmark.py
+  s_cb3aadc5a7d0ac::t_a486f6203eb580 1-95
+tests/unit_tests/transformer/moe/test_rank_gmv.py
+  s_cb3aadc5a7d0ac::t_f3a03587b25261 9,71
+tests/unit_tests/transformer/moe/test_routing_profiles.py
+  s_cb3aadc5a7d0ac::t_afc9d71323baf9 124,127-128,144-147,341,350,367-375,378-386,393-394,416,425,429-477,610-1041
+tools/lingep_eval/.gitignore
+  s_cb3aadc5a7d0ac::t_5aabe237f88d12 1-2
+tools/lingep_eval/benchmark_planners.py
+  s_cb3aadc5a7d0ac::t_53055174bbd41e 1-463
+tools/lingep_eval/csrc/lingep_greedy_auto_host.cpp
+  s_cb3aadc5a7d0ac::t_60f69427671ee3 1-318
+tools/lingep_eval/greedy_auto_bridge.py
+  s_cb3aadc5a7d0ac::t_5de6aedf5df557 1-272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "d247a7dd5ee814db659b0457fd6b0d5b0ca9665c",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

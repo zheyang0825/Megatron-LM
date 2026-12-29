@@ -1,0 +1,64 @@
+megatron/core/extensions/transformer_engine.py
+  s_bea73bf63e0218::t_3e566dcebb3f13 1099-1101
+megatron/core/transformer/dspark/csa_attention.py
+  s_bea73bf63e0218::t_cf4990d3672439 42
+tests/unit_tests/extensions/test_dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_6087ef6579f8f4 314-412,932-937,1324-1354,1356-1360,1362-1425
+  s_bea73bf63e0218::t_dba0403c808d89 1355,1361
+  s_340c369abd59c8::t_9a4169dc8cb31f 1426-1427
+megatron/core/parallel_state.py
+  s_bea73bf63e0218::t_a16da35cf5df5e 114-117,1056,1062-1064,1086-1093,1097,1744-1752,2539-2540
+  s_b195687a00f371::t_30c78e8d2cb607 2541
+megatron/core/transformer/transformer_layer.py
+  s_bea73bf63e0218::t_c59e3f29a6dec2 676-683
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_bea73bf63e0218::t_37497150b87be6 832,834,1222-1225,1227-1240,1246-1247,1557-1559,1734-1736,1765-1767,1922-1923,2161-2162,2165
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_bea73bf63e0218::t_16bb5a6b588ee0 29,32,35-36,40-41,46-53,65,120
+megatron/core/extensions/sparse_attention/dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_c3dfe285863f69 99-101,244,249-253,257-275,779,796-797,799,811,1058-1063
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3e9585c5e2712b1793931092a4018293d10c5a2b",
+  "prompts": {},
+  "sessions": {
+    "s_340c369abd59c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2829c-122c-7f71-bff9-f8a84fc0a13a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_b195687a00f371": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47ef2ed2-7d1e-4079-80ef-1644f5f850de",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_bea73bf63e0218": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9cf5f495-75ba-4f67-993d-762f7c11c3e9",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_16bb5a6b588ee0": 24,
+    "t_37497150b87be6": 24,
+    "t_3e566dcebb3f13": 24,
+    "t_6087ef6579f8f4": 24,
+    "t_90159c8249a299": 24,
+    "t_a16da35cf5df5e": 24,
+    "t_c3dfe285863f69": 24,
+    "t_c59e3f29a6dec2": 24,
+    "t_cf4990d3672439": 24,
+    "t_dba0403c808d89": 24
+  }
+}

@@ -1,0 +1,27 @@
+components/antmmf/bailingmm/models/bailingmm/modeling_bailingmm.py
+  s_61f62b47908c19::t_60be7ed26b5cb7 1161-1165,1167-1168
+  s_61f62b47908c19::t_92e3cf3929d616 1182-1197
+components/antmmf/tests/antvl/data/test_vision_token_indices_cpu.py
+  s_61f62b47908c19::t_f2396820c78898 352,383,397,408
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a1fd6375c08da2581ba901f894537d6e20bd6303",
+  "prompts": {},
+  "sessions": {
+    "s_61f62b47908c19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b154-4f73-7c02-9be7-8a2b850bb16c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_60be7ed26b5cb7": 3,
+    "t_92e3cf3929d616": 3,
+    "t_f2396820c78898": 3
+  }
+}

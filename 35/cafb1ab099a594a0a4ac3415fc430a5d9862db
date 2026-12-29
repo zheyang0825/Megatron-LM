@@ -1,0 +1,29 @@
+aci_pipeline/megatron_ut_config_a8.yaml
+  s_2cb0809e17f2c8::t_5ac02afcb06e21 99-100
+aci_pipeline/upload_a8_reports.sh
+  s_2cb0809e17f2c8::t_be054bc5c2ee77 39-40,43
+  s_2cb0809e17f2c8::t_5ac02afcb06e21 9-11,17-32,37-38,41-42,44-47,53
+.aci.yml
+  s_2cb0809e17f2c8::t_5ac02afcb06e21 169-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "35cafb1ab099a594a0a4ac3415fc430a5d9862db",
+  "prompts": {},
+  "sessions": {
+    "s_2cb0809e17f2c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e95-26df-7161-a1e0-68e1b81d32b5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4e34d3cda9184c": 11,
+    "t_5ac02afcb06e21": 11,
+    "t_be054bc5c2ee77": 11
+  }
+}

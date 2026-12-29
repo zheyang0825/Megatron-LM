@@ -1,0 +1,33 @@
+tests/unit_tests/distributed/test_grad_reduce_fp64_cpu.py
+  s_724b4bce1a55a8::t_59dddafa51de4e 18-23,322-336,340-348,352-363
+  s_724b4bce1a55a8::t_963d8a5e7b1755 337-339,349-351
+  s_724b4bce1a55a8::t_58d06a7677204e 364
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f396915db8c3d7ee570c79b8aa2ee8f58c09f796",
+  "prompts": {},
+  "sessions": {
+    "s_724b4bce1a55a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bfe3-633d-7c70-af5b-03df11fdba21",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a6c03cb9fe06a": 2,
+    "t_2908552a455e7b": 2,
+    "t_5003cc22bf5ada": 2,
+    "t_59dddafa51de4e": 3,
+    "t_72f17423e7716e": 2,
+    "t_7376e7aa262779": 4,
+    "t_963d8a5e7b1755": 3,
+    "t_b8079f1facb0eb": 2,
+    "t_bc83dcda4ee157": 2,
+    "t_d78aef4f2b3814": 2
+  }
+}

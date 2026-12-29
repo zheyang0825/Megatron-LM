@@ -1,0 +1,19 @@
+megatron/core/ssm/kda.py
+  s_a7b02fa4e9c48e::t_449970d1176e0b 9,1142-1153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a86572b612ca047428299c0ef9dba9fb0fa7bd49",
+  "prompts": {},
+  "sessions": {
+    "s_a7b02fa4e9c48e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19aef-96a4-7041-a0ef-4fa0badb52f6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "hujiakai.hjk <hujiakai.hjk@antgroup.com>"
+    }
+  }
+}

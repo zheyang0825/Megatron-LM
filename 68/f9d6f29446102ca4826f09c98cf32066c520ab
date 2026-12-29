@@ -1,0 +1,29 @@
+megatron/training/arguments.py
+  s_2b5e08270f5a7f::t_db6ab63129eadc 2671-2675
+  s_2b5e08270f5a7f::t_f36b5639bf41fe 2670
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_2b5e08270f5a7f::t_db6ab63129eadc 1128-1132,1170,1233
+megatron/core/transformer/transformer_config.py
+  s_2b5e08270f5a7f::t_db6ab63129eadc 333-335
+tests/test_dsa_multimodal_rope.py
+  s_2b5e08270f5a7f::t_db6ab63129eadc 126,327-352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "68f9d6f29446102ca4826f09c98cf32066c520ab",
+  "prompts": {},
+  "sessions": {
+    "s_2b5e08270f5a7f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28eff-8743-79d2-86d2-7f2baffa697b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_db6ab63129eadc": 11
+  }
+}

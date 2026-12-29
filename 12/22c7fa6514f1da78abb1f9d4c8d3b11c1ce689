@@ -1,0 +1,25 @@
+megatron/core/extensions/sparse_attention/ada_cp_comm.py
+  s_2c0c1777959dcb::t_8e6ae6382a0bcf 284-292,316,328-331,349,357-364,370-371,411-412,430,437-440,460,467-475,507-508,532-536,552,555-564,625-632,829-830,848-849,857-858,888-893,910,935,940-944,946-952,964-965,968-970,981,992,1000-1022,1056,1065
+megatron/core/extensions/transformer_engine.py
+  s_2c0c1777959dcb::t_6c98629c8a4be7 1183-1187,1191,1215,1219
+megatron/core/transformer/transformer_config.py
+  s_2c0c1777959dcb::t_7e8e9fefad35b6 758-760,4429-4439
+megatron/training/yaml_arguments.py
+  s_2c0c1777959dcb::t_1f90ed5f7c5c1d 460-461
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "1222c7fa6514f1da78abb1f9d4c8d3b11c1ce689",
+  "prompts": {},
+  "sessions": {
+    "s_2c0c1777959dcb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26aa9-a8a1-7432-98ba-5e7985128707",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+tests/unit_tests/distributed/test_layerwise_checkpoint_reshard.py
+  s_a70aa2032086bd::t_067876fdce9e34 48,50-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4e58d75a70cd85ce28d465e43fcf52e2dd8ca41f",
+  "prompts": {},
+  "sessions": {
+    "s_a70aa2032086bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a01961-37e1-7820-ac03-077b5256aa71",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "linying <linying.zcy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_067876fdce9e34": 491
+  }
+}

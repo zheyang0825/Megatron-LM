@@ -1,0 +1,28 @@
+megatron/core/tensor_parallel/cross_entropy.py
+  s_4d05e710f8401e::t_512c782eecb6bc 130
+  s_4d05e710f8401e::t_2037b5dae40f22 131-135,149-155
+megatron/core/distributed/finalize_model_grads.py
+  s_4d05e710f8401e::t_2037b5dae40f22 640-641
+megatron/core/fusions/fused_cross_entropy.py
+  s_4d05e710f8401e::t_2037b5dae40f22 95-97,103,112-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "2b81f0ff3717ea657d4255d24b5e6d1b3e662a44",
+  "prompts": {},
+  "sessions": {
+    "s_4d05e710f8401e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277ac-af1d-7451-914b-387f01f61949",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2037b5dae40f22": 68,
+    "t_512c782eecb6bc": 68
+  }
+}

@@ -1,0 +1,48 @@
+tests/standalone/test_mok_timeline_cpu.py
+  s_b8c7346017f40a::t_62dc25312ed7fa 1-67,70-121,134-182
+  s_b8c7346017f40a::t_884299b872185a 69
+  s_b8c7346017f40a::t_f51dea0c81ad17 68
+  s_b8c7346017f40a::t_e16142afa1afc9 122-133
+tests/standalone/mok_grouped_wgrad_ep4.py
+  s_b8c7346017f40a::t_884299b872185a 72,91,93-96,157-180,182-185,206,242
+  s_b8c7346017f40a::t_0fcf9ca303e436 181,207,229-231
+megatron/core/transformer/moe/mok_routed.py
+  s_b8c7346017f40a::t_f7fca4e9ee757e 9,121-123
+tools/mok_367507391/TIMELINE.md
+  s_b8c7346017f40a::t_f2e84fc96aa2d8 1-102
+megatron/core/transformer/moe/mok_backend.py
+  s_b8c7346017f40a::t_f7fca4e9ee757e 8,100,109-115
+megatron/core/transformer/moe/mok_timeline.py
+  s_b8c7346017f40a::t_f7fca4e9ee757e 1-150
+tools/mok_367507391/run_grouped_wgrad_ep4.sh
+  s_b8c7346017f40a::t_0fcf9ca303e436 63,66
+  s_b8c7346017f40a::t_884299b872185a 5-9,64-65,67,73
+tools/mok_367507391/check_timeline.py
+  s_b8c7346017f40a::t_884299b872185a 1-13,15-36,38,42-47
+  s_b8c7346017f40a::t_0fcf9ca303e436 14,37,39-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "363f0acf411b0a11ca172878f244631173fa5ff8",
+  "prompts": {},
+  "sessions": {
+    "s_b8c7346017f40a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28204-b493-7e80-920a-c239d0ff65a4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0fcf9ca303e436": 4,
+    "t_62dc25312ed7fa": 4,
+    "t_884299b872185a": 4,
+    "t_e16142afa1afc9": 4,
+    "t_f2e84fc96aa2d8": 4,
+    "t_f51dea0c81ad17": 4,
+    "t_f7fca4e9ee757e": 4
+  }
+}

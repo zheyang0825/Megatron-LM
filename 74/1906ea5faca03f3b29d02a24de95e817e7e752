@@ -1,0 +1,41 @@
+docs/lingep_paper_archive/experiments/E2_planner_comparison.md
+  s_b11c3a70af1265::t_bafcba03dba239 3,8,11,92,94-116,125
+docs/lingep_paper_archive/data/e2_2_plan_replay_summary.json
+  s_b11c3a70af1265::t_4a753555170410 1-3637
+docs/lingep_paper_archive/figures/Fig03_planner_offline_and_tradeoff.md
+  s_b11c3a70af1265::t_06f43033bdb8a9 4-5,20-21,28,36
+docs/lingep_paper_archive/figures/README.md
+  s_b11c3a70af1265::t_ce38adf1b533d5 14
+megatron/core/transformer/moe/lingep/external_planners.py
+  s_1d5866a2b541b7::t_dfa5465933d5c6 1479-1480,1482-1483,1496,1498-1499
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "741906ea5faca03f3b29d02a24de95e817e7e752",
+  "prompts": {},
+  "sessions": {
+    "s_1d5866a2b541b7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d48c2628-693b-441b-9bcf-1898da676a47",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_b11c3a70af1265": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "57582a05-ade9-49eb-a5ae-952206d83691",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_06f43033bdb8a9": 108,
+    "t_4a753555170410": 108,
+    "t_bafcba03dba239": 108,
+    "t_ce38adf1b533d5": 108
+  }
+}

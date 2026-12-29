@@ -1,0 +1,26 @@
+tests/unit_tests/distributed/test_kda_node_grad.py
+  s_4d05e710f8401e::t_01f09b05ed5e13 218-219
+tests/unit_tests/pipeline_parallel/test_step_memory_schedule.py
+  s_4d05e710f8401e::t_01f09b05ed5e13 134-135
+tests/unit_tests/distributed/test_grad_reduce_fp64_cpu.py
+  s_4d05e710f8401e::t_01f09b05ed5e13 18,36-40,43-50,56,72,85,87,167,274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "646ee7972cb7c6e1b04a304bd326a8f5e065bd36",
+  "prompts": {},
+  "sessions": {
+    "s_4d05e710f8401e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277ac-af1d-7451-914b-387f01f61949",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01f09b05ed5e13": 133
+  }
+}

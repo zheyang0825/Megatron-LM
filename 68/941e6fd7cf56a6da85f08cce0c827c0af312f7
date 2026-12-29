@@ -1,0 +1,27 @@
+megatron/training/arguments.py
+  s_cadaaa450313ea::t_89cfd5e169fa5d 3277-3278,3280,3283-3285
+  s_cadaaa450313ea::t_60ef84fb5f5d9e 673-675,3279,3281-3282
+megatron/training/checkpointing.py
+  s_cadaaa450313ea::t_89cfd5e169fa5d 2789,2791-2794
+  s_cadaaa450313ea::t_60ef84fb5f5d9e 2790
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "68941e6fd7cf56a6da85f08cce0c827c0af312f7",
+  "prompts": {},
+  "sessions": {
+    "s_cadaaa450313ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a6c-b582-7c80-a786-70fd515fbf92",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_60ef84fb5f5d9e": 33,
+    "t_89cfd5e169fa5d": 33
+  }
+}

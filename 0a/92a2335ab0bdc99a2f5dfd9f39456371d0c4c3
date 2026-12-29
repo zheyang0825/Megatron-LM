@@ -1,0 +1,31 @@
+docs/moe_scheduler_lingep.md
+  s_cb3aadc5a7d0ac::t_ceacfe866af0a5 96-107,110-125
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_cb3aadc5a7d0ac::t_e5b3c8c8336aaa 479,504,507-508,710,1094,1096,1098,1200-1206,1381,1434,1495-1498,1663,1671,1711,1809-1811
+megatron/core/transformer/moe/lingep/flexible_gemm.py
+  s_cb3aadc5a7d0ac::t_9b362c0239934f 11,23,52,65-68,73,75,80-82,84,86,88,91-93,96,102-106
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_cb3aadc5a7d0ac::t_02b3801a4bf522 354,357-387,472-482,569-577
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_cb3aadc5a7d0ac::t_979ecc100ce5dc 1213-1214
+megatron/core/transformer/moe/lingep/training.py
+  s_cb3aadc5a7d0ac::t_1c761608401d4c 381,396,454,812-813,1234,1237-1239,1245-1259
+tests/unit_tests/transformer/moe/lingep/test_flexible_gemm.py
+  s_cb3aadc5a7d0ac::t_bf665a6902f8e8 1,14-15,24,26-28,40,50,53-54,58-68,71-88,99,102-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "0a92a2335ab0bdc99a2f5dfd9f39456371d0c4c3",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

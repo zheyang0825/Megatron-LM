@@ -1,0 +1,51 @@
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_3cd534d2266df2::t_43f56c7a11be7f 151
+megatron/core/pipeline_parallel/schedules.py
+  s_3cd534d2266df2::t_43f56c7a11be7f 1586-1595
+megatron/core/transformer/moe/router.py
+  s_3cd534d2266df2::t_43f56c7a11be7f 323-330,393,788-795,798-814,1555,1753,1874-1877,1879
+tests/unit_tests/transformer/moe/test_routing_profiles.py
+  s_3cd534d2266df2::t_f5c0410dec2a0b 3,11,141-142,256-293,297-326,358,365,372-375,379-381,386-387
+  s_3cd534d2266df2::t_fff69d1c0635c5 294-296,382-385
+  s_3cd534d2266df2::t_43f56c7a11be7f 349
+tests/unit_tests/transformer/moe/routing_profiles.yaml
+  s_3cd534d2266df2::t_f14cd578a3c3de 51
+tests/unit_tests/transformer/moe/test_rank_gmv.py
+  s_3cd534d2266df2::t_f5c0410dec2a0b 85,120-121,123-147,151-173,176-198
+  s_3cd534d2266df2::t_f14cd578a3c3de 174-175,266-273,275-278,326-332,336-349
+  s_3cd534d2266df2::t_fff69d1c0635c5 122,148-150,333-335
+  s_3cd534d2266df2::t_43f56c7a11be7f 88,106
+  s_3cd534d2266df2::t_e4362b3057b42a 199-200,350-351
+megatron/core/transformer/moe/routing_profiles.py
+  s_3cd534d2266df2::t_43f56c7a11be7f 52-53,289-290,293-296
+megatron/training/global_vars.py
+  s_3cd534d2266df2::t_43f56c7a11be7f 95-101
+docs/moe_rank_gmv.md
+  s_3cd534d2266df2::t_f14cd578a3c3de 61,66-77,102-103,106-108
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_3cd534d2266df2::t_43f56c7a11be7f 169
+megatron/core/transformer/transformer_config.py
+  s_3cd534d2266df2::t_43f56c7a11be7f 2214-2215,2482-2490
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bfbbc08e4654257f7beaf2177cd67367db72ef77",
+  "prompts": {},
+  "sessions": {
+    "s_3cd534d2266df2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a6c-09eb-7570-8917-5d0d607e6cd8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_43f56c7a11be7f": 37,
+    "t_f14cd578a3c3de": 37,
+    "t_f5c0410dec2a0b": 37,
+    "t_fff69d1c0635c5": 37
+  }
+}

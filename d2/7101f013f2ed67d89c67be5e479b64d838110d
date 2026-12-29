@@ -1,0 +1,33 @@
+docs/pp1-memory.md
+  s_2fb2269f1dd0e0::t_54061cf406334c 5-35
+megatron/core/distributed/distributed_data_parallel_config.py
+  s_2fb2269f1dd0e0::t_eadf0e4d329a9a 181
+megatron/core/distributed/finalize_model_grads.py
+  s_2fb2269f1dd0e0::t_78c238b8627688 93,97-102,622,673-687
+megatron/core/distributed/param_and_grad_buffer.py
+  s_2fb2269f1dd0e0::t_b9e13641ee9f0d 1021,1231-1236,1242,1365
+megatron/core/distributed/pp1.py
+  s_2fb2269f1dd0e0::t_f02b823f07e6ad 14,65,67,73,76-86,190-198,289,291,294,298,332,432-454,457-460,482-483
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_2fb2269f1dd0e0::t_44963e576d6dc9 92,108-126
+megatron/training/training.py
+  s_2fb2269f1dd0e0::t_508c0d200b1abb 2814-2815
+tests/unit_tests/distributed/test_pp1_memory_cpu.py
+  s_2fb2269f1dd0e0::t_f2a16605033076 2-3,60-72,110-146,156-173,181-182,186-187,191,193-196,201,205,216-217,220,249,280,282,299-314,318-323,327,336-341,349-489,491-508,513-514,516,524
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d27101f013f2ed67d89c67be5e479b64d838110d",
+  "prompts": {},
+  "sessions": {
+    "s_2fb2269f1dd0e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281f3-8da8-7382-8343-6da9458db713",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "葳睿 <ruihao.wrh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+tests/unit_tests/test_dspark_random_init_router.py
+  s_db9085fa3fcca7::t_35ff2eaf81e24f 188-189,201,207,216-217,225,228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "173fff6425ed2de7b59c429e756f95d543cce9d0",
+  "prompts": {},
+  "sessions": {
+    "s_db9085fa3fcca7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bad1-bc1b-7473-92c8-4a18d7a4f8a1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  }
+}

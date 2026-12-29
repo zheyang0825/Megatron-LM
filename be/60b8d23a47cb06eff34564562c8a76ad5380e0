@@ -1,0 +1,28 @@
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_bea73bf63e0218::t_c4d8c2a714ef91 2131-2142
+tests/unit_tests/extensions/test_dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_778a5acfd3ac31 548-582,755-759
+megatron/core/extensions/sparse_attention/dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_727d279521817b 38-42,137-150,152-159,161-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "be60b8d23a47cb06eff34564562c8a76ad5380e0",
+  "prompts": {},
+  "sessions": {
+    "s_bea73bf63e0218": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9cf5f495-75ba-4f67-993d-762f7c11c3e9",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_727d279521817b": 13,
+    "t_778a5acfd3ac31": 13,
+    "t_c4d8c2a714ef91": 13
+  }
+}

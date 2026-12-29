@@ -1,0 +1,24 @@
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_87327d032b5848::t_b5e1eacd16601f 432,459-460,501-504,1384,1402
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_87327d032b5848::t_2447862d261cf6 211-214,309-312,319,333-334,336,340-341,395-396
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_87327d032b5848::t_de817d9f085681 434-471,2300-2333
+  s_87327d032b5848::t_6d3dfbbfc8b664 2334-2335
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f67fbd9322dc32eddd0e308a14e8a9d455b6934c",
+  "prompts": {},
+  "sessions": {
+    "s_87327d032b5848": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282b3-bb8d-7a23-ab73-186e881a6cb3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_340c369abd59c8::t_3ab117902ca0ba 2510-2515
+  s_340c369abd59c8::t_726938331fab35 2451-2460,2473,2508-2509,2516,2522-2532,2627-2631,3327,3349
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_340c369abd59c8::t_2ab3d959c51fb6 3934-3936
+  s_340c369abd59c8::t_3f473a186cbf03 3897-3933,3937-3960
+  s_340c369abd59c8::t_533781539f0ea3 3896
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b9c49ad46ec4feea04ff43b4b6095cde70c9d4cc",
+  "prompts": {},
+  "sessions": {
+    "s_340c369abd59c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2829c-122c-7f71-bff9-f8a84fc0a13a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2ab3d959c51fb6": 33,
+    "t_3ab117902ca0ba": 33,
+    "t_3f473a186cbf03": 33,
+    "t_726938331fab35": 33
+  }
+}

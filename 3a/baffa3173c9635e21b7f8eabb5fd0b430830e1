@@ -1,0 +1,47 @@
+megatron/training/rank_gmv.py
+  s_3cd534d2266df2::t_c6c4676678be32 24-26,29-32,47,61-76,79-88,122-125,127-134,151
+  s_3cd534d2266df2::t_5b9e98fed853a9 21,43
+megatron/core/transformer/moe/router.py
+  s_3cd534d2266df2::t_5b9e98fed853a9 788,791-797,799-802,804,806,812-815
+tests/unit_tests/transformer/moe/test_routing_profiles.py
+  s_3cd534d2266df2::t_5b9e98fed853a9 144-148,154,156,158,162-163,166,359,378,385,402-488,493-533
+  s_3cd534d2266df2::t_b0ef25a9feda54 489-492
+docs/moe_rank_gmv.md
+  s_3cd534d2266df2::t_b0ef25a9feda54 135,139-143
+  s_3cd534d2266df2::t_5b9e98fed853a9 9,56-69,72-74,85-86,94-134,136-138,154-155
+  s_3cd534d2266df2::t_d8eafe63029316 144
+tests/unit_tests/transformer/moe/test_rank_gmv.py
+  s_3cd534d2266df2::t_c6c4676678be32 34,39-40,312,485,487-489,494-510,514-544
+  s_3cd534d2266df2::t_5b9e98fed853a9 135-140,166,466-484,486,490-493,511-513
+megatron/core/transformer/moe/routing_profiles.py
+  s_3cd534d2266df2::t_5b9e98fed853a9 1,5,12,22-43,55-62,64-87,101,113,301,339,343,347-501
+megatron/training/arguments.py
+  s_3cd534d2266df2::t_5b9e98fed853a9 4269,4294-4296
+megatron/training/yaml_arguments.py
+  s_3cd534d2266df2::t_5b9e98fed853a9 417
+tests/unit_tests/transformer/moe/routing_profiles.yaml
+  s_3cd534d2266df2::t_5b9e98fed853a9 1-4,10,31,56
+megatron/core/transformer/transformer_config.py
+  s_3cd534d2266df2::t_5b9e98fed853a9 1569,1621-1622,1624-1627,1630
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3abaffa3173c9635e21b7f8eabb5fd0b430830e1",
+  "prompts": {},
+  "sessions": {
+    "s_3cd534d2266df2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a6c-09eb-7570-8917-5d0d607e6cd8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5b9e98fed853a9": 40,
+    "t_b0ef25a9feda54": 40,
+    "t_c6c4676678be32": 40
+  }
+}

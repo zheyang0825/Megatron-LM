@@ -1,0 +1,22 @@
+tests/unit_tests/distributed/test_mxfp8_weight_2d_distributed_parity_cuda.py
+  s_416879418d52d2::t_f935d12268daaf 127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "0d4b9059d2b59dbeabcc95046b99c6096ccbb82c",
+  "prompts": {},
+  "sessions": {
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f935d12268daaf": 44
+  }
+}

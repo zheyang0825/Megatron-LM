@@ -1,0 +1,26 @@
+docs/lingep_paper_archive/01_experiment_ledger.md
+  h_11c2160c4efe2b 117-154,157,161,163-168
+docs/lingep_paper_archive/02_architecture_and_code_review.md
+  h_11c2160c4efe2b 102-104
+docs/lingep_paper_archive/README.md
+  h_11c2160c4efe2b 17
+docs/lingep_paper_archive/data/b200_369992371_summary.json
+  h_11c2160c4efe2b 1-1193
+docs/lingep_paper_archive/data/b200_370022333_summary.json
+  h_11c2160c4efe2b 1-971
+docs/lingep_paper_archive/data/offline_real_sft_66_76.json
+  h_11c2160c4efe2b 1-236
+docs/lingep_paper_experiment_and_comparison_plan.md
+  h_11c2160c4efe2b 668-685
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "fd48803386b7ac5849031a6a5ed40c7eed2eed06",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

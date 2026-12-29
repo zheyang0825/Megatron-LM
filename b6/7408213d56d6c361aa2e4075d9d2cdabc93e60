@@ -1,0 +1,14 @@
+docs/lingep_paper_archive/TODO_optimizations_and_paper_fixes.md
+  h_11c2160c4efe2b 89-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "b67408213d56d6c361aa2e4075d9d2cdabc93e60",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

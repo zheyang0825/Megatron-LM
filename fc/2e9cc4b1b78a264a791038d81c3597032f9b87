@@ -1,0 +1,14 @@
+tests/standalone/test_kda_node_reduce_overlap_cpu.py
+  h_64c0c0cc648c99 96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fc2e9cc4b1b78a264a791038d81c3597032f9b87",
+  "prompts": {},
+  "humans": {
+    "h_64c0c0cc648c99": {
+      "author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  }
+}

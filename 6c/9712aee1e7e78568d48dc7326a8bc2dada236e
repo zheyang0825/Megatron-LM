@@ -1,0 +1,28 @@
+components/antmmf/tests/antvl/data/processor/test_video_group_streaming.py
+  s_40f8245bd9fc89::t_fdc1470d223351 47-49,56-57,64-69,81-82,87-95
+  s_40f8245bd9fc89::t_50962b7eae38fe 50-55,58-63,70-80,83-86
+components/antmmf/antvl/data/processor/multimodal_processor.py
+  s_40f8245bd9fc89::t_d113a692cabb87 767
+  s_40f8245bd9fc89::t_f90231b132d0d5 17,325-357,730-733,738-740,765-766,768
+  s_40f8245bd9fc89::t_2b9842f8298a1a 734-737
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "6c9712aee1e7e78568d48dc7326a8bc2dada236e",
+  "prompts": {},
+  "sessions": {
+    "s_40f8245bd9fc89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bf87-abc0-7330-b1b5-d76ccc839529",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d113a692cabb87": 2,
+    "t_f1680a5c56427e": 2
+  }
+}

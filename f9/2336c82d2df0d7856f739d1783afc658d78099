@@ -1,0 +1,26 @@
+docs/lingep_paper_archive/data/e3_arena_gpu_anchor.json
+  h_11c2160c4efe2b 1-1073
+docs/lingep_paper_archive/data/e3_arena_param_sweep.json
+  h_11c2160c4efe2b 1-9076
+docs/lingep_paper_archive/experiments/E3_arena_vs_slot_storage.md
+  h_11c2160c4efe2b 3,81-144,152
+docs/lingep_paper_archive/figures/Fig04_arena_hbm_and_hit_rate.md
+  h_11c2160c4efe2b 4-5,20-25,33
+docs/lingep_paper_archive/figures/README.md
+  h_11c2160c4efe2b 15,18
+docs/lingep_paper_archive/scripts/exp_e3_arena_gpu_anchor_b200.py
+  h_11c2160c4efe2b 1-459
+docs/lingep_paper_archive/scripts/exp_e3_arena_param_sweep.py
+  h_11c2160c4efe2b 1-1153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f92336c82d2df0d7856f739d1783afc658d78099",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_07354bf8c2d812::t_4d5808e2782eed 20,123-125,466-467,472,475,477
+  s_07354bf8c2d812::t_d67a4e8ffde259 126-128
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_07354bf8c2d812::t_33de5597a9e3a1 913,916-928,930-933,1045-1048,1050-1068
+  s_07354bf8c2d812::t_d67a4e8ffde259 914-915,929,1049
+  s_07354bf8c2d812::t_54e548f5bb3de4 1069-1070
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "35d903110094527596cbef8b972db2b680f5fb34",
+  "prompts": {},
+  "sessions": {
+    "s_07354bf8c2d812": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba98-8716-7a21-bf05-9c41a959eb03",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_33de5597a9e3a1": 10,
+    "t_4d5808e2782eed": 10,
+    "t_d67a4e8ffde259": 10
+  }
+}

@@ -1,0 +1,23 @@
+components/antmmf/tests/antvl/data/test_vision_token_indices_cpu.py
+  s_61f62b47908c19::t_df347b964d9521 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "6be47cf0faabeaf75efb522d7721317779cf560b",
+  "prompts": {},
+  "sessions": {
+    "s_61f62b47908c19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b154-4f73-7c02-9be7-8a2b850bb16c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7166aade00c6ca": 7,
+    "t_df347b964d9521": 7
+  }
+}

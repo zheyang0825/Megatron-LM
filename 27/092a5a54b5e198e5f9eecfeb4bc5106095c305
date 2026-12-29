@@ -1,0 +1,78 @@
+megatron/core/transformer/moe/moe_scheduler.py
+  s_9c195783609123::t_a7f0fe5ab6f7fd 44,56,67,75,91,865,922
+megatron/core/transformer/moe/lingep/operands/base.py
+  s_9c195783609123::t_a6cf6c0b36583e 1-143
+megatron/core/transformer/moe/lingep/operands/te_bridge.py
+  s_9c195783609123::t_b2e3946c3ffd13 1-55
+megatron/core/transformer/moe/lingep/binding.py
+  s_9c195783609123::t_67d1909ad511b0 1-513
+megatron/core/transformer/moe/lingep/__init__.py
+  s_9c195783609123::t_9681b8529287a6 1-32
+megatron/core/transformer/moe/lingep/config.py
+  s_9c195783609123::t_705c53d6fb4d15 106-117
+megatron/core/transformer/moe/lingep/operands/mxfp8.py
+  s_9c195783609123::t_a94afd6e9ef6f6 1-586
+megatron/core/transformer/moe/lingep/execution.py
+  s_9c195783609123::t_9ad2effad5565a 1-928
+megatron/core/transformer/moe/lingep/operands/bf16.py
+  s_9c195783609123::t_fc3e82a72755c6 1-206
+megatron/core/transformer/moe/lingep/operands/flexible_gemm.py
+  s_9c195783609123::t_9ce8c58186d807 1-147
+megatron/core/transformer/moe/lingep/operands/__init__.py
+  s_9c195783609123::t_2f68719a43c6f0 1-49
+megatron/core/transformer/moe/lingep/calibration.py
+  s_9c195783609123::t_257970f5a1b85f 232-306
+megatron/core/transformer/moe/lingep/runtime.py
+  s_9c195783609123::t_2c42215a89419b 1-5,8-13,22-28,30-39,41-209,211-276,278-292,294-296,298-320,322-358,360-367,369-452,454-460,462-720
+  s_9c195783609123::t_0f56f4fb62aabb 6-7,14-21,29,40,210,277,293,297,321,359,368,453,461
+megatron/core/pipeline_parallel/schedules.py
+  s_9c195783609123::t_98fbd9f461bb9e 64,1616,1655,1737
+megatron/core/transformer/moe/lingep/operands/mxfp4.py
+  s_9c195783609123::t_9b964b5ab27718 1-437
+megatron/core/transformer/moe/lingep/compute_probe.py
+  s_9c195783609123::t_38ee6f6e8764b7 1-319
+megatron/core/transformer/moe/lingep/dispatch.py
+  s_9c195783609123::t_41d952095507f3 1-42,44-583
+  s_9c195783609123::t_cd3f2ef01ff9a4 43
+megatron/core/transformer/moe/lingep/prefetch.py
+  s_9c195783609123::t_b530038dada807 331-332,334,337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "27092a5a54b5e198e5f9eecfeb4bc5106095c305",
+  "prompts": {},
+  "sessions": {
+    "s_9c195783609123": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "fd8112a8-2a2c-4e4f-a54d-f23021d3161a",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0f56f4fb62aabb": 2,
+    "t_257970f5a1b85f": 2,
+    "t_2c42215a89419b": 2,
+    "t_2f68719a43c6f0": 2,
+    "t_38ee6f6e8764b7": 2,
+    "t_41d952095507f3": 2,
+    "t_67d1909ad511b0": 2,
+    "t_705c53d6fb4d15": 2,
+    "t_8640c2ba38cb45": 2,
+    "t_9681b8529287a6": 2,
+    "t_98fbd9f461bb9e": 2,
+    "t_9ad2effad5565a": 2,
+    "t_9b964b5ab27718": 2,
+    "t_9ce8c58186d807": 2,
+    "t_a6cf6c0b36583e": 2,
+    "t_a7f0fe5ab6f7fd": 2,
+    "t_a94afd6e9ef6f6": 2,
+    "t_b2e3946c3ffd13": 2,
+    "t_cd3f2ef01ff9a4": 2,
+    "t_f3aad1920121b6": 2,
+    "t_fc3e82a72755c6": 2
+  }
+}

@@ -1,0 +1,16 @@
+tools/fp4_single_gpu/bench_keep14_autograd.py
+  h_c0b521f86a8f26 1-186
+tools/fp4_single_gpu/check_keep14_forward.py
+  h_c0b521f86a8f26 72-73,75-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d62290de2aa7d185b05d93417687de745706b310",
+  "prompts": {},
+  "humans": {
+    "h_c0b521f86a8f26": {
+      "author": "zhiqiu <xianhe.xh@antgroup.com>"
+    }
+  }
+}

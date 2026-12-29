@@ -1,0 +1,22 @@
+megatron/core/parallel_state.py
+  h_283ce2169356b7 2485-2487,2665-2685,2690,2694-2705,2710-2711,2729-2735,2741
+megatron/core/pipeline_parallel/p2p_communication.py
+  h_283ce2169356b7 341-350,366-376,389,392-396,406-433,435-452,474-475,479-491,503-505,603-606,611-612,619-629,631,647-650
+megatron/core/transformer/moe/token_dispatcher.py
+  h_283ce2169356b7 1590-1592,1596,2557-2569,2574-2576,2589-2590,2599
+tests/unit_tests/pipeline_parallel/test_bootstrap_communicators.py
+  h_283ce2169356b7 94,107-109,763,767-769,782,786-788,817,820,822,828,838,840-853,880,884,887,890-1031
+tests/unit_tests/transformer/moe/test_deepep_buffer_prewarm.py
+  h_283ce2169356b7 137,147,149,160,167-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7151895f11eedb35408f6c43f881f8e394ccf24e",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

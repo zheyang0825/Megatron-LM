@@ -1,0 +1,26 @@
+setup.py
+  s_608838b6de3c5c::t_0c38be284f613d 47
+  s_608838b6de3c5c::t_c0c8f87e375c45 45-46,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "90679e5c4fb443833a8a17bcf27e616e4c1ab6cd",
+  "prompts": {},
+  "sessions": {
+    "s_608838b6de3c5c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2871a-52a5-7bc3-864d-73fe90a720ac",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "duck7216 <chengkun.dck@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c38be284f613d": 78,
+    "t_81bbb9c8e35442": 83,
+    "t_c0c8f87e375c45": 76,
+    "t_c9b7606668b85b": 76
+  }
+}

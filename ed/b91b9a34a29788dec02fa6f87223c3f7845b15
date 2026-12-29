@@ -1,0 +1,21 @@
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_cb3aadc5a7d0ac::t_a2276636abcc04 562-568
+tests/unit_tests/transformer/moe/test_lingep_pull_to_source.py
+  s_cb3aadc5a7d0ac::t_c401111fb98311 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "edb91b9a34a29788dec02fa6f87223c3f7845b15",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

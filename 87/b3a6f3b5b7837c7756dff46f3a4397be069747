@@ -1,0 +1,65 @@
+megatron/core/optimizer/vision_dp_owner.py
+  s_034bf1f9e6576e::t_319b0c62955540 229-230
+  s_034bf1f9e6576e::t_c26d8568e51a38 189
+tests/standalone/test_hybrid_muon.py
+  s_034bf1f9e6576e::t_e094771464631f 1-4,6-238,289
+  s_034bf1f9e6576e::t_dc7508cd4e060c 5,239-288,290-308
+megatron/core/distributed/muon_utils.py
+  s_034bf1f9e6576e::t_4a21f58eaf2571 1-9,13
+  s_034bf1f9e6576e::t_319b0c62955540 10-12,14
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_034bf1f9e6576e::t_c26d8568e51a38 99,125,249-255,274-277,284-287
+  s_034bf1f9e6576e::t_319b0c62955540 312-313,326-327
+megatron/training/arguments.py
+  s_034bf1f9e6576e::t_319b0c62955540 868-874,2672-2673
+megatron/core/optimizer/hybrid_muon.py
+  s_034bf1f9e6576e::t_4a21f58eaf2571 1,6-7,9,12,14-24,26-71,81-82,93-98
+  s_034bf1f9e6576e::t_c26d8568e51a38 2-5,8,10-11,13,25,72-80,83-92,99-210,212-222,231-234,238-253
+  s_034bf1f9e6576e::t_a06bb16352aa39 211
+  s_034bf1f9e6576e::t_603de8adbfbe7f 223-230,235-237
+megatron/core/distributed/distributed_data_parallel_config.py
+  s_034bf1f9e6576e::t_319b0c62955540 79,193-201
+  s_034bf1f9e6576e::t_4a21f58eaf2571 77-78,80,205-208
+  s_034bf1f9e6576e::t_06b139ada035c3 81,202
+megatron/core/optimizer/layer_wise_muon.py
+  s_034bf1f9e6576e::t_c26d8568e51a38 2369
+  s_034bf1f9e6576e::t_319b0c62955540 1979-1985
+  s_034bf1f9e6576e::t_4a21f58eaf2571 15,24,1975-1978,1986-1993,2136,2253-2272,2366,2371-2375,2383-2385
+megatron/core/distributed/distributed_data_parallel.py
+  s_034bf1f9e6576e::t_319b0c62955540 249,278,281,288,290-292,527,532,839-841
+  s_034bf1f9e6576e::t_4a21f58eaf2571 18,250,280,282-287,289,293-296,314,345-346,373,396,401,415,526,533-536
+  s_034bf1f9e6576e::t_470b2b82dd067d 842
+megatron/core/optimizer/optimizer_config.py
+  s_034bf1f9e6576e::t_319b0c62955540 156
+  s_034bf1f9e6576e::t_4a21f58eaf2571 154-155,157-158
+megatron/core/optimizer/__init__.py
+  s_034bf1f9e6576e::t_4a21f58eaf2571 693-699
+  s_034bf1f9e6576e::t_319b0c62955540 572-574
+megatron/core/optimizer/distrib_optimizer.py
+  s_034bf1f9e6576e::t_4a21f58eaf2571 555-561,565-566,730,744,761,765,926
+  s_034bf1f9e6576e::t_319b0c62955540 562-564
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "87b3a6f3b5b7837c7756dff46f3a4397be069747",
+  "prompts": {},
+  "sessions": {
+    "s_034bf1f9e6576e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac79-e304-7c51-9e27-0e0ec3d0122f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_319b0c62955540": 7,
+    "t_4a21f58eaf2571": 7,
+    "t_743ff8184532f4": 7,
+    "t_a06bb16352aa39": 7,
+    "t_c26d8568e51a38": 7,
+    "t_e094771464631f": 7
+  }
+}

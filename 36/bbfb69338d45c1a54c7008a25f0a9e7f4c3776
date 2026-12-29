@@ -1,0 +1,19 @@
+tests/unit_tests/extensions/test_dsa_sort_dispatch.py
+  s_265c708da658f1::t_1fc397729434a3 32-41,50,54,56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "36bbfb69338d45c1a54c7008a25f0a9e7f4c3776",
+  "prompts": {},
+  "sessions": {
+    "s_265c708da658f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298c5-8399-7570-a573-9b9d58fb3e4c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

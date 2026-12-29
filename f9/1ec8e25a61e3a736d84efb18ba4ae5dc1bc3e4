@@ -1,0 +1,129 @@
+megatron/training/arguments.py
+  s_cf3876b3895769::t_ec24c08012d805 3002
+tests/unit_tests/transformer/moe/test_router_bf16_tc.py
+  s_30841fc8bd9c5d::t_1826104b4b0940 120
+  s_30841fc8bd9c5d::t_f6b0d9bdee0c9e 1-5,7-12,16-59,61-68,71,73,79-86,90-91,93-105,115-116,118-119,121-137,144-149,151-154,162-163,174-175,177-179,183,190,192,208,210-211
+  s_cf3876b3895769::t_79297c7e4b1769 6,13-15,60,69-70,72,74-78,87-89,92,106-114,117,138-143,150,155-161,164-173,176,180-182,184-189,191,193-207,209
+  s_30841fc8bd9c5d::t_62234be2442fbb 212-213
+megatron/core/transformer/moe/router.py
+  s_30841fc8bd9c5d::t_616829e6bbcca9 139,148,159-164,176-187,189-190,198-200,208-210,218-221,296
+  s_cf3876b3895769::t_3565d23e3da583 140-147,149-157,165-175,188,191-197,201-207,211-217
+  s_cf3876b3895769::t_1c38a6e496bebd 292-295
+  s_cf3876b3895769::t_cc014b9460e7a2 158
+megatron/core/transformer/transformer_config.py
+  s_cf3876b3895769::t_65db30eaa8fa80 1582-1585
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f91ec8e25a61e3a736d84efb18ba4ae5dc1bc3e4",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    },
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    },
+    "h_7615000277fe62": {
+      "author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    },
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    },
+    "h_e08869d2f317ec": {
+      "author": "泽艎 <zhenghuihuang.zhh@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_30841fc8bd9c5d": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "452e91d0-54de-4984-9bc2-6b11d8c831fc",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    },
+    "s_cf3876b3895769": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "11ebf72c-31d0-421e-8ffc-308eefa3e8dd",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_051ac837731b71": 12,
+    "t_111aa5570c77a3": 12,
+    "t_1172587d679939": 11,
+    "t_1416f9beb8d4ef": 12,
+    "t_1423cb8473c341": 12,
+    "t_14e8b904372f65": 12,
+    "t_15b9a14c5dc08f": 12,
+    "t_167ce46d2a01fe": 12,
+    "t_1c38a6e496bebd": 20,
+    "t_1e2d6e304f41d5": 12,
+    "t_20de5bd4ebbb9c": 11,
+    "t_242fbe3c95d2f8": 12,
+    "t_24dbfc03897219": 12,
+    "t_2744583dd1850c": 12,
+    "t_293e9240d6a4d7": 12,
+    "t_336afcab35cac0": 11,
+    "t_3565d23e3da583": 20,
+    "t_38e32b7bf7e5e8": 11,
+    "t_3b917774d4f4ab": 12,
+    "t_3e51b580d87631": 12,
+    "t_3e8723ff39cc71": 12,
+    "t_3f7c67a9467d40": 12,
+    "t_4f3031aa07bfc0": 12,
+    "t_50695727907102": 12,
+    "t_5f755945041a9b": 12,
+    "t_65db30eaa8fa80": 20,
+    "t_693a4cb85d3f1f": 12,
+    "t_6b68f060f5f79d": 12,
+    "t_73fd7eb08ed098": 11,
+    "t_76c33cc2e3b0c5": 12,
+    "t_7717512dec807f": 12,
+    "t_78ee3fe8552d68": 12,
+    "t_79297c7e4b1769": 20,
+    "t_7952a50864235d": 12,
+    "t_797a8200541629": 11,
+    "t_7b6a881f70c48f": 12,
+    "t_899376d4e5ed4b": 11,
+    "t_8abfcf0487f323": 12,
+    "t_8db1f5ed343296": 12,
+    "t_9255946990a5c0": 12,
+    "t_9643441409c3a5": 12,
+    "t_9d9b0ff0199f64": 11,
+    "t_9e90b365ecae45": 12,
+    "t_a28b298299b072": 11,
+    "t_a4831704272db8": 12,
+    "t_adcc9662e18a95": 11,
+    "t_adcf580622049b": 12,
+    "t_b19a2f598b7f2f": 12,
+    "t_c0165ee8bdb9c3": 11,
+    "t_c2b639a1818e91": 12,
+    "t_c5128382d6040f": 12,
+    "t_c98e374ef661e0": 11,
+    "t_cb90dc8efd72d4": 12,
+    "t_cec91d1322639e": 11,
+    "t_de04403154f8e6": 11,
+    "t_e13af285b818b6": 12,
+    "t_e1a67fca636f0f": 12,
+    "t_e4b9d66daade39": 12,
+    "t_ec24c08012d805": 20,
+    "t_ef1b8bb78b459e": 12,
+    "t_f3b7bb703802e7": 12,
+    "t_fcdb20cc91c67e": 12
+  }
+}

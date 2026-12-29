@@ -1,0 +1,19 @@
+megatron/core/transformer/moe/lingep/training.py
+  h_21bd0f8a8baf52 470-473,1275
+megatron/training/arguments.py
+  h_21bd0f8a8baf52 4385
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_21bd0f8a8baf52 435
+  h_21bd0f8a8baf52 517-530
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "dbd113ac77fe025903087cbd19dda64ab10dc3cf",
+  "prompts": {},
+  "humans": {
+    "h_21bd0f8a8baf52": {
+      "author": "Longxmas <1185267696@qq.com>"
+    }
+  }
+}

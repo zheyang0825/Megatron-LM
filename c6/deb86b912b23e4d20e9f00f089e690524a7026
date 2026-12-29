@@ -1,0 +1,27 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_e38cee9c7389f7::t_75e5101290f424 3840
+  s_e38cee9c7389f7::t_fc448882f55e40 3841-3851,3858
+tests/test_dsa_determinism.py
+  s_e38cee9c7389f7::t_dd3ece83aeaefa 2578-2636
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c6deb86b912b23e4d20e9f00f089e690524a7026",
+  "prompts": {},
+  "sessions": {
+    "s_e38cee9c7389f7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "09718901-b8f1-4c36-baac-21e9848a4dfa",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_75e5101290f424": 24,
+    "t_dd3ece83aeaefa": 24,
+    "t_fc448882f55e40": 25
+  }
+}

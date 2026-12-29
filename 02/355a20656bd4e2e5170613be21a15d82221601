@@ -1,0 +1,79 @@
+megatron/training/training.py
+  s_c8143354274f3d::t_50732e70fda23b 1924
+megatron/core/distributed/comm_bootstrap.py
+  s_c8143354274f3d::t_5a3383a1f513c5 1-2,9-47,85,87-88,90-94,96-97,101,103-113,117-119,124-140,142-155,157-159
+  s_c8143354274f3d::t_feb78292388149 5,48-56,58-60,65-71,77-84,86,89,95,98-100,114-116,141,156
+  s_c8143354274f3d::t_dc259e60fd4779 3-4,6-8
+  s_c8143354274f3d::t_86c845ba16bf7e 57,61-62,64,72-76
+  s_c8143354274f3d::t_267b7bd702570c 63,102
+  s_c8143354274f3d::t_452de20d0f6a03 120-123
+tests/unit_tests/distributed/test_comm_bootstrap.py
+  s_c8143354274f3d::t_86c845ba16bf7e 34-35,69,73-76,85,88-95,97-99,101,115-116,128-136
+  s_c8143354274f3d::t_267b7bd702570c 100
+  s_c8143354274f3d::t_1500b926a9c829 1-33,36-68,70-72,77-84,86-87,96,102-114,117-127,137-142
+tests/unit_tests/transformer/moe/test_deepep_timeout.py
+  s_c8143354274f3d::t_0ec695f2ed8402 82
+megatron/core/transformer/moe/fused_a2a.py
+  s_c8143354274f3d::t_feb78292388149 487-495,534
+megatron/training/arguments.py
+  s_c8143354274f3d::t_feb78292388149 3779
+  s_c8143354274f3d::t_50732e70fda23b 3780
+tests/standalone/test_symmetric_bootstrap_p2p_cpu.py
+  s_c8143354274f3d::t_452de20d0f6a03 223
+  s_c8143354274f3d::t_4e67e7d172b769 65-67,113
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_c8143354274f3d::t_4e67e7d172b769 292-293,303,324,326,353
+tests/unit_tests/diagnostics/test_external_cuda_memory.py
+  s_c8143354274f3d::t_0ec695f2ed8402 297-299
+megatron/core/transformer/moe/moe_utils.py
+  s_c8143354274f3d::t_50732e70fda23b 1054-1056,1060-1061
+megatron/core/distributed/param_and_grad_buffer.py
+  s_c8143354274f3d::t_4e67e7d172b769 906-909,911-915
+  s_c8143354274f3d::t_dc9434bfcb8a0b 887-905,910,916,954,995,1020,1055
+megatron/core/transformer/moe/moe_layer.py
+  s_c8143354274f3d::t_267b7bd702570c 1440-1443,1457
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_c8143354274f3d::t_edf176a551941c 210-213,215,230
+tests/unit_tests/transformer/moe/test_deepep_capacity.py
+  s_c8143354274f3d::t_feb78292388149 226
+megatron/core/pipeline_parallel/p2p_communication.py
+  s_c8143354274f3d::t_feb78292388149 376
+  s_c8143354274f3d::t_452de20d0f6a03 380-383
+  s_c8143354274f3d::t_50732e70fda23b 343,377-378,476-479
+  s_c8143354274f3d::t_3ce7aff5e9f68b 480
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "02355a20656bd4e2e5170613be21a15d82221601",
+  "prompts": {},
+  "humans": {
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c8143354274f3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283ca-22b8-7820-849b-07b5065dafbc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ec695f2ed8402": 29,
+    "t_1500b926a9c829": 26,
+    "t_267b7bd702570c": 29,
+    "t_452de20d0f6a03": 26,
+    "t_4e67e7d172b769": 26,
+    "t_50732e70fda23b": 26,
+    "t_5a3383a1f513c5": 26,
+    "t_86c845ba16bf7e": 29,
+    "t_dc259e60fd4779": 27,
+    "t_dc9434bfcb8a0b": 26,
+    "t_edf176a551941c": 29,
+    "t_feb78292388149": 29
+  }
+}

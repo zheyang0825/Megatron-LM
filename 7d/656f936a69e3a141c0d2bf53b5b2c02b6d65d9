@@ -1,0 +1,19 @@
+megatron/training/arguments.py
+  h_9df5503c94b8f9 4480
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7d656f936a69e3a141c0d2bf53b5b2c02b6d65d9",
+  "prompts": {},
+  "humans": {
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2387847ae56319": 14,
+    "t_5fb2fd05d26fc5": 12,
+    "t_e0e79ffa664616": 15
+  }
+}

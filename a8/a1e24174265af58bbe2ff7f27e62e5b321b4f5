@@ -1,0 +1,26 @@
+megatron/core/optimizer/layer_wise_muon.py
+  s_34e83721e7d9c7::t_4519a7adf91ff6 54-56,600-601
+  s_34e83721e7d9c7::t_9d2a794e87e8f1 602
+megatron/core/optimizer/optimizer_state_slab.py
+  s_34e83721e7d9c7::t_716b67814e0613 67,118-121
+  s_34e83721e7d9c7::t_40dc96e30b2ef8 1-66,68-117,122
+tests/unit_tests/optimizer/test_optimizer_state_slab.py
+  s_34e83721e7d9c7::t_5f780fcf44e691 1-5,11-31,37-104,106-108,110,124-147,149-151,153-164,167-168,173-175,177-209
+  s_34e83721e7d9c7::t_fd3fcd9d5f445e 6-10,32-36,105,109,111-123,148,152,165-166,169-172,176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a8a1e24174265af58bbe2ff7f27e62e5b321b4f5",
+  "prompts": {},
+  "sessions": {
+    "s_34e83721e7d9c7": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a279ac-487f-721a-b23c-a81fb7223c9d",
+        "model": "claude-opus-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

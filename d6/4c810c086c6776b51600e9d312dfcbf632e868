@@ -1,0 +1,24 @@
+components/atorch/atorch/tests/common_tests/fp8/test_act_grouped_mxfp8_gemm.py
+  s_17b39c8a888443::t_0152c2ee53d89a 73-75,132-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d64c810c086c6776b51600e9d312dfcbf632e868",
+  "prompts": {},
+  "humans": {
+    "h_10bed068909023": {
+      "author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_17b39c8a888443": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb27-6a55-7ea2-ab1b-d8fc10db5ec1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+components/atorch/atorch/tests/common_tests/dynamic_profile_virtual_optimizer_test.py
+  s_034bf1f9e6576e::t_d2dd7b371a0e14 24-25
+components/atorch/atorch/tests/common_tests/layerwise_virtual_optimizer_test.py
+  s_034bf1f9e6576e::t_d2dd7b371a0e14 11-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "de09a1045041e4c46e34cc8898f37fe0e61dbc64",
+  "prompts": {},
+  "sessions": {
+    "s_034bf1f9e6576e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac79-e304-7c51-9e27-0e0ec3d0122f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5bb9d8706586e9": 155,
+    "t_d2dd7b371a0e14": 155
+  }
+}

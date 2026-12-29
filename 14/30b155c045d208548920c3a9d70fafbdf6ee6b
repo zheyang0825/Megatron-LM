@@ -1,0 +1,21 @@
+tests/unit_tests/transformer/moe/test_shared_expert_powlu_lut.py
+  s_916369d6c3a82d::t_28a33b62a3b5fd 1-52
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_916369d6c3a82d::t_1e1f68911e653e 926
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1430b155c045d208548920c3a9d70fafbdf6ee6b",
+  "prompts": {},
+  "sessions": {
+    "s_916369d6c3a82d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a605-2c04-7c71-a3f4-360bf4c7788e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+megatron/core/tensor_parallel/random.py
+  s_3e2b8ae973d3da::t_c45c94c6d2cc31 724-728
+tests/unit_tests/tensor_parallel/test_random.py
+  s_3e2b8ae973d3da::t_13c97f0ccdaafc 183-200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "27e0fabe44a091df8cc553f808e4a2ea395bbdc9",
+  "prompts": {},
+  "sessions": {
+    "s_3e2b8ae973d3da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cce-3fcb-7b02-9d8e-128ca20d8169",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "博愿 <mengboyuan.mby@antgroup.com>"
+    }
+  }
+}
