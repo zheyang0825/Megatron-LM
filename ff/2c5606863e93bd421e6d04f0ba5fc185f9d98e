@@ -1,0 +1,31 @@
+docs/moe_scheduler_lingep.md
+  s_cb3aadc5a7d0ac::t_a416656a4f5a6f 109-112,115-119
+megatron/core/transformer/moe/lingep/flexible_gemm.py
+  s_cb3aadc5a7d0ac::t_abaa7b50d4be54 23-25
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_cb3aadc5a7d0ac::t_7c256210ba1241 333,455
+megatron/core/transformer/moe/lingep/training.py
+  s_cb3aadc5a7d0ac::t_55f0faae7f413d 880-881
+megatron/training/arguments.py
+  s_cb3aadc5a7d0ac::t_4d80b6c9029239 4392
+tests/unit_tests/transformer/moe/lingep/test_flexible_gemm.py
+  s_cb3aadc5a7d0ac::t_819bf2e31fecb7 24,42-59,162,165-166,181
+tests/unit_tests/transformer/moe/test_lingep_arena_transport.py
+  s_cb3aadc5a7d0ac::t_80b20cdfb74e46 364-365,367,371-372,374-375,377-383,399-412
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ff2c5606863e93bd421e6d04f0ba5fc185f9d98e",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

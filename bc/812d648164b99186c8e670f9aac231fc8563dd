@@ -1,0 +1,49 @@
+components/antmmf/tests/antvl/data/test_vision_token_indices_cpu.py
+  s_61f62b47908c19::t_563c1f3d619375 353,380
+  s_61f62b47908c19::t_60d74457e348fe 382,500-503,525,527-530,542-552
+  s_61f62b47908c19::t_18af7b34a3d37b 16,381,395,397,451-464,477-499,504-505,509-512,516-521,523-524,526,531-541
+  s_61f62b47908c19::t_ae4c8367783697 465-476,506-508
+  s_61f62b47908c19::t_ee59d7e07cd56c 513-515
+components/antmmf/tests/antvl/data/test_cp_padding_and_dsa_mask.py
+  s_61f62b47908c19::t_dd1ab7ae949dc0 422,609-625
+  s_61f62b47908c19::t_85a4aa219651c3 626-627
+components/antmmf/antvl/data/processor/post_processor.py
+  s_61f62b47908c19::t_1e0a7ea7cc57f8 187
+components/antmmf/bailingmm/models/bailingmm/modeling_bailingmm.py
+  s_61f62b47908c19::t_1b633acf5b4780 767,774,789-793,816-823,825-826,832-835,843,907-908,1150-1151,1156,1158,1163,1166
+  s_61f62b47908c19::t_563c1f3d619375 777-778,846-847,850,1143-1147,1173
+  s_61f62b47908c19::t_9e46a7244b7b87 1136-1137,1140-1142,1148-1149,1152-1155,1157,1159-1162,1164-1165,1167-1171
+  s_61f62b47908c19::t_1308c631c7275c 776
+components/antmmf/antvl/data/processor/multimodal_processor.py
+  s_61f62b47908c19::t_1e0a7ea7cc57f8 299,784,809
+components/antmmf/bailingmm/models/bailingmm/vision_compressor.py
+  s_61f62b47908c19::t_1e0a7ea7cc57f8 448,468,482,492-497,514,535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bc812d648164b99186c8e670f9aac231fc8563dd",
+  "prompts": {},
+  "sessions": {
+    "s_61f62b47908c19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b154-4f73-7c02-9be7-8a2b850bb16c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_18af7b34a3d37b": 7,
+    "t_1b633acf5b4780": 7,
+    "t_1e0a7ea7cc57f8": 7,
+    "t_563c1f3d619375": 7,
+    "t_57edc17fcbebf8": 3,
+    "t_60d74457e348fe": 7,
+    "t_9e46a7244b7b87": 7,
+    "t_ae4c8367783697": 7,
+    "t_dd1ab7ae949dc0": 7,
+    "t_ee59d7e07cd56c": 7
+  }
+}

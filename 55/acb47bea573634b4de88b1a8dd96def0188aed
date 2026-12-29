@@ -1,0 +1,21 @@
+megatron/training/layerwise_ckpt_reshard.py
+  s_b09ccf34c3b6e7::t_f33d1db737ecb5 17-21,49,51-52,54-104,106-107,109-112
+tests/unit_tests/distributed/test_layerwise_checkpoint_reshard.py
+  s_b09ccf34c3b6e7::t_9bbe917c1e4a44 79-81,286-342
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "55acb47bea573634b4de88b1a8dd96def0188aed",
+  "prompts": {},
+  "sessions": {
+    "s_b09ccf34c3b6e7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69e2866a-ee8a-4583-8de2-3e88d1006c74",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "meilanyin.mly <meilanyin.mly@antgroup.com>"
+    }
+  }
+}

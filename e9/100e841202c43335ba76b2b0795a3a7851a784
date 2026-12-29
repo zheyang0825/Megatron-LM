@@ -1,0 +1,24 @@
+tests/unit_tests/test_flops_counter.py
+  s_340c369abd59c8::t_633cf1f9d049d2 79-107
+megatron/training/flops_counter.py
+  s_340c369abd59c8::t_633cf1f9d049d2 16,78-97,126-128,142-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e9100e841202c43335ba76b2b0795a3a7851a784",
+  "prompts": {},
+  "sessions": {
+    "s_340c369abd59c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2829c-122c-7f71-bff9-f8a84fc0a13a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_633cf1f9d049d2": 28
+  }
+}

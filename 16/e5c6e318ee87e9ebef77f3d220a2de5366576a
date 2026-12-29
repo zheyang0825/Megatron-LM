@@ -1,0 +1,121 @@
+megatron/core/ssm/kda.py
+  s_cf3876b3895769::t_b32454523a8ca1 218-220,274-275,280,1441-1443,1489-1491,1527,1542
+  s_cf3876b3895769::t_6b1bbe369fb2ac 904-909
+megatron/core/ssm/cudnn_kda_cp.py
+  s_30841fc8bd9c5d::t_abf701deb4bab3 62,254,257,380,393-399,454,458-464,530,540,568,588-594,645,663-669,687,704,743,765,820
+  s_cf3876b3895769::t_7bdfa5739fa30b 573-575
+tests/unit_tests/ssm/test_cudnn_kda_cp_boundaries.py
+  s_30841fc8bd9c5d::t_acffb34e3c74ea 572-574,578-587,593-602,608-615,619-678,681,684-692
+  s_cf3876b3895769::t_dea2738c48e51b 575-577,588-592,603-607,616-618,679-680,682-683,693-837
+megatron/core/transformer/transformer_config.py
+  s_cf3876b3895769::t_2968d164c4f048 840-846
+megatron/training/arguments.py
+  s_cf3876b3895769::t_db57de33d66a01 4808-4811
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "16e5c6e318ee87e9ebef77f3d220a2de5366576a",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    },
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    },
+    "h_7615000277fe62": {
+      "author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    },
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    },
+    "h_e08869d2f317ec": {
+      "author": "泽艎 <zhenghuihuang.zhh@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_30841fc8bd9c5d": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "452e91d0-54de-4984-9bc2-6b11d8c831fc",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    },
+    "s_cf3876b3895769": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "11ebf72c-31d0-421e-8ffc-308eefa3e8dd",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_084bfaaa3ebb5e": 3,
+    "t_0d53f8f1017f54": 3,
+    "t_0d6cf9e124ee83": 2,
+    "t_19b469cdcbaf23": 2,
+    "t_1c9072781577d4": 3,
+    "t_1d118ae1339b6a": 3,
+    "t_1dabdb4f530644": 11,
+    "t_235169849af946": 5,
+    "t_25b6be8cb1b844": 3,
+    "t_2968d164c4f048": 5,
+    "t_2cdf01d2c09713": 3,
+    "t_2d06c1ec6ca6d9": 7,
+    "t_305699f5ecb01a": 3,
+    "t_36192efcaf1860": 5,
+    "t_3fb574d0d54dbe": 5,
+    "t_4518902fed6187": 5,
+    "t_45c034ddd81ba7": 3,
+    "t_475c79831b46c9": 3,
+    "t_4bf53469104c1a": 3,
+    "t_4ce14d7f67cf72": 3,
+    "t_6b1bbe369fb2ac": 5,
+    "t_70257a3b4446e7": 3,
+    "t_773a626e0369ad": 1,
+    "t_7a22baf459cd7e": 3,
+    "t_7bdfa5739fa30b": 5,
+    "t_7c6a1a16cfa378": 3,
+    "t_7e87a6c745b24c": 11,
+    "t_7f9889e8867956": 3,
+    "t_8a585e4c1cb0b8": 3,
+    "t_8eda31332a9b93": 11,
+    "t_8f3b6a21a27ffc": 3,
+    "t_90aec4ad548bf6": 11,
+    "t_93b6304d7069a3": 3,
+    "t_9878562be8709b": 2,
+    "t_a67579028b0d61": 2,
+    "t_aae161b45cb31d": 5,
+    "t_abb0d8c4b5373a": 3,
+    "t_ad6b29f1e4a298": 5,
+    "t_b32454523a8ca1": 5,
+    "t_b5b2e0438601d9": 11,
+    "t_b64278104e1016": 10,
+    "t_c48803a13771d7": 8,
+    "t_c9b469a5e0f93f": 3,
+    "t_ca47908a82fd88": 5,
+    "t_cb2abdbe7042d1": 3,
+    "t_db57de33d66a01": 5,
+    "t_dc77a59ced97f4": 3,
+    "t_dea2738c48e51b": 5,
+    "t_decd02a18f53e1": 7,
+    "t_e8da7a9a3fcc86": 5,
+    "t_f1097f08fad6ed": 3,
+    "t_f43fe081f504f4": 9,
+    "t_f624e6e5384a64": 11,
+    "t_fa634633c64122": 7,
+    "t_fe12e129402a42": 5
+  }
+}

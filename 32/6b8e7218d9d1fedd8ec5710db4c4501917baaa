@@ -1,0 +1,30 @@
+tests/unit_tests/transformer/moe/test_deepepv2.py
+  s_5e1a7d85ffd69e::t_3b686bed2f5013 109,123-124,128,144-194
+megatron/core/transformer/moe/fused_a2a.py
+  s_5e1a7d85ffd69e::t_2d4ef28f2e9a3b 68,377,498,519,521-527,542-543,573,587
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "326b8e7218d9d1fedd8ec5710db4c4501917baaa",
+  "prompts": {},
+  "sessions": {
+    "s_5e1a7d85ffd69e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb78-7853-7252-b261-4fdd7614d7ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e00a2827a47af": 1,
+    "t_2d4ef28f2e9a3b": 1,
+    "t_3153168a41489f": 1,
+    "t_3b686bed2f5013": 1,
+    "t_4099ab894f7a26": 8,
+    "t_7822a439552ace": 8,
+    "t_a7affa54524037": 8
+  }
+}

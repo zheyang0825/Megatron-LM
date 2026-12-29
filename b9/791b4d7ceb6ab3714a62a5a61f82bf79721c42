@@ -1,0 +1,37 @@
+megatron/core/cp_training_comparison.py
+  s_265c708da658f1::t_cb68730643f636 1-100
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_265c708da658f1::t_5ed597450a1c7e 4931-4932
+megatron/core/extensions/transformer_engine.py
+  s_265c708da658f1::t_22fd9e1f54a006 1347-1351,1390
+megatron/core/pipeline_parallel/schedules.py
+  s_265c708da658f1::t_7e6f02b39abc60 13,2001
+megatron/core/ssm/fla_kda_dispatch.py
+  s_265c708da658f1::t_4515de78f9a4e6 37-51,89-91
+megatron/core/ssm/kda.py
+  s_265c708da658f1::t_e8cec0cc9c501c 1524-1528,1536
+megatron/core/transformer/transformer_config.py
+  s_265c708da658f1::t_864b53662227fe 675-677
+megatron/training/arguments.py
+  s_265c708da658f1::t_a5c9186e412909 3205-3206
+tests/unit_tests/ssm/test_fla_kda_cp_dispatch.py
+  s_265c708da658f1::t_1ad5f3a3755950 162-187
+tests/unit_tests/test_cp_training_comparison.py
+  s_265c708da658f1::t_443c0416b5df94 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b9791b4d7ceb6ab3714a62a5a61f82bf79721c42",
+  "prompts": {},
+  "sessions": {
+    "s_265c708da658f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298c5-8399-7570-a573-9b9d58fb3e4c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

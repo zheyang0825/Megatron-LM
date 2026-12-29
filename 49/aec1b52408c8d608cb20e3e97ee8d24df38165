@@ -1,0 +1,40 @@
+megatron/core/ant/checkpointing.py
+  s_5e1a7d85ffd69e::t_6dc7be0499e9c7 55,66
+  s_5e1a7d85ffd69e::t_c0c7bc09b15b67 50-54,56,59-65,67-71
+tests/unit_tests/transformer/moe/test_deepep_compact_metadata.py
+  s_5e1a7d85ffd69e::t_6dc7be0499e9c7 801-802,804,806,813-815,817,826,828
+  s_5e1a7d85ffd69e::t_52a74d4e18d5ab 20,799-800,803,805,807-812,816,818-825,827,829-842,867,913-924
+  s_5e1a7d85ffd69e::t_46abd417ea2810 925
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "49aec1b52408c8d608cb20e3e97ee8d24df38165",
+  "prompts": {},
+  "sessions": {
+    "s_5e1a7d85ffd69e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb78-7853-7252-b261-4fdd7614d7ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0707530f76f4f5": 6,
+    "t_37aa969531b51c": 3,
+    "t_52a74d4e18d5ab": 3,
+    "t_56fc0ac522480f": 3,
+    "t_6a3c29cfaa07f4": 3,
+    "t_6dc7be0499e9c7": 3,
+    "t_6fa35e4550b4cf": 6,
+    "t_77183b6f3e88fa": 3,
+    "t_99e07b0a39fe94": 6,
+    "t_a9ce48de8cb19c": 6,
+    "t_bfbf8891644be9": 6,
+    "t_c0c7bc09b15b67": 3,
+    "t_e7738a888dd363": 6,
+    "t_e9677cf6df6fd0": 6
+  }
+}

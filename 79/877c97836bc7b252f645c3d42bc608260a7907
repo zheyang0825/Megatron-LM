@@ -1,0 +1,23 @@
+megatron/core/fusions/fused_kda_output_gate.py
+  s_916369d6c3a82d::t_49d733ee5cd6e2 1-129
+megatron/core/ssm/kda.py
+  s_916369d6c3a82d::t_85445928f129a4 9,128,1660-1666
+tests/unit_tests/fusions/test_fused_kda_output_gate.py
+  s_916369d6c3a82d::t_02e30c2cb1b446 1-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "79877c97836bc7b252f645c3d42bc608260a7907",
+  "prompts": {},
+  "sessions": {
+    "s_916369d6c3a82d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a605-2c04-7c71-a3f4-360bf4c7788e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+megatron/core/transformer/moe/lingep/external_planners.py
+  h_2de9348b9ff0be 1-1421
+megatron/core/transformer/moe/routing_profiles.py
+  h_2de9348b9ff0be 4-5,7,21-61,86-98,120-121,124-125,136-155,170-175,177-241,243-244,246-369,372-466,469-472,684-687,702-722,731-749,755-768,850,872-878,888-913,920-927,930
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "104c0f8608de3eb08635b03bf83c483b74f1186d",
+  "prompts": {},
+  "humans": {
+    "h_2de9348b9ff0be": {
+      "author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

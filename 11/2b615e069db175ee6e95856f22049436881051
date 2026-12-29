@@ -1,0 +1,26 @@
+docs/moe_scheduler_lingep.md
+  h_11c2160c4efe2b 52-58
+megatron/core/transformer/moe/lingep/overlap.py
+  h_11c2160c4efe2b 25-38,295-299
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_11c2160c4efe2b 46,137
+megatron/core/transformer/moe/lingep/training.py
+  h_11c2160c4efe2b 30,574-576,883,943,1289-1292
+megatron/training/arguments.py
+  h_11c2160c4efe2b 4390,4393-4394
+megatron/training/yaml_arguments.py
+  h_11c2160c4efe2b 9,14,16,18,430-432
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  h_11c2160c4efe2b 173-180,332-367
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "112b615e069db175ee6e95856f22049436881051",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

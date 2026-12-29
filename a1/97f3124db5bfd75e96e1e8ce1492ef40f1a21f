@@ -1,0 +1,28 @@
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_b195687a00f371::t_5459e08c379dc0 52
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_b195687a00f371::t_8b5c5a46820591 187-190
+megatron/core/transformer/mxfp8_linear.py
+  s_b195687a00f371::t_fa6fb723ea16da 66-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "a197f3124db5bfd75e96e1e8ce1492ef40f1a21f",
+  "prompts": {},
+  "sessions": {
+    "s_b195687a00f371": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47ef2ed2-7d1e-4079-80ef-1644f5f850de",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5459e08c379dc0": 87,
+    "t_8b5c5a46820591": 87,
+    "t_fa6fb723ea16da": 87
+  }
+}

@@ -1,0 +1,32 @@
+components/atorch/atorch/ops/cublast/cublaslt_ops_bind.cpp
+  s_17b39c8a888443::t_34260fe669e2e4 290-291,302-303,314-315,325-326
+components/atorch/atorch/tests/common_tests/test_mxfp8_ops_interface.py
+  s_17b39c8a888443::t_732335e1ffe5f1 14
+  s_17b39c8a888443::t_858a675c4f24ec 7,9,24,26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2b2303a6b0b06b522f61fb365e3144f375defe1e",
+  "prompts": {},
+  "humans": {
+    "h_10bed068909023": {
+      "author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_17b39c8a888443": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb27-6a55-7ea2-ab1b-d8fc10db5ec1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_34260fe669e2e4": 4,
+    "t_732335e1ffe5f1": 4,
+    "t_858a675c4f24ec": 4
+  }
+}

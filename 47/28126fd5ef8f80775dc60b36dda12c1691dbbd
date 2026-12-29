@@ -1,0 +1,94 @@
+megatron/core/transformer/transformer_config.py
+  s_b8bd3bef13bd41::t_f46873a4ce6997 1883-1884
+  s_b8bd3bef13bd41::t_8334ad4ffa4294 12
+  s_b8bd3bef13bd41::t_004b9af5740bd5 1118
+  s_b8bd3bef13bd41::t_3e1e8e28625bb5 1115
+  s_b8bd3bef13bd41::t_9958c1c3316383 1938
+  s_b8bd3bef13bd41::t_bb749bc3044521 1117
+  s_b8bd3bef13bd41::t_9eeff6366b3219 1116
+tests/unit_tests/transformer/test_expert_weight_precision.py
+  s_b8bd3bef13bd41::t_f46873a4ce6997 135,140-141
+  s_b8bd3bef13bd41::t_1a2a92717217b4 5,9-10,45-54,57-68
+  s_b8bd3bef13bd41::t_d405b9ea328c42 69
+  s_b8bd3bef13bd41::t_5b49a6ba2d385f 105-114,116-127
+  s_b8bd3bef13bd41::t_9eeff6366b3219 55-56,115
+  s_b8bd3bef13bd41::t_435924a83b4a0d 88
+  s_b8bd3bef13bd41::t_73e27b524c0404 1,70-87,89-103
+  s_b8bd3bef13bd41::t_c9375ccfc858f0 104
+megatron/core/asystem/fp8_regions.py
+  s_b8bd3bef13bd41::t_9958c1c3316383 21,23-36,39
+  s_b8bd3bef13bd41::t_3e1e8e28625bb5 186
+  s_b8bd3bef13bd41::t_004b9af5740bd5 5,154,155,157-159,166,168-169,176-177
+  s_b8bd3bef13bd41::t_bb749bc3044521 1,44,52,55,64,66-67,81-90,92-94,96-97,111-114,119,123-129,138,142-156,162,167,170-175,200,207,209
+  s_b8bd3bef13bd41::t_5743fecaab5d5b 10-18,57-58,62-63,122
+  s_b8bd3bef13bd41::t_1a2a92717217b4 95
+  s_b8bd3bef13bd41::t_5b49a6ba2d385f 130-137
+  s_b8bd3bef13bd41::t_9983d0f92a877c 3,98-110
+  s_b8bd3bef13bd41::t_f1c350efd153ec 111-112
+  s_b8bd3bef13bd41::t_4108cb8ced6d00 60-61
+  s_b8bd3bef13bd41::t_6dc64203557f9c 68-72,78-80,139-141
+  s_b8bd3bef13bd41::t_9eeff6366b3219 22,37-38,40-43,45,56,59,65,73-77,91,115-116,118,121
+  s_b8bd3bef13bd41::t_f3f8fb603464e9 9
+megatron/core/transformer/transformer_layer.py
+  s_b8bd3bef13bd41::t_3e1e8e28625bb5 528
+  s_b8bd3bef13bd41::t_004b9af5740bd5 522
+  s_b8bd3bef13bd41::t_8334ad4ffa4294 487-488,490,492-494
+  s_b8bd3bef13bd41::t_bb749bc3044521 15,427-431,491,523-527
+  s_b8bd3bef13bd41::t_9eeff6366b3219 529
+tests/unit_tests/test_selective_fp8_regions.py
+  s_b8bd3bef13bd41::t_3e1e8e28625bb5 52-53,56-57,61-67,69-76,78-79,160-161
+  s_b8bd3bef13bd41::t_8334ad4ffa4294 60,68,77,194
+  s_b8bd3bef13bd41::t_9958c1c3316383 162-166,193,256,320,358,461,504,526-530,532,535,537,589,642,645
+  s_b8bd3bef13bd41::t_bb749bc3044521 44,47-51,58,80-82,84,99-110
+  s_b8bd3bef13bd41::t_5743fecaab5d5b 111-114,116-119
+  s_b8bd3bef13bd41::t_9983d0f92a877c 145-161
+  s_b8bd3bef13bd41::t_5a469d88c91797 120,124-125
+  s_b8bd3bef13bd41::t_c55e8dd3e7046b 83-84,86-96,131-137,139
+  s_b8bd3bef13bd41::t_9eeff6366b3219 43,45-46,54-55,59,85,98,121-123,126,138,531
+  s_b8bd3bef13bd41::t_f3f8fb603464e9 140-142
+megatron/core/transformer/moe/moe_layer.py
+  s_b8bd3bef13bd41::t_bb749bc3044521 5,14,262-265,395,397
+  s_b8bd3bef13bd41::t_9eeff6366b3219 396
+megatron/core/transformer/multi_token_prediction.py
+  s_b8bd3bef13bd41::t_bb749bc3044521 22,1265,2366,2368-2370,2372,2378,2380
+  s_b8bd3bef13bd41::t_9eeff6366b3219 1277,1451,1601
+megatron/core/transformer/moe/experts.py
+  s_b8bd3bef13bd41::t_bb749bc3044521 928,945-946
+  s_b8bd3bef13bd41::t_213f45b89e67ef 1030
+  s_b8bd3bef13bd41::t_9eeff6366b3219 1029
+  s_b8bd3bef13bd41::t_f3f8fb603464e9 929
+megatron/core/transformer/transformer_block.py
+  s_b8bd3bef13bd41::t_bb749bc3044521 375-378,382-385,387-391,411,530,668,702,799,1224
+  s_b8bd3bef13bd41::t_9983d0f92a877c 11,20,393-396
+  s_b8bd3bef13bd41::t_9eeff6366b3219 379-381,386
+megatron/core/transformer/multi_latent_attention.py
+  s_b8bd3bef13bd41::t_bb749bc3044521 712,715
+  s_b8bd3bef13bd41::t_9eeff6366b3219 713-714
+megatron/core/fp8_utils.py
+  s_b8bd3bef13bd41::t_1a2a92717217b4 448-451
+megatron/core/ssm/kda.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 326-328
+megatron/core/extensions/transformer_engine.py
+  s_b8bd3bef13bd41::t_9fe21df56e120e 1548-1552,1684-1694
+  s_b8bd3bef13bd41::t_31f267b7d65260 1695
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4728126fd5ef8f80775dc60b36dda12c1691dbbd",
+  "prompts": {},
+  "sessions": {
+    "s_b8bd3bef13bd41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f9c-bc98-7751-96bb-9f4dd72d59cf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_004b9af5740bd5": 38,
+    "t_f46873a4ce6997": 39
+  }
+}

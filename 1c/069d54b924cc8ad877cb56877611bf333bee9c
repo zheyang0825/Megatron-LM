@@ -1,0 +1,54 @@
+components/antmmf/antvl/data/offline_packed/pack_config.py
+  s_61f62b47908c19::t_460685e1703092 171-174
+components/antmmf/tests/antvl/data/test_cp_padding_and_dsa_mask.py
+  s_61f62b47908c19::t_23ad19ce531464 9,13-14,23-24,355,360-361,390,394,399,421,620-621,627-633,635-638,643,645,647,652,655-656,661,663-664,668-671,673-675,677-678,681,683,694-695,699,705-720
+  s_61f62b47908c19::t_d2c5e27898bfb2 368-370,622-626,639,642,644,649-651,653-654,657-660,662,665-667,672,676,679-680,685,698,700-701
+  s_61f62b47908c19::t_334b852388e62e 634,640-641,684,690-693,696-697,702-704
+  s_61f62b47908c19::t_ae14f6a512560b 686-689
+components/antmmf/tests/antvl/data/offline_packed/test_manifest.py
+  s_61f62b47908c19::t_2fcc5b49b8e753 8,454-459,461-473,475-478
+  s_61f62b47908c19::t_ac385ac23d52bc 443-453,460,474,479
+  s_61f62b47908c19::t_c4616927d56bef 480-481
+components/antmmf/antvl/data/processor/post_processor.py
+  s_61f62b47908c19::t_b1aa4cdeb3085b 175,180-181,202-204,211-214
+  s_61f62b47908c19::t_d7399e33e694b2 162-163,166-174,176-179,182-201,205-210,216-225,233-235,239,250,260-264,266-267,269-270,278-282,299,304-307,309-311,313
+  s_5e1a7d85ffd69e::t_ab02b96758e7f1 215
+components/antmmf/antvl/data/pack_builder.py
+  s_61f62b47908c19::t_a0c128cb87fdf5 850-859
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1c069d54b924cc8ad877cb56877611bf333bee9c",
+  "prompts": {},
+  "sessions": {
+    "s_5e1a7d85ffd69e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb78-7853-7252-b261-4fdd7614d7ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_61f62b47908c19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b154-4f73-7c02-9be7-8a2b850bb16c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_23ad19ce531464": 2,
+    "t_2fcc5b49b8e753": 2,
+    "t_334b852388e62e": 2,
+    "t_460685e1703092": 2,
+    "t_a0c128cb87fdf5": 11,
+    "t_ac385ac23d52bc": 2,
+    "t_ae14f6a512560b": 2,
+    "t_b1aa4cdeb3085b": 11,
+    "t_d2c5e27898bfb2": 2,
+    "t_d7399e33e694b2": 11
+  }
+}

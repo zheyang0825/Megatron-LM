@@ -1,0 +1,45 @@
+components/antmmf/tests/antvl/data/test_shared_sample.py
+  s_40f8245bd9fc89::t_c2b496618c42d6 110-124,134-160,168-178,493-495,505
+  s_40f8245bd9fc89::t_7a32acc2730fd2 125-133,161-167,496-504
+components/antmmf/antvl/data/vl_dataloader.py
+  s_40f8245bd9fc89::t_fef65acb4588f2 1064
+components/antmmf/antvl/data/shared_sample.py
+  s_40f8245bd9fc89::t_fef65acb4588f2 533,546-549,691-699,702-704,708-714,717-730,778-779,800,811,816,857-858,874-879
+  s_40f8245bd9fc89::t_c2b496618c42d6 715-716,773,792-796
+  s_40f8245bd9fc89::t_4fd7a1ebcb18c9 705-707
+  s_40f8245bd9fc89::t_03af9aea26f367 520-521,771-772,777,780,791,799,815
+  s_40f8245bd9fc89::t_d32ee462a7d38c 731
+components/antmmf/tests/antvl/data/test_shared_sample_group.py
+  s_40f8245bd9fc89::t_c2b496618c42d6 133-137
+components/antmmf/antvl/data/shared_sample_group.py
+  s_40f8245bd9fc89::t_fef65acb4588f2 25,42-43
+components/antmmf/antvl/arguments/pipeline_args.py
+  s_40f8245bd9fc89::t_fef65acb4588f2 99-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c25a8589a7745b1266b74f57a1c6ca30c1f60c67",
+  "prompts": {},
+  "sessions": {
+    "s_40f8245bd9fc89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bf87-abc0-7330-b1b5-d76ccc839529",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_03af9aea26f367": 2,
+    "t_2b9842f8298a1a": 2,
+    "t_4fd7a1ebcb18c9": 2,
+    "t_50962b7eae38fe": 2,
+    "t_7a32acc2730fd2": 2,
+    "t_c2b496618c42d6": 2,
+    "t_f90231b132d0d5": 2,
+    "t_fdc1470d223351": 2,
+    "t_fef65acb4588f2": 2
+  }
+}

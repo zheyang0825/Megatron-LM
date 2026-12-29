@@ -1,0 +1,30 @@
+megatron/core/distributed/layerwise_param_sync.py
+  h_283ce2169356b7 320-321
+megatron/core/distributed/param_and_grad_buffer.py
+  h_283ce2169356b7 1392-1396,1400-1403
+megatron/core/optimizer/layer_wise_optimizer.py
+  h_283ce2169356b7 146
+megatron/core/optimizer/optimizer_config.py
+  h_283ce2169356b7 291,293
+megatron/training/arguments.py
+  h_283ce2169356b7 531-543,887,895-901,3801-3811
+megatron/training/checkpointing.py
+  h_283ce2169356b7 2197-2207,2720-2723
+megatron/training/training.py
+  h_283ce2169356b7 2320-2323
+tests/unit_tests/distributed/test_layerwise_expert_reduce_scatter.py
+  h_283ce2169356b7 147-161
+tests/unit_tests/distributed/test_layerwise_param_sync.py
+  h_283ce2169356b7 8-9,11,15,19,23-27,29-30,84-208,210,212-215,218-225,227-229,232,234-237,250-491
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b1070d0b97a3865f3c2f0aba8f37fb7fb0ca8196",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

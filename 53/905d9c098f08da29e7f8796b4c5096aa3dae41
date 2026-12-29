@@ -1,0 +1,39 @@
+tests/unit_tests/test_deferred_wgrad.py
+  s_b8bd3bef13bd41::t_c3b982d43d9f4e 3-6,40-49
+  s_b8bd3bef13bd41::t_960822bc80e6b5 50-51
+megatron/core/transformer/moe/experts.py
+  s_b8bd3bef13bd41::t_c3b982d43d9f4e 1390-1391,1393
+megatron/core/asystem/fp8_regions.py
+  s_b8bd3bef13bd41::t_ea96563ab28f31 66-67
+tests/unit_tests/test_selective_fp8_regions.py
+  s_b8bd3bef13bd41::t_ea96563ab28f31 126-130
+  s_b8bd3bef13bd41::t_c3b982d43d9f4e 183-184,280,282,284-286,294-295,300
+megatron/core/ssm/kda.py
+  s_b8bd3bef13bd41::t_c3b982d43d9f4e 1336,1339,1541,1543-1544
+megatron/core/deferred_wgrad.py
+  s_b8bd3bef13bd41::t_c3b982d43d9f4e 79,85,102-103
+megatron/core/fp8_utils.py
+  s_b8bd3bef13bd41::t_c3b982d43d9f4e 571,573
+megatron/core/transformer/transformer_layer.py
+  s_b8bd3bef13bd41::t_c3b982d43d9f4e 739-741
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "53905d9c098f08da29e7f8796b4c5096aa3dae41",
+  "prompts": {},
+  "sessions": {
+    "s_b8bd3bef13bd41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f9c-bc98-7751-96bb-9f4dd72d59cf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c3b982d43d9f4e": 154,
+    "t_ea96563ab28f31": 154
+  }
+}

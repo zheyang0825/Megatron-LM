@@ -1,0 +1,23 @@
+megatron/core/fusions/fused_mla_yarn_rope_apply.py
+  s_87327d032b5848::t_8934044c557c0d 60-67,81,168
+megatron/core/extensions/sparse_attention/triton_kernel.py
+  s_87327d032b5848::t_95f890c5fef9fb 93,100,177-178,181,183,185,262,278,284,517
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_87327d032b5848::t_4775d4cbc7191b 2,3125-3132,3155-3157,3181,3230-3231,3233-3234,3241,3251-3252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "68bfb2f2fa167ef70d29abb1aa94425dd05d3fc4",
+  "prompts": {},
+  "sessions": {
+    "s_87327d032b5848": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282b3-bb8d-7a23-ab73-186e881a6cb3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

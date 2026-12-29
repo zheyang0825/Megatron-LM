@@ -1,0 +1,26 @@
+tools/check_r3_router_bitwise.py
+  s_5ba14fca59a1b1::t_496abe41a252a1 1-126
+tests/unit_tests/transformer/moe/test_moe_router_r3_fusion.py
+  s_5ba14fca59a1b1::t_32a016f58bc851 57-66,154,217-265
+  s_5ba14fca59a1b1::t_39b7bcede764a4 266-267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "0e8e910266baecdf9726cf39d367f8619b07da41",
+  "prompts": {},
+  "sessions": {
+    "s_5ba14fca59a1b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f9202-e61d-71e2-b0ed-40d8bcb57932",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_32a016f58bc851": 235,
+    "t_496abe41a252a1": 245
+  }
+}

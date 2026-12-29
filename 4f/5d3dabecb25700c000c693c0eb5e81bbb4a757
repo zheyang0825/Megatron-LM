@@ -1,0 +1,58 @@
+tests/standalone/test_bf16_node_grad_cpu.py
+  s_3c311e2111baef::t_277fde4aa23dc4 105,178,181,323-414,416,420,426,433,475
+  s_3c311e2111baef::t_b5b5031d1dbf94 1-104,106-177,179-180,182-322,415,417-419,421-425,427-432,434-474,476-544
+megatron/core/ssm/kda.py
+  s_3c311e2111baef::t_c533797dcf7ebd 58,490-504,509,516,526-527,954-961,1019-1022,1034-1036,1059-1070,1716-1718
+docs/node_grad_virtual_optimizer_profiling_design.md
+  s_3c311e2111baef::t_e55bf2a584e3ca 1-36,39-75,77-167,169-328
+  s_3c311e2111baef::t_b8600068f8bc93 37-38,76,168
+  s_3c311e2111baef::t_b6c67fc708aaf6 329-443
+megatron/core/distributed/node_grad_accumulator.py
+  s_3c311e2111baef::t_c533797dcf7ebd 233-234
+megatron/core/transformer/split_matmul.py
+  s_3c311e2111baef::t_f11fd55853d447 9-10,17-18,26-28,59-62,80-96,111,114-118
+  s_3c311e2111baef::t_277fde4aa23dc4 5-8
+docs/kda_in_proj_node_grad_sharding.md
+  s_3c311e2111baef::t_277fde4aa23dc4 36-39,99-155,205-206,238-239
+megatron/core/transformer/moe/shared_experts.py
+  s_3c311e2111baef::t_c533797dcf7ebd 41,123-125,141-146,155
+megatron/core/transformer/mlp.py
+  s_3c311e2111baef::t_f11fd55853d447 67,109,123-128,149,208-214,216-220,238,242-245,250,506
+  s_3c311e2111baef::t_65a50cd4bf2914 507-509
+megatron/training/arguments.py
+  s_3c311e2111baef::t_c533797dcf7ebd 894-895
+megatron/core/transformer/node_grad_backend.py
+  s_3c311e2111baef::t_f11fd55853d447 1-44
+  s_3c311e2111baef::t_ed148b608aa194 45-51
+megatron/core/transformer/mxfp8_linear.py
+  s_3c311e2111baef::t_277fde4aa23dc4 27-30
+  s_3c311e2111baef::t_f11fd55853d447 41,59-77,110-111
+tests/standalone/test_shared_experts_node_grad_cpu.py
+  s_3c311e2111baef::t_c528e9eb28848b 84,326
+tests/unit_tests/distributed/test_kda_node_grad.py
+  s_3c311e2111baef::t_85ce4f3e9b6c61 46-55,442,444-445,455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "4f5d3dabecb25700c000c693c0eb5e81bbb4a757",
+  "prompts": {},
+  "sessions": {
+    "s_3c311e2111baef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-eaa1-7a21-b6b3-c995fad3f7ff",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_277fde4aa23dc4": 86,
+    "t_b6c67fc708aaf6": 82,
+    "t_b8600068f8bc93": 80,
+    "t_c533797dcf7ebd": 86,
+    "t_e55bf2a584e3ca": 80,
+    "t_f11fd55853d447": 86
+  }
+}

@@ -1,0 +1,43 @@
+docs/lingep_paper_archive/data/e1_2_zipf_sweep_summary.json
+  s_1d5866a2b541b7::t_12cbe61c2c237f 215,218,220,223-225,227-229,233-235,237-239,243-245,247-249,253-255,257-259,263-265,267-269,273-275,277-279,561,564,566,569-571,573-575,579-581,583-585,589-591,593-595,599-601,603-605,609-611,613-615,619-621,623-625,699-835,837
+docs/lingep_paper_archive/TODO_optimizations_and_paper_fixes.md
+  s_1d5866a2b541b7::t_03e24d1438ec9c 175-184
+docs/lingep_paper_archive/experiments/E1_end_to_end_main.md
+  s_1d5866a2b541b7::t_9f54f0adff2ed3 3,65,77-78,89-90,95,118
+docs/lingep_paper_archive/figures/Fig02_e2e_synthetic_gmv_sweep.md
+  s_1d5866a2b541b7::t_d3d951b22e7fe6 4,44
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_02ef1864ff4b09::t_362d439a3fa62e 392,1439,1447,1451
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_02ef1864ff4b09::t_b5264f6f0a658d 2475,2573,2600
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c84bc062315356c05edf8aaef3904c9c2d668810",
+  "prompts": {},
+  "sessions": {
+    "s_02ef1864ff4b09": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "736749eb-0c6f-4ea3-a6b0-812cb0742b22",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_1d5866a2b541b7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d48c2628-693b-441b-9bcf-1898da676a47",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_03e24d1438ec9c": 2,
+    "t_12cbe61c2c237f": 2,
+    "t_9f54f0adff2ed3": 2,
+    "t_d3d951b22e7fe6": 2
+  }
+}

@@ -1,0 +1,23 @@
+megatron/core/transformer/multi_latent_attention.py
+  s_a4c2e5e2fb194b::t_60aaa0bc81ff71 600
+tests/standalone/test_lingyocs_dense_cpu.py
+  s_a4c2e5e2fb194b::t_285c60592497c1 210-223,232-244
+tests/standalone/test_lingyocs_packed_gpu.py
+  s_a4c2e5e2fb194b::t_08b7869290b21a 21,82-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "4260fb301050067cb47e536045c577fc094738b0",
+  "prompts": {},
+  "sessions": {
+    "s_a4c2e5e2fb194b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c073-9193-7181-84ee-3b282b99860c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+tests/unit_tests/transformer/moe/test_save_router_monitor_metrics_triton_opt.py
+  s_5e1a7d85ffd69e::t_c0a93998778678 199-222,275-282,295-341
+  s_5e1a7d85ffd69e::t_ddba5b7abba3a5 342-343
+megatron/core/transformer/moe/moe_utils.py
+  s_5e1a7d85ffd69e::t_0a2a0ddab23bd0 1909,1924,1926-1935,2026,2180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "593cda8d30f25cdff3fbc7eb336f7e6e8d417bfc",
+  "prompts": {},
+  "sessions": {
+    "s_5e1a7d85ffd69e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb78-7853-7252-b261-4fdd7614d7ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a2a0ddab23bd0": 1,
+    "t_c0a93998778678": 1
+  }
+}

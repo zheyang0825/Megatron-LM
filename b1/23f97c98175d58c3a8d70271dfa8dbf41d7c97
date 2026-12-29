@@ -1,0 +1,29 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_43b04e11f91ece::t_9da901411bc4c3 26,3025-3031
+scripts/check_ling_yoco_v14.py
+  s_43b04e11f91ece::t_9da901411bc4c3 138,219
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_43b04e11f91ece::t_9da901411bc4c3 246-259,263,265,277
+test/registered/unit/model_loader/test_lingyocs_v2_replay.py
+  s_43b04e11f91ece::t_9da901411bc4c3 58-80
+  s_43b04e11f91ece::t_01a5c3e2241bba 81-82,88-89,432-435,448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b123f97c98175d58c3a8d70271dfa8dbf41d7c97",
+  "prompts": {},
+  "sessions": {
+    "s_43b04e11f91ece": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a163-b7a9-7191-b401-e7c97a12be40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9da901411bc4c3": 1
+  }
+}

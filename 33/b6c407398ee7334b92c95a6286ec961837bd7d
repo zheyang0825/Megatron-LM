@@ -1,0 +1,19 @@
+ant_utils/tensors/fpx_quantize_analysis.py
+  s_d4ce9eeed7c1af::t_f0a0fb77de5937 585,596
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "33b6c407398ee7334b92c95a6286ec961837bd7d",
+  "prompts": {},
+  "sessions": {
+    "s_d4ce9eeed7c1af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250ae-7ae4-7f03-854d-4899c5557f66",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

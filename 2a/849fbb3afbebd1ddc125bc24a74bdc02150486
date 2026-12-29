@@ -1,0 +1,60 @@
+megatron/core/optimizer/__init__.py
+  s_2e93fd672172f2::t_36dd0f3cd4e1b6 176-177,186-188
+  s_2e93fd672172f2::t_e5427d676b2888 246-247,252,311
+  s_2e93fd672172f2::t_fa6fd938151276 174-175,178-185,235,420-424,428-432
+  s_2e93fd672172f2::t_a30208e89fe5ad 229
+megatron/training/arguments.py
+  s_2e93fd672172f2::t_a30208e89fe5ad 1891-1893
+tests/unit_tests/transformer/test_decoder_loop_optimizer.py
+  s_2e93fd672172f2::t_a0718c4cce20e0 13-20,23,95-120
+  s_2e93fd672172f2::t_48a1ef9d53c572 22,45-46,48,50-64,67,72-74
+  s_2e93fd672172f2::t_097f32022e2d7d 1-12,21,24-44,47,49,65-66,68-71,75-94,121-126
+docs/decoder_loop_features.md
+  s_2e93fd672172f2::t_a30208e89fe5ad 38,52-63
+  s_2e93fd672172f2::t_13d768bfd116df 64
+megatron/core/optimizer/optimizer_config.py
+  s_2e93fd672172f2::t_a30208e89fe5ad 3,277-279,283-289
+  s_2e93fd672172f2::t_8d07efd184c7d2 290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2a849fbb3afbebd1ddc125bc24a74bdc02150486",
+  "prompts": {},
+  "sessions": {
+    "s_2e93fd672172f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b08a-6273-7bd2-b4ca-473f7a089c11",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0517a0418f1c88": 10,
+    "t_097f32022e2d7d": 12,
+    "t_36dd0f3cd4e1b6": 12,
+    "t_3a2788670ec217": 10,
+    "t_3bd9028fa4cc1e": 10,
+    "t_4895c47525d021": 10,
+    "t_48a1ef9d53c572": 12,
+    "t_4f9d98e3bb0dfe": 10,
+    "t_51ae769eeb3793": 10,
+    "t_5a186245548490": 10,
+    "t_63449328c9bb96": 10,
+    "t_6a9a580ac5e507": 10,
+    "t_6b26f7f5b7df31": 10,
+    "t_6fc49a7d298162": 10,
+    "t_73273b88028201": 10,
+    "t_9f0a67e8330af7": 10,
+    "t_a0718c4cce20e0": 12,
+    "t_a30208e89fe5ad": 12,
+    "t_a70a70c3b50683": 10,
+    "t_a8222ebaa98613": 10,
+    "t_b361f2620c209d": 10,
+    "t_e5427d676b2888": 12,
+    "t_e90bd31fc917a1": 10,
+    "t_fa6fd938151276": 12
+  }
+}

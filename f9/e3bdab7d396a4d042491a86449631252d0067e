@@ -1,0 +1,23 @@
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_265c708da658f1::t_009e0b21b50950 330-339,349,360,368,382-394
+megatron/core/extensions/transformer_engine.py
+  s_265c708da658f1::t_4e26768c8748bf 1197
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  s_265c708da658f1::t_688ef2a353394a 43,1054-1061
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "f9e3bdab7d396a4d042491a86449631252d0067e",
+  "prompts": {},
+  "sessions": {
+    "s_265c708da658f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298c5-8399-7570-a573-9b9d58fb3e4c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

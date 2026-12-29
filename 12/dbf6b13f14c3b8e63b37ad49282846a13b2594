@@ -1,0 +1,58 @@
+megatron/core/distributed/distributed_data_parallel_config.py
+  s_b3f6f2b549eed8::t_60297e2573eba8 142-144,191-198
+megatron/core/optimizer/optimizer_config.py
+  s_b3f6f2b549eed8::t_5ecef38095cba3 56-58,327-339,341
+megatron/core/optimizer/optimizer.py
+  s_b3f6f2b549eed8::t_324a54e34351c4 49,104-114,118-129,701-703,713,718-722,728-730,805-810,828-833,837-843,847-848
+  s_b3f6f2b549eed8::t_2d7a4190ddd537 115-117,704-710,834-836,849-851
+tests/unit_tests/test_layer_wise_optimizer.py
+  s_b3f6f2b549eed8::t_7b713e1fb3305b 20,69-70,95,104-206
+tests/unit_tests/test_mxfp8_weight_2d_muon.py
+  s_b3f6f2b549eed8::t_c0345e1ddd3364 343
+  s_b3f6f2b549eed8::t_229743a1a81ca1 1-7,10-124,127-204
+  s_b3f6f2b549eed8::t_76cb9c39335c80 319-342,344-383
+  s_b3f6f2b549eed8::t_7c27b0837e5e14 8-9,125-126,205-318
+tests/unit_tests/test_mxfp8_weight_2d_optimizer.py
+  s_b3f6f2b549eed8::t_70ead4398e55a8 1-183
+tests/unit_tests/distributed/test_kda_node_grad.py
+  s_b3f6f2b549eed8::t_9f0b15205c8c58 318-320
+  s_b3f6f2b549eed8::t_0d456cf5ededd9 40
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_b3f6f2b549eed8::t_935a14cacd5661 25,114-116,121-126,132-138,209-213
+  s_b3f6f2b549eed8::t_bf408a5ffd40dc 214
+tests/unit_tests/test_mxfp8_weight_2d_init.py
+  s_b3f6f2b549eed8::t_02227191390dd2 289-372
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "12dbf6b13f14c3b8e63b37ad49282846a13b2594",
+  "prompts": {},
+  "sessions": {
+    "s_b3f6f2b549eed8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258fb-90ef-74d0-8de0-598c8a4f47e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02227191390dd2": 8,
+    "t_0d456cf5ededd9": 8,
+    "t_229743a1a81ca1": 168,
+    "t_2d7a4190ddd537": 8,
+    "t_324a54e34351c4": 8,
+    "t_5ab438ecb823b3": 8,
+    "t_5ecef38095cba3": 8,
+    "t_60297e2573eba8": 8,
+    "t_70ead4398e55a8": 8,
+    "t_76cb9c39335c80": 168,
+    "t_7b713e1fb3305b": 8,
+    "t_7c27b0837e5e14": 168,
+    "t_935a14cacd5661": 8,
+    "t_9f0b15205c8c58": 8,
+    "t_c0345e1ddd3364": 168
+  }
+}

@@ -1,0 +1,22 @@
+examples/lingep_paper/README.md
+  h_11c2160c4efe2b 1-35
+examples/lingep_paper/deepseek_v3_proxy_ep16_bf16.yaml
+  h_11c2160c4efe2b 1-112
+examples/lingep_paper/launch_pretrain_gpt.sh
+  h_11c2160c4efe2b 1-116
+examples/lingep_paper/qwen3_30b_a3b_ep16_bf16.yaml
+  h_11c2160c4efe2b 1-95
+examples/lingep_paper/staged_paper_10load.yaml
+  h_11c2160c4efe2b 1-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "5adbd2c24249b2254e5ef83e42bb5751cad4c278",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

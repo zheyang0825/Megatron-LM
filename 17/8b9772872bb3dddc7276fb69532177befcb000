@@ -1,0 +1,29 @@
+tests/unit_tests/test_mxfp8_weight_2d_muon.py
+  s_b3f6f2b549eed8::t_3f163c8c69682c 85-89,99
+tests/unit_tests/test_mxfp8_weight_2d_init.py
+  s_b3f6f2b549eed8::t_3f163c8c69682c 114-118,122
+tests/unit_tests/test_layer_wise_optimizer.py
+  s_b3f6f2b549eed8::t_fc1e1dacf176e3 164-168
+tests/unit_tests/test_mxfp8_weight_2d_fused_linear.py
+  s_b3f6f2b549eed8::t_fc1e1dacf176e3 76-82,101,103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "178b9772872bb3dddc7276fb69532177befcb000",
+  "prompts": {},
+  "sessions": {
+    "s_b3f6f2b549eed8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258fb-90ef-74d0-8de0-598c8a4f47e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3f163c8c69682c": 9,
+    "t_fc1e1dacf176e3": 180
+  }
+}

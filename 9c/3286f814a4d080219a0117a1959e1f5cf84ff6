@@ -1,0 +1,43 @@
+tests/unit_tests/test_ada_cp_plan.py
+  s_340c369abd59c8::t_683dcf6ce9ca44 1110-1127,1329-1339,1350-1382,1404-1405
+  s_340c369abd59c8::t_01fc410f0aa079 1550-1555,1569,1582-1584,1595-1596,1600,1604-1606,1614-1616,1620,1622-1624
+  s_340c369abd59c8::t_8e5b4471f43a8f 1340-1349
+  s_340c369abd59c8::t_8a9a34a7c43e89 1519-1537,1539,1541,1543-1549,1557-1568,1570-1581,1585-1594,1597-1599,1601-1603,1608-1611,1613,1618-1619
+megatron/core/extensions/sparse_attention/ada_cp_comm.py
+  s_340c369abd59c8::t_3674f853870dc0 48
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_340c369abd59c8::t_f874f1d260b7b1 36,1320,2034-2038,2040,2044-2047,2051-2056,2060-2066,2068-2071,2073-2076,2198,2210
+  s_340c369abd59c8::t_8e5b4471f43a8f 2057-2059
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  s_340c369abd59c8::t_8e5b4471f43a8f 19-21,65-71,628-630
+  s_340c369abd59c8::t_67e467c1ea8b4c 218-219,225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "9c3286f814a4d080219a0117a1959e1f5cf84ff6",
+  "prompts": {},
+  "sessions": {
+    "s_340c369abd59c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2829c-122c-7f71-bff9-f8a84fc0a13a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01fc410f0aa079": 1,
+    "t_29c50986729cb1": 1,
+    "t_3674f853870dc0": 47,
+    "t_4db7764a704e6d": 1,
+    "t_67e467c1ea8b4c": 47,
+    "t_683dcf6ce9ca44": 47,
+    "t_88c8533010791d": 1,
+    "t_8a9a34a7c43e89": 1,
+    "t_8e5b4471f43a8f": 47,
+    "t_d157a049814d79": 1,
+    "t_f874f1d260b7b1": 47
+  }
+}

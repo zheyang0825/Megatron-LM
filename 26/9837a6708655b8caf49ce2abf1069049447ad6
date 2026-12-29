@@ -1,0 +1,29 @@
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_265c708da658f1::t_2719961812a59f 371-379
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_265c708da658f1::t_d68f8c856ecfcc 141,158,171-173,226-227,384-456,465,476-480,482-502
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_265c708da658f1::t_f1b755b78ab0da 4294-4366,4812,4943-4978
+megatron/core/extensions/transformer_engine.py
+  s_265c708da658f1::t_8541669e299057 1205-1209
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_265c708da658f1::t_f0e1cec35e324a 39-40,102-151
+tests/unit_tests/extensions/test_dsa_cp_fp32_reduce_scatter.py
+  s_265c708da658f1::t_75a9e8d10fe0bb 304-352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "269837a6708655b8caf49ce2abf1069049447ad6",
+  "prompts": {},
+  "sessions": {
+    "s_265c708da658f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298c5-8399-7570-a573-9b9d58fb3e4c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

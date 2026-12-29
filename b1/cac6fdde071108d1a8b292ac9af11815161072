@@ -1,0 +1,68 @@
+tests/unit_tests/transformer/moe/test_lingep_online_calibration.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 1-433
+megatron/core/extensions/fp4_mxfp8_quant.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 200,217-239
+tests/unit_tests/transformer/moe/test_lingep_arena_transport.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 18,24-27,104,106-107,111-113,116-129,212-214,377-546
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_b11c3a70af1265::t_8694769e3cbbac 1105
+  s_b11c3a70af1265::t_32e0c0c69aa463 30,84-87,163-164,644-645,855-856,865,882-883,975-986,1037,1152-1160,1166-1181,1303-1304,1311-1315,1338-1339,1454-1459,1469-1476,1479-1482,1499-1505,1511,1513-1523,1535-1537,1548-1550,1596-1599,1644-1645,1671,1677,1696,1701,1723,1729,1733-1768,1784-1785
+tests/unit_tests/transformer/moe/lingep/test_mxfp8_owner_compute.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 211-252
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 152,160,1505-1506,1520,1522,1944
+megatron/training/arguments.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 4390-4396,4426-4427
+megatron/core/transformer/moe/lingep/calibration.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 1-240
+docs/moe_scheduler_lingep.md
+  s_b11c3a70af1265::t_32e0c0c69aa463 33,78-82,95-145
+  s_b11c3a70af1265::t_55fc121136326e 146
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 286-287,317,333
+megatron/core/transformer/transformer_config.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 1796-1804,1869-1871,1882-1885,3809-3810
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 4,334,355-356,359-401,449-510,529,575-576,580-592,681-687,705,735,877-878,890-905,914-915,920,931-932,934,940-948,950,952-953,963-1011,1016-1034,1046-1061,1064-1065,1070,1074-1084
+megatron/core/transformer/moe/lingep/training.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 3,19-24,330,344,385-391,420-456,464-470,473,478-488,546,560,901-934,1074-1075,1167-1168,1203-1206,1208,1340-1342,1344-1365,1385,1447-1488,1617-1620,1746-1747,1770-1772,1799-1802
+megatron/core/transformer/moe/moe_scheduler.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 411-415
+tests/unit_tests/transformer/moe/test_lingep_fp4_transport.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 74,83,87,89-95,145-154,372-778
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 479,504,507-508,710,1094,1096,1098,1200-1206,1381,1434,1469,1495-1498,1663,1671,1711,1771-1774,1813-1815
+megatron/core/transformer/moe/experts.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 2763-2765
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 173-178,182-183,445-449,451,455,511,555-556,558-577
+tests/unit_tests/transformer/moe/test_lingep_pull_to_source.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 1-250
+megatron/core/transformer/moe/lingep/flexible_gemm.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 1-111
+tests/unit_tests/transformer/moe/lingep/test_flexible_gemm.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 1-223
+tests/unit_tests/transformer/moe/test_moe_scheduler.py
+  s_b11c3a70af1265::t_32e0c0c69aa463 500,502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b1cac6fdde071108d1a8b292ac9af11815161072",
+  "prompts": {},
+  "sessions": {
+    "s_b11c3a70af1265": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "57582a05-ade9-49eb-a5ae-952206d83691",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_32e0c0c69aa463": 66,
+    "t_8694769e3cbbac": 66,
+    "t_eec57319561bcb": 66
+  }
+}

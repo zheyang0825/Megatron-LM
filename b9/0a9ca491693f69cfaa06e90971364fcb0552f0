@@ -1,0 +1,22 @@
+tests/standalone/test_hybrid_muon.py
+  s_034bf1f9e6576e::t_6f63fcef51e964 142-146,157-160,297-303,309-314
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b90a9ca491693f69cfaa06e90971364fcb0552f0",
+  "prompts": {},
+  "sessions": {
+    "s_034bf1f9e6576e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac79-e304-7c51-9e27-0e0ec3d0122f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6f63fcef51e964": 13
+  }
+}

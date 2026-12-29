@@ -1,0 +1,37 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_e38cee9c7389f7::t_db1a7a9b10e16a 3865,3889-3890,3896-3897,4301
+tests/test_dsa_determinism.py
+  s_e38cee9c7389f7::t_75777095bb7417 1516,2683-2703
+  s_b195687a00f371::t_ad78ecdb555388 2704
+megatron/core/extensions/sparse_attention/determinism.py
+  s_e38cee9c7389f7::t_337ad892288148 527
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "11e583e5598f330fbe4e25380ac9398c59596d64",
+  "prompts": {},
+  "sessions": {
+    "s_b195687a00f371": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47ef2ed2-7d1e-4079-80ef-1644f5f850de",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_e38cee9c7389f7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "09718901-b8f1-4c36-baac-21e9848a4dfa",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_337ad892288148": 41,
+    "t_75777095bb7417": 41,
+    "t_db1a7a9b10e16a": 41
+  }
+}

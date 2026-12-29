@@ -1,0 +1,20 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  h_1bc82c4a2bb6e9 2566-2570,3303-3306
+megatron/core/extensions/sparse_attention/dsa_cudnn_plan.py
+  h_1bc82c4a2bb6e9 124,382-385,596-602,685-686,726-730,734-738,915-918,920-921
+megatron/core/extensions/sparse_attention/dsa_layout.py
+  h_1bc82c4a2bb6e9 127,129-131
+tests/unit_tests/extensions/test_dsa_compressed_segment_scoring.py
+  h_1bc82c4a2bb6e9 324,326,329-333,342-417,707-710
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "6044292abc28692009143a8d7e43552399232bc4",
+  "prompts": {},
+  "humans": {
+    "h_1bc82c4a2bb6e9": {
+      "author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

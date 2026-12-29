@@ -1,0 +1,20 @@
+megatron/training/arguments.py
+  h_283ce2169356b7 3623-3628,3797-3798
+megatron/training/training.py
+  h_283ce2169356b7 1713-1715,1761,1796-1799,1804-1806,1986
+tests/features/bootstrap_warmup_with_dual_bias.yaml
+  h_283ce2169356b7 2,6
+tests/unit_tests/pipeline_parallel/test_bootstrap_communicators.py
+  h_283ce2169356b7 615,619-621,625-632,642-646,648-656,664
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "122c96823c8e2300b499a0f5c966893881295c39",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

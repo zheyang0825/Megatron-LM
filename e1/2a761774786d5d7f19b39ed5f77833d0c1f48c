@@ -1,0 +1,41 @@
+megatron/core/transformer/moe/deepep_overlap.py
+  s_5e1a7d85ffd69e::t_56fc0ac522480f 52-67,282-300,304,308,314
+megatron/core/transformer/transformer_config.py
+  s_5e1a7d85ffd69e::t_77183b6f3e88fa 1699-1705,3240-3241,3244
+megatron/core/transformer/moe/token_dispatcher.py
+  s_5e1a7d85ffd69e::t_e7738a888dd363 1361,1366-1377
+  s_5e1a7d85ffd69e::t_99e07b0a39fe94 1350,1436-1455,2392,2463
+tests/unit_tests/transformer/moe/test_hybridep_dispatch_permute_recompute.py
+  s_5e1a7d85ffd69e::t_6fa35e4550b4cf 45,48,84,99-134
+  s_5e1a7d85ffd69e::t_f7ec9a74ac262b 135-136
+megatron/core/transformer/moe/moe_layer.py
+  s_5e1a7d85ffd69e::t_99e07b0a39fe94 920-923
+megatron/training/arguments.py
+  s_5e1a7d85ffd69e::t_77183b6f3e88fa 4570,4607-4609
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_5e1a7d85ffd69e::t_37aa969531b51c 624,638-706,710
+  s_5e1a7d85ffd69e::t_6a3c29cfaa07f4 707-709
+  s_5e1a7d85ffd69e::t_5200b888d0c747 711-712
+megatron/core/transformer/moe/fused_a2a.py
+  s_5e1a7d85ffd69e::t_bfbf8891644be9 1937-1940,1942-1949,1952,1958-1960,1986,2038-2039,2151,2153
+  s_5e1a7d85ffd69e::t_e9677cf6df6fd0 1941,1950-1951,1953-1957,2040-2043
+tests/unit_tests/transformer/moe/test_fused_moe_transport.py
+  s_5e1a7d85ffd69e::t_0707530f76f4f5 107-140,143-147,164
+  s_5e1a7d85ffd69e::t_a9ce48de8cb19c 141-142,148-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e12a761774786d5d7f19b39ed5f77833d0c1f48c",
+  "prompts": {},
+  "sessions": {
+    "s_5e1a7d85ffd69e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb78-7853-7252-b261-4fdd7614d7ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+megatron/core/tensor_parallel/_ce_exp.py
+  s_916369d6c3a82d::t_110add3e37316f 1-37
+megatron/core/tensor_parallel/cross_entropy.py
+  s_916369d6c3a82d::t_d7d0f6039c7d4e 3,17-44,156-163,175-176,179-181
+tests/unit_tests/tensor_parallel/test_deterministic_ce_center_exp.py
+  s_916369d6c3a82d::t_8bf9868f4cac63 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "60804f2e76da2a6bf03dfe56f4ae77b7467a7ad8",
+  "prompts": {},
+  "sessions": {
+    "s_916369d6c3a82d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a605-2c04-7c71-a3f4-360bf4c7788e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+tests/standalone/test_symmetric_bootstrap_p2p_cpu.py
+  s_ecc50326b2f995::t_65dc824c91e215 6-8,16,28-29,33,69,74,77-84,99,101-102,104-105,112-113,117,120,124,137-139,146,154-155,166-167,174,178,182-185,189,195,206
+  s_ecc50326b2f995::t_9b2ac5d9f50a35 1-5,13,15,19-21,23-27,30,32,34-50,52-54,62-68,70-73,75-76,85-98,100,103,106-109,116,118-119,121-122,126-136,140-145,147-153,156-165,168-173,175-176,179-181,186-188,192-193,197-204
+  s_ecc50326b2f995::t_198d266dc20f77 194
+  s_ecc50326b2f995::t_71eb6be82d22f3 196
+megatron/training/training.py
+  s_ecc50326b2f995::t_ffc265b4f4e3a5 1708-1759
+  s_ecc50326b2f995::t_71c7853e62bcd0 1760-1761
+megatron/training/arguments.py
+  s_ecc50326b2f995::t_d06304f3ad0cb6 3623-3628
+tests/unit_tests/pipeline_parallel/test_bootstrap_communicators.py
+  s_ecc50326b2f995::t_05ef00f5ae5338 313-314,328-329,612-623,630-632,638-660
+  s_ecc50326b2f995::t_58c436924e5e0b 624-629,633-637
+  s_ecc50326b2f995::t_e9d69dfc5e06ec 8,33-48,55,117,121,135,138-140,150-151,153-154,157-158,167-168
+  s_ecc50326b2f995::t_26faa37bc138fb 441,453,455,466,471-491,527,541,554-555,564,571-572
+megatron/training/__init__.py
+  s_ecc50326b2f995::t_4db67d3da42302 15-17
+tests/features/bootstrap_warmup_with_dual_bias.yaml
+  s_ecc50326b2f995::t_a92a0a1989024f 2,6
+megatron/core/pipeline_parallel/p2p_communication.py
+  s_ecc50326b2f995::t_72545d96d54403 350,384,411,417-429,456-460,462,465,472,476,484-487,492-496
+  s_ecc50326b2f995::t_c2a966ed7fd5f6 439-442
+  s_ecc50326b2f995::t_f596397b09bb6e 347-349
+  s_ecc50326b2f995::t_ffba72af212f1a 351-353,381-383
+  s_ecc50326b2f995::t_f400cf4a1fb354 385-387,408-410
+  s_ecc50326b2f995::t_c6d507c95128da 412-416
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a0e3ab17fc38acd35c7a8e3a43a1712d8efc9bd0",
+  "prompts": {},
+  "sessions": {
+    "s_ecc50326b2f995": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a27d41-89ec-7095-a912-e5124572467d",
+        "model": "claude-opus-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+megatron/core/distributed/dt_feature_pool.py
+  s_98624195b25d92::t_6ca1243c3b21d5 349-350,391
+tests/test_dt_gpu_direct_source_leases.py
+  s_98624195b25d92::t_631b9d11c4fd79 580
+  s_98624195b25d92::t_3b6ebbca6adc45 646-648
+  s_98624195b25d92::t_4e1a031f296e1b 359,381,488,519-529,536-579,581-645,649-661
+megatron/core/distributed/dt_gpu_direct.py
+  s_98624195b25d92::t_e1a1cd99d7b812 409,412-417
+megatron/core/distributed/dt_pool_server.py
+  s_98624195b25d92::t_c476cc88698e12 62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "87d1b5261b12d59a3f19ba5980d328ffa13f9e9a",
+  "prompts": {},
+  "sessions": {
+    "s_98624195b25d92": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "db0c70c4-1c8c-4bc8-8fc8-7e9037153ca7",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Longxmas <1185267696@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3b6ebbca6adc45": 209,
+    "t_4e1a031f296e1b": 209,
+    "t_631b9d11c4fd79": 209,
+    "t_6ca1243c3b21d5": 209,
+    "t_c476cc88698e12": 209,
+    "t_e1a1cd99d7b812": 209
+  }
+}

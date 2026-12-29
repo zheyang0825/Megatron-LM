@@ -1,0 +1,25 @@
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_e38cee9c7389f7::t_953bee1c90c669 3864-3868
+tests/unit_tests/extensions/test_dsa_compressed_indexer.py
+  s_e38cee9c7389f7::t_ca5af67877cce2 3292-3297,3299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e94c643ac247475a538c4e7811c7613c71a44e2f",
+  "prompts": {},
+  "sessions": {
+    "s_e38cee9c7389f7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "09718901-b8f1-4c36-baac-21e9848a4dfa",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_953bee1c90c669": 48,
+    "t_ca5af67877cce2": 48
+  }
+}

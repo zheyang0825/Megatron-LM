@@ -1,0 +1,31 @@
+megatron/core/transformer/moe/fused_a2a.py
+  s_5e1a7d85ffd69e::t_f3d116815195fc 1687-1689,1699-1702
+  s_5e1a7d85ffd69e::t_34481757f9b2a2 1669,1684-1686,1690,1761,1792-1793,1809
+megatron/core/transformer/moe/moe_layer.py
+  s_5e1a7d85ffd69e::t_34481757f9b2a2 494-503
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  s_5e1a7d85ffd69e::t_d078841c52ee73 120,124,137-138,419,440-447,516-517,521,533-535,556-559
+  s_5e1a7d85ffd69e::t_f3d116815195fc 121-123,396-413,457-462
+tests/unit_tests/transformer/moe/test_cuda_permute_metadata.py
+  s_5e1a7d85ffd69e::t_f79a153fb818af 42,83,89-102
+  s_5e1a7d85ffd69e::t_f3e6cd93a5ba5b 103-104
+megatron/core/transformer/moe/token_dispatcher.py
+  s_5e1a7d85ffd69e::t_34481757f9b2a2 2267,2315
+  s_5e1a7d85ffd69e::t_f3d116815195fc 2262-2266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "27fa998c6839ff3157559ee568039d7e500a8134",
+  "prompts": {},
+  "sessions": {
+    "s_5e1a7d85ffd69e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb78-7853-7252-b261-4fdd7614d7ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

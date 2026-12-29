@@ -1,0 +1,27 @@
+tests/unit_tests/extensions/test_dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_d6ab96f43bc46e 278-310,312-313
+  s_bea73bf63e0218::t_e718fec2e95bb7 311
+megatron/core/extensions/sparse_attention/dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_b961835cf8771c 373,389-392,395-396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "af0bd1ae21401b046feee0f49f8c0d1b7532a920",
+  "prompts": {},
+  "sessions": {
+    "s_bea73bf63e0218": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9cf5f495-75ba-4f67-993d-762f7c11c3e9",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b961835cf8771c": 22,
+    "t_d6ab96f43bc46e": 22,
+    "t_e718fec2e95bb7": 22
+  }
+}

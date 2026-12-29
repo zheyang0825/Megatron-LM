@@ -1,0 +1,51 @@
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_2b5e08270f5a7f::t_3508a9e5492824 64-94,127,202-210,380
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_2b5e08270f5a7f::t_c9c957c7fca5c0 4414
+megatron/core/extensions/sparse_attention/dsa_lookahead_async.py
+  s_2b5e08270f5a7f::t_ed3f0b7295c780 1-49
+megatron/core/extensions/sparse_attention/dsa_lookahead_selection.py
+  s_2b5e08270f5a7f::t_e573a960083dab 1-98
+megatron/core/extensions/transformer_engine.py
+  s_2b5e08270f5a7f::t_afcdcb37ded86e 1034,1313
+megatron/core/pipeline_parallel/schedules.py
+  s_2b5e08270f5a7f::t_db01bf1c4bca28 98-101,3957-3962
+megatron/core/transformer/dsa_lookahead.py
+  s_2b5e08270f5a7f::t_ae8bfd96a7fb89 1-42,44-151
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_2b5e08270f5a7f::t_7cf3376921dc95 125-133,263,285,286,360-363,886-887,889-899,901-936,938-948,950-951,953-956,959,961-966,968-986,988,990-998,1015-1016,1021,1268,1291-1427,1432,1750-1751,1824-1825,1828-1829,1837-1841,1845-1846,1859-1860,1862-1863,1866
+megatron/core/transformer/transformer_block.py
+  s_2b5e08270f5a7f::t_d1e8de7cefec84 471-514,535,541-542,578,593-595,616,627-628,663-664,688,696-697,734,744-745,783,798-800,820,835,847,1005-1013,1097-1102,1126,1144,1188,1230-1231
+megatron/core/transformer/transformer_config.py
+  s_2b5e08270f5a7f::t_074436a99e0064 323-328,1780-1789
+megatron/core/transformer/transformer_layer.py
+  s_2b5e08270f5a7f::t_b61dde58ae8752 600-603,638-639,641-642,664-667,749-756,758-763,806-807,889-890,894-895,923,925-926,977-978,1061-1069
+megatron/training/arguments.py
+  s_2b5e08270f5a7f::t_2324d8b63b8c1e 2626-2630
+megatron/training/training.py
+  s_2b5e08270f5a7f::t_f99620fdbcced6 1414-1420,1422
+tests/standalone/test_dsa_lookahead_gemm.py
+  s_2b5e08270f5a7f::t_9678689280ae78 1-128
+tests/standalone/test_dsa_lookahead_pp.py
+  s_2b5e08270f5a7f::t_9a0d4d04f0f0d9 1-167
+tests/test_dsa_indexer_lookahead.py
+  s_2b5e08270f5a7f::t_321046f3d5e4c1 1-241
+tests/test_dsa_multimodal_rope.py
+  s_2b5e08270f5a7f::t_8c8f6b2a3e4cdf 326-455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "fe9c7d016c0156914650ea0973695c728007ad7c",
+  "prompts": {},
+  "sessions": {
+    "s_2b5e08270f5a7f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28eff-8743-79d2-86d2-7f2baffa697b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  }
+}

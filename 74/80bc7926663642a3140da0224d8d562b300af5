@@ -1,0 +1,22 @@
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_a70aa2032086bd::t_f91b7fda99c3d3 585-587,595-597
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7480bc7926663642a3140da0224d8d562b300af5",
+  "prompts": {},
+  "sessions": {
+    "s_a70aa2032086bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a01961-37e1-7820-ac03-077b5256aa71",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "linying <linying.zcy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f91b7fda99c3d3": 467
+  }
+}

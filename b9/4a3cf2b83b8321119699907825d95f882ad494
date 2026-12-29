@@ -1,0 +1,24 @@
+megatron/core/asystem/fp8_regions.py
+  s_b8bd3bef13bd41::t_0e1af7fd466a7a 46-51,53-54
+tests/unit_tests/test_selective_fp8_regions.py
+  s_b8bd3bef13bd41::t_0e1af7fd466a7a 115,127-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b94a3cf2b83b8321119699907825d95f882ad494",
+  "prompts": {},
+  "sessions": {
+    "s_b8bd3bef13bd41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f9c-bc98-7751-96bb-9f4dd72d59cf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e1af7fd466a7a": 145
+  }
+}

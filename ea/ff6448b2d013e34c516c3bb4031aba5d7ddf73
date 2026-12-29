@@ -1,0 +1,28 @@
+docs/lingep_paper_archive/figures/README.md
+  s_352b28492cd948::t_85a4f0582d41e1 15
+docs/lingep_paper_archive/figures/Fig04_arena_hbm_and_hit_rate.md
+  s_352b28492cd948::t_90f79f8d7d5c17 4,34
+docs/lingep_paper_archive/experiments/E3_arena_vs_slot_storage.md
+  s_352b28492cd948::t_be5ee86205ca0f 3,127,162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "eaff6448b2d013e34c516c3bb4031aba5d7ddf73",
+  "prompts": {},
+  "sessions": {
+    "s_352b28492cd948": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "53dbf55d-c2d0-49bb-872c-fa5645fa2058",
+        "model": "gemini-helium-medium"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_85a4f0582d41e1": 2,
+    "t_90f79f8d7d5c17": 2,
+    "t_be5ee86205ca0f": 2
+  }
+}

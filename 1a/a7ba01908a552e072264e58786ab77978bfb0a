@@ -1,0 +1,60 @@
+megatron/core/transformer/moe/lingep/calibration.py
+  s_9c195783609123::t_91baf923408f6a 13,16,212
+megatron/core/transformer/transformer_config.py
+  s_9c195783609123::t_4a1f3d05e97e71 1769,1772,1775,1778,3725-3726
+megatron/core/transformer/moe/experts.py
+  s_9c195783609123::t_2afc664acf37c2 1152,1193,1276,1288,1342,1349,1351,1502,1507,2653
+megatron/core/transformer/moe/lingep/training.py
+  s_9c195783609123::t_12a22c565acd7b 21,144,210,280,365,377-378,398-400,404-423,426,429,432,480,485-486,488-494,496-504,506,650,912,923,1069-1071,1073,1099-1100,1112,1114-1119,1123,1193-1194,1196,1199,1248,1251,1272-1274,1291,1293-1295,1297-1299,1306,1312-1316,1318-1319,1323-1324,1327,1329-1333,1335-1337,1342,1381,1476
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_9c195783609123::t_1f4a01a68e9ebe 1605
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_9c195783609123::t_9632d4c0ab517f 237
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_9c195783609123::t_33b9b12b646eff 128,208,212,563,570,593,690,739,778,788,943,1136,1140,1502,1591,1593
+megatron/core/transformer/moe/lingep/bf16.py
+  s_9c195783609123::t_f9d14386fe6045 3-4,12-57
+  s_0c091b75baa4b2::t_7001259400da33 58
+megatron/core/transformer/moe/lingep/prefetch_schedule.py
+  s_9c195783609123::t_c8bb08da327246 153
+megatron/training/arguments.py
+  s_9c195783609123::t_5d3a5ad8523561 4375,4378,4380,4382,4388,4396,4398
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1aa7ba01908a552e072264e58786ab77978bfb0a",
+  "prompts": {},
+  "sessions": {
+    "s_0c091b75baa4b2": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "e95f9799-1888-44db-a0dc-89802a0d633c",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_9c195783609123": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "fd8112a8-2a2c-4e4f-a54d-f23021d3161a",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_12a22c565acd7b": 2,
+    "t_1f4a01a68e9ebe": 2,
+    "t_2afc664acf37c2": 2,
+    "t_33b9b12b646eff": 2,
+    "t_4a1f3d05e97e71": 2,
+    "t_5d3a5ad8523561": 2,
+    "t_8eec3666d4d861": 2,
+    "t_91baf923408f6a": 2,
+    "t_9632d4c0ab517f": 2,
+    "t_c8bb08da327246": 2,
+    "t_e70958cfa45939": 2,
+    "t_f9d14386fe6045": 2
+  }
+}

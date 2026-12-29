@@ -1,0 +1,48 @@
+aci_pipeline/config.yaml
+  s_b195687a00f371::t_e23cd86365cb74 154
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_b195687a00f371::t_93c45f7414804e 4554,4616-4625,4627,4682-4691,4693
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  s_b195687a00f371::t_bdaea4527bbaf6 1224
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_b195687a00f371::t_b593b81b3af59c 74,81-82,387-393,444-449,451,479-481,483,624-632,634,637,766-771,960-962,1041,1078-1084,1091-1093,1095-1096,1098-1105,1134
+  s_b195687a00f371::t_7266da54dc2438 1135
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_b195687a00f371::t_5175f55b70605e 250,289
+megatron/core/extensions/transformer_engine.py
+  s_b195687a00f371::t_01e74b15757e82 1128-1129
+tests/unit_tests/extensions/test_dsa_ada_cp_hcp_gpu.py
+  s_b195687a00f371::t_2b1da9cae21da7 1-215,217-262
+  s_b195687a00f371::t_2f388dec03ca44 216
+tests/unit_tests/test_ada_cp_plan.py
+  s_b195687a00f371::t_82d07102935704 213-215,375-452
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "fc3d66679c5893869e58323b9a1a595a617f2968",
+  "prompts": {},
+  "sessions": {
+    "s_b195687a00f371": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47ef2ed2-7d1e-4079-80ef-1644f5f850de",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01e74b15757e82": 100,
+    "t_1fb012ce9e76fe": 100,
+    "t_2b1da9cae21da7": 100,
+    "t_2f388dec03ca44": 100,
+    "t_5175f55b70605e": 100,
+    "t_82d07102935704": 100,
+    "t_93c45f7414804e": 100,
+    "t_b593b81b3af59c": 100,
+    "t_bdaea4527bbaf6": 100,
+    "t_de0e9ba3fa0213": 100,
+    "t_e23cd86365cb74": 100
+  }
+}

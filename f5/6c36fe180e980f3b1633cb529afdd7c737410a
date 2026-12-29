@@ -1,0 +1,51 @@
+megatron/core/extensions/sparse_attention/csrc/fast_topk_v2.cu
+  s_6555819dc1b89d::t_3a7b7f6d4a9ad2 666-682,701,1206,1219-1220,1234,1253,1255,1259,1276,1281,1291,1296,1306,1309-1310,1319,1334,1336,1338,1354,1408,1430,1494
+  s_6555819dc1b89d::t_5d5608d9481a00 665,698-700,1224,1314,1326,1331,1342-1344,1474,1476-1485
+  s_6555819dc1b89d::t_9de4a1caf796d7 111-116,298-322,324-328,769,859,1128,1257,1324-1325
+  s_6555819dc1b89d::t_69703824fc1611 1225,1256,1258,1315
+  s_6555819dc1b89d::t_b2f810edcda412 1332-1333
+  s_6555819dc1b89d::t_aa84524e7ed089 683-684,1504,1507,1510
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_6555819dc1b89d::t_65b2ff80e7395a 524,527-528
+  s_6555819dc1b89d::t_cb3183f7240776 1289-1290
+  s_6555819dc1b89d::t_283ea231000d7c 312,515-516,520-523,525-526,529-531
+  s_6555819dc1b89d::t_a261d7400d9ba0 1796-1797,2625-2626
+tests/unit_tests/extensions/test_dsa_compressed_indexer.py
+  s_6555819dc1b89d::t_0f588ffedca851 942,970-972,975-977,979,992,1095-1096,1101-1102,1106-1107,1110
+  s_6555819dc1b89d::t_6cd77e43de8181 1103-1105
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_6555819dc1b89d::t_c2398bcd6e13bd 4903-4904,4908,4924
+  s_6555819dc1b89d::t_92dbb70f092648 4841,4843,4865,4867,4888-4897,4899-4902,4906,4911-4915,4927-4928,4930-4938
+  s_6555819dc1b89d::t_c1dd0b5fdba4fa 4898,4905,4907,4909-4910,4916-4923,4925-4926,4929
+  s_6555819dc1b89d::t_f0a9f1e68895b6 4887
+  s_6555819dc1b89d::t_8b725fdae1559a 4566
+  s_6555819dc1b89d::t_10e3a42275c1ac 4534
+  s_6555819dc1b89d::t_fbb8ebf46d9cde 4939-4940
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_6555819dc1b89d::t_9de4a1caf796d7 524,529-531
+  s_6555819dc1b89d::t_94966d2d26390d 405-433
+  s_6555819dc1b89d::t_b77d30be0a38cc 404
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_6555819dc1b89d::t_8c189b819d2a49 16,24,30,32,34-35,40,46-52,57,66,71,74,86-89,95,97
+  s_6555819dc1b89d::t_053d30454e8069 90,98-99
+  s_6555819dc1b89d::t_9de4a1caf796d7 137
+  s_6555819dc1b89d::t_3c46839b19e9bc 62,67
+  s_6555819dc1b89d::t_65b2ff80e7395a 92-94,96,102,110,117,187
+  s_6555819dc1b89d::t_12c4516a096d65 91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f56c36fe180e980f3b1633cb529afdd7c737410a",
+  "prompts": {},
+  "sessions": {
+    "s_6555819dc1b89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a00-2302-7311-abe8-18dd6fa227ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

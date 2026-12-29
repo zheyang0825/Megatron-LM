@@ -1,0 +1,28 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_b195687a00f371::t_ea0028a228e588 4627-4628
+tests/unit_tests/test_ada_cp_plan.py
+  s_b195687a00f371::t_f77c6907d7149f 5,554-613
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_b195687a00f371::t_0b77d81bf8a723 974,977-982,1003,1068-1072,1109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "358cbce2412433a3965f1f95c6e4c51bc9d669bb",
+  "prompts": {},
+  "sessions": {
+    "s_b195687a00f371": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47ef2ed2-7d1e-4079-80ef-1644f5f850de",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0b77d81bf8a723": 105,
+    "t_ea0028a228e588": 105,
+    "t_f77c6907d7149f": 105
+  }
+}

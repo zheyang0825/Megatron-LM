@@ -1,0 +1,25 @@
+megatron/core/distributed/dt_gpu_direct.py
+  s_332b6bc36ef851::t_982bbe813cafef 19,284,321-322,369-370,374-379,382,428-429,460,524-527,565-566,575-581
+megatron/core/distributed/dt_timing.py
+  s_332b6bc36ef851::t_cb5df2f52df2a1 1-74
+tests/test_dt_gpu_direct_source_leases.py
+  s_332b6bc36ef851::t_6ed4962b4346ca 20-56,71,92,185-189,598,662
+tests/unit_tests/transformer/test_dspark_dt_unequal_cp.py
+  s_332b6bc36ef851::t_88f3d9044457e6 47,275,299-303,333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "485efa63a76e4a5b166d32e85572d449267e302c",
+  "prompts": {},
+  "sessions": {
+    "s_332b6bc36ef851": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a8c6-f35a-77a3-9f51-68904d9f36ff",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

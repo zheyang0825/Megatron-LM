@@ -1,0 +1,22 @@
+docs/moe_scheduler_lingep.md
+  s_710049919ff4e0::t_33f4c0e313ee09 295-297
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "8b73b753d65392907e4e7c177bf92fdb14a8a243",
+  "prompts": {},
+  "sessions": {
+    "s_710049919ff4e0": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d6a99ea1-0bb7-4daf-a8c2-5306455ec6a3",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_33f4c0e313ee09": 91
+  }
+}

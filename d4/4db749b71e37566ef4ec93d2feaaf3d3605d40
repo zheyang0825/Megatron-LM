@@ -1,0 +1,21 @@
+megatron/core/optimizer/elr.py
+  s_de3775c0219764::t_f802121cb86362 94,131-143,194,286
+tests/unit_tests/test_ling4_elr.py
+  s_de3775c0219764::t_7d300cbb85367b 99-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d44db749b71e37566ef4ec93d2feaaf3d3605d40",
+  "prompts": {},
+  "sessions": {
+    "s_de3775c0219764": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2801f-ab6c-7a81-9481-86909f44a1aa",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

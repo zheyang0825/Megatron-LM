@@ -1,0 +1,24 @@
+docs/lingep_paper_archive/experiments/E3_arena_vs_slot_storage.md
+  h_11c2160c4efe2b 1,3-5,11-13,15-17,21,23-67,71,73-77,81,83-85,89,91-92
+docs/lingep_paper_archive/experiments/E5_overlap_and_quantization.md
+  h_11c2160c4efe2b 1,3,15,45-49,63
+docs/lingep_paper_archive/figures/Fig04_arena_hbm_and_hit_rate.md
+  h_11c2160c4efe2b 1,4-5,12-14,20-26,32-33
+docs/lingep_paper_archive/figures/Fig05_dynamic_gemm_and_wave_overlap.md
+  h_11c2160c4efe2b 3-4,30
+docs/lingep_paper_archive/figures/README.md
+  h_11c2160c4efe2b 15-16
+docs/lingep_paper_experiment_and_comparison_plan.md
+  h_11c2160c4efe2b 726-738
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "be6bcf2ae405b7b2d7a4d862d3b7552aafe66d1f",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

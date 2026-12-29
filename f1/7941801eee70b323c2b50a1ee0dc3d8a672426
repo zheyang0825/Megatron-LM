@@ -1,0 +1,27 @@
+megatron/core/extensions/sparse_attention/triton_kernel.py
+  s_2c0c1777959dcb::t_0e65f2b5daf5fc 93,101,265,282,287-288
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_2c0c1777959dcb::t_0e65f2b5daf5fc 3056-3061,3063,3066,3068-3070,3203,3216,3218-3220,3265,3267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "f17941801eee70b323c2b50a1ee0dc3d8a672426",
+  "prompts": {},
+  "sessions": {
+    "s_2c0c1777959dcb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26aa9-a8a1-7432-98ba-5e7985128707",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e65f2b5daf5fc": 21,
+    "t_112c6795b09c94": 20,
+    "t_1883cc3f75faac": 20,
+    "t_bd84f4cb774908": 20
+  }
+}

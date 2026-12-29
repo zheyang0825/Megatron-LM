@@ -1,0 +1,25 @@
+megatron/core/transformer/moe/lingep/training.py
+  s_cb3aadc5a7d0ac::t_b92a08b4dd5d2f 3,366,404-430,439-445,448,535
+megatron/core/transformer/transformer_config.py
+  s_cb3aadc5a7d0ac::t_cfc559e72938f4 1784-1786
+megatron/training/arguments.py
+  s_cb3aadc5a7d0ac::t_8f04146b4d4123 4383-4384
+tests/unit_tests/transformer/moe/test_lingep_pull_to_source.py
+  s_cb3aadc5a7d0ac::t_4753b34f89c95b 1-244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "4b3add3e0a3f2e2a14d692d543b06322257397cf",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

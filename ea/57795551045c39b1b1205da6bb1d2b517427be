@@ -1,0 +1,33 @@
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_6555819dc1b89d::t_65b2ff80e7395a 85,93
+  s_6555819dc1b89d::t_3c46839b19e9bc 13
+  s_6555819dc1b89d::t_c8df0a8d904709 96-98
+  s_6555819dc1b89d::t_053d30454e8069 92,94-95
+  s_6555819dc1b89d::t_4979937e917a47 16,24,30,32,34-35,40,46-52,57,62,66-67,71,74,86-91,115,165
+megatron/core/extensions/sparse_attention/csrc/fast_topk_v2.cu
+  s_6555819dc1b89d::t_39b049f30173fa 110-115,297-321,323-327,664-683,697-700,768,858,1127,1205,1218-1219,1223-1224,1233,1252,1254-1258,1275,1280,1290,1295,1305,1308-1309,1313-1314,1318,1323-1325,1330-1333,1335,1337,1341-1343,1353,1407,1429,1441,1451,1454,1457
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_6555819dc1b89d::t_e0b0f147e23534 312,515-516,520-531,1289-1290,1796-1797
+tests/unit_tests/extensions/test_dsa_compressed_indexer.py
+  s_6555819dc1b89d::t_42079fcd44b860 942,970-972,975-977,979,992,1095-1096,1101-1107,1110
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_6555819dc1b89d::t_40fc757f9042d3 4534,4566,4840-4893
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_6555819dc1b89d::t_caa989165c69b3 404-433,524,529-531
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ea57795551045c39b1b1205da6bb1d2b517427be",
+  "prompts": {},
+  "sessions": {
+    "s_6555819dc1b89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a00-2302-7311-abe8-18dd6fa227ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

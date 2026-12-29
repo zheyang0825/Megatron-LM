@@ -1,0 +1,20 @@
+tests/unit_tests/memory/test_handoff.py
+  h_283ce2169356b7 586-591,597-604,652-662
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  h_283ce2169356b7 533-540,544
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  h_283ce2169356b7 1243-1251,1256
+tests/unit_tests/transformer/moe/test_fused_moe_transport.py
+  h_283ce2169356b7 880-885,887-888,890-891,893-894,896-897
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dc86c57c9a4cfdeb3d6c3d3438cc246cdb1277f8",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

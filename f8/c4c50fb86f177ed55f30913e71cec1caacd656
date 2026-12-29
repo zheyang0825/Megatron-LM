@@ -1,0 +1,32 @@
+megatron/core/extensions/transformer_engine.py
+  s_87327d032b5848::t_e010f739b75067 1395-1397
+megatron/core/extensions/sparse_attention/dsa_aux_loss.py
+  s_87327d032b5848::t_e010f739b75067 244-256,298-300
+tests/test_dsa_checkpoint_aux_loss.py
+  s_87327d032b5848::t_8cc467d1f5bd33 4,26-68
+  s_6555819dc1b89d::t_b801834d389620 69-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f8c4c50fb86f177ed55f30913e71cec1caacd656",
+  "prompts": {},
+  "sessions": {
+    "s_6555819dc1b89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a00-2302-7311-abe8-18dd6fa227ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_87327d032b5848": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282b3-bb8d-7a23-ab73-186e881a6cb3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

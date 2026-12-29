@@ -1,0 +1,22 @@
+tests/unit_tests/optimizer/test_param_group_matching_scale_lr.py
+  s_b09ccf34c3b6e7::t_b8abdf496c5cb6 49-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c0fd37d7c81e10db0511eca4899752c69ddd9141",
+  "prompts": {},
+  "sessions": {
+    "s_b09ccf34c3b6e7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69e2866a-ee8a-4583-8de2-3e88d1006c74",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "meilanyin.mly <meilanyin.mly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b8abdf496c5cb6": 36
+  }
+}

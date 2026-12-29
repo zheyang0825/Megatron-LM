@@ -1,0 +1,44 @@
+docs/lingep_ep_survey_and_eval_plan.md
+  h_11c2160c4efe2b 1-260
+docs/lingep_paper_archive/01_experiment_ledger.md
+  h_11c2160c4efe2b 1-131
+docs/lingep_paper_archive/02_architecture_and_code_review.md
+  h_11c2160c4efe2b 1-153
+docs/lingep_paper_archive/03_related_work_matrix.md
+  h_11c2160c4efe2b 1-36
+docs/lingep_paper_archive/README.md
+  h_11c2160c4efe2b 1-41
+docs/lingep_paper_archive/data/b200_369965419_summary.json
+  h_11c2160c4efe2b 1-2785
+docs/lingep_paper_archive/data/offline_ep16_192e.json
+  h_11c2160c4efe2b 1-2047
+docs/lingep_paper_archive/data/offline_ep16_192e.md
+  h_11c2160c4efe2b 1-121
+docs/lingep_paper_archive/data/offline_ep16_256e.json
+  h_11c2160c4efe2b 1-2047
+docs/lingep_paper_archive/data/offline_ep16_256e.md
+  h_11c2160c4efe2b 1-121
+docs/lingep_paper_archive/data/offline_ep32_256e.json
+  h_11c2160c4efe2b 1-2047
+docs/lingep_paper_archive/data/offline_ep32_256e.md
+  h_11c2160c4efe2b 1-121
+docs/lingep_paper_archive/data/offline_ep64_256e.json
+  h_11c2160c4efe2b 1-1887
+docs/lingep_paper_archive/data/offline_ep64_256e.md
+  h_11c2160c4efe2b 1-113
+docs/lingep_paper_experiment_and_comparison_plan.md
+  h_11c2160c4efe2b 1-667
+megatron/core/transformer/moe/lingep/external_planners.py
+  h_11c2160c4efe2b 972-981
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "3dd73d3e23f327b2d43df46b05e143f058f88a82",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

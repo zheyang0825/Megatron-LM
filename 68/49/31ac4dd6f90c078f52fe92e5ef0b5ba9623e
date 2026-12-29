@@ -1,0 +1,33 @@
+aci_pipeline/upload_a8_reports.sh
+  s_2cb0809e17f2c8::t_064d9aa8b65d7d 1-32,34-37
+  s_2cb0809e17f2c8::t_a1aa9df1e03c0a 33
+aci_pipeline/megatron_ut_config_a8.yaml
+  s_2cb0809e17f2c8::t_064d9aa8b65d7d 99-101,106-107
+tests/unit_tests/aci_pipeline/test_a8_report_upload.py
+  s_2cb0809e17f2c8::t_0ed25c50417448 1-14,16,24-25,27-28,31-32,36-37,41-48,50,52,54-67,70,73,84
+  s_2cb0809e17f2c8::t_228577def7bb02 15,17-23,26,29-30,33-35,38-40,49,51,53,68-69,71-72,74-83,85-89
+aci_pipeline/config.yaml
+  s_2cb0809e17f2c8::t_a1aa9df1e03c0a 175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "684931ac4dd6f90c078f52fe92e5ef0b5ba9623e",
+  "prompts": {},
+  "sessions": {
+    "s_2cb0809e17f2c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e95-26df-7161-a1e0-68e1b81d32b5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_064d9aa8b65d7d": 4,
+    "t_0ed25c50417448": 4,
+    "t_228577def7bb02": 4,
+    "t_a1aa9df1e03c0a": 4
+  }
+}

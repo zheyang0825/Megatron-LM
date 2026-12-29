@@ -1,0 +1,39 @@
+megatron/core/pipeline_parallel/encoder_comm/multi_pp.py
+  s_c8143354274f3d::t_f22f8c3261314c 3-4,35,37,39,135,137-140
+megatron/core/distributed/comm_bootstrap.py
+  s_c8143354274f3d::t_f22f8c3261314c 426,494,499-509,513-518,521-559,614-618,626,628-630,637,639,642,650-659,662-663,665
+  s_c8143354274f3d::t_f8f98b7163c817 510-512
+  s_c8143354274f3d::t_b05cbc97983b50 14,79,151,173-174,235,238-239,254,287,291,299,303,309-324,415,420,422,490,496
+  s_c8143354274f3d::t_6823dd534b0e36 519-520,660-661
+  s_c8143354274f3d::t_74280353c231ca 497-498
+tests/standalone/test_symmetric_bootstrap_p2p_cpu.py
+  s_c8143354274f3d::t_6823dd534b0e36 12,41,49-58,77,95-103,109,112-113,125-126,288-295,303-318,394-397,403-404,415-418,427,429-434
+  s_c8143354274f3d::t_f8f98b7163c817 296-302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "8a4c0250b3d62cf7cb63cdab73831ef0dd8bc795",
+  "prompts": {},
+  "humans": {
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c8143354274f3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283ca-22b8-7820-849b-07b5065dafbc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6823dd534b0e36": 41,
+    "t_b05cbc97983b50": 41,
+    "t_f22f8c3261314c": 41,
+    "t_f8f98b7163c817": 41
+  }
+}

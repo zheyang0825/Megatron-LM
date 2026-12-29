@@ -1,0 +1,24 @@
+megatron/core/transformer/moe/lingep/external_planners.py
+  h_11c2160c4efe2b 1-1370
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_11c2160c4efe2b 437,488,490-492,499-524
+megatron/core/transformer/transformer_config.py
+  h_11c2160c4efe2b 1787-1793
+megatron/training/arguments.py
+  h_11c2160c4efe2b 4384-4388
+tests/unit_tests/transformer/moe/test_lingep_external_planners.py
+  h_11c2160c4efe2b 1-196
+tools/lingep_eval/benchmark_planners.py
+  h_11c2160c4efe2b 1-297
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c588d35c9b3ba38fa4b3d61a99fb9b1e47b8bf6d",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+tests/unit_tests/test_multi_pp_vision_hooks_cpu.py
+  s_c8143354274f3d::t_2682b18d2907fd 188-192
+  s_c8143354274f3d::t_37cd30a55ffee8 96-98,171-173
+tests/unit_tests/pipeline_parallel/test_bootstrap_communicators.py
+  s_c8143354274f3d::t_1524eff0b85173 1,8,50,52,55,58,61,70,106,118,126-127,140,148,156,165,174,186,196,201,208,213,220,225,232,243,259,270,286,292,300,307,314,328,336,355,364,377,383,396,406,418,428,440,450,467,482,492,498,511,518,536,540,556,571,591
+tests/standalone/test_symmetric_bootstrap_p2p_cpu.py
+  s_c8143354274f3d::t_a9ba2bd5c89873 252-253,291-294,314
+  s_c8143354274f3d::t_234fe60d80b426 11,19-34,84,92-94,250-251,254-290,295-313,316-322,324,327-370
+  s_c8143354274f3d::t_bdb39c4ff32cc5 315,323,325-326
+megatron/core/distributed/comm_bootstrap.py
+  s_c8143354274f3d::t_2f8190668b1f6d 312-344,347-403,405-477,538,543-553,555-584
+  s_c8143354274f3d::t_866938f4063a0f 306-307
+  s_c8143354274f3d::t_6da88f8780099e 404,478-516,519-537,539-542,554
+  s_c8143354274f3d::t_c841097f4678b0 172-200,205-219,221-225,227-250,260-263,269-273,278-281,283,296,299-305,308-310,345-346
+  s_c8143354274f3d::t_0c247db7dcfb08 13,42-44,517-518
+  s_c8143354274f3d::t_bdb39c4ff32cc5 201-204,251-259,264-268,274-277
+  s_c8143354274f3d::t_922c051daba3ac 3,5-6,12,14-15,20-28,31-41,45-48
+  s_c8143354274f3d::t_a9ba2bd5c89873 220,226
+megatron/training/training.py
+  s_c8143354274f3d::t_0c247db7dcfb08 1926-1927
+megatron/training/arguments.py
+  s_c8143354274f3d::t_0c247db7dcfb08 545,697-698,3782-3783,3786,3788
+  s_c8143354274f3d::t_2682b18d2907fd 3785,3787
+megatron/core/pipeline_parallel/encoder_comm/multi_pp.py
+  s_c8143354274f3d::t_0c247db7dcfb08 29-31,33-36,131
+megatron/core/pipeline_parallel/p2p_communication.py
+  s_c8143354274f3d::t_37cd30a55ffee8 14-15
+  s_c8143354274f3d::t_b97bd3824f2815 16
+megatron/training/yaml_arguments.py
+  s_c8143354274f3d::t_0c247db7dcfb08 45-46,115
+  s_c8143354274f3d::t_c2512eea628aaa 116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "60dea6053d00144e429ef3d97b73c76051796742",
+  "prompts": {},
+  "humans": {
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c8143354274f3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283ca-22b8-7820-849b-07b5065dafbc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c247db7dcfb08": 37,
+    "t_1524eff0b85173": 37,
+    "t_234fe60d80b426": 37,
+    "t_2682b18d2907fd": 37,
+    "t_2f8190668b1f6d": 37,
+    "t_37cd30a55ffee8": 37,
+    "t_6da88f8780099e": 37,
+    "t_866938f4063a0f": 37,
+    "t_922c051daba3ac": 37,
+    "t_a9ba2bd5c89873": 37,
+    "t_b97bd3824f2815": 38,
+    "t_bdb39c4ff32cc5": 37,
+    "t_c841097f4678b0": 37
+  }
+}

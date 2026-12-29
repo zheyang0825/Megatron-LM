@@ -1,0 +1,27 @@
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_20466d4ef24a81::t_b230ba027bc1d8 583-588,1058-1060
+megatron/core/transformer/transformer_block.py
+  s_20466d4ef24a81::t_9c6e92267eab2e 375-377
+megatron/core/transformer/transformer_config.py
+  s_20466d4ef24a81::t_1f818a4e7e80e0 56-58
+megatron/training/arguments.py
+  s_20466d4ef24a81::t_a80e9fb11697a0 1839-1840
+tests/unit_tests/transformer/test_yoco_mla_only.py
+  s_20466d4ef24a81::t_4ae0c726069b66 28-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "ec60877756a1e4d290add8ab60a152b2a2356b81",
+  "prompts": {},
+  "sessions": {
+    "s_20466d4ef24a81": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba2b-fc88-71b3-8565-f542f47df92d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  }
+}

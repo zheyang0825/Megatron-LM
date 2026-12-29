@@ -1,0 +1,108 @@
+docs/lingep_paper_archive/figures/Fig02_e2e_synthetic_gmv_sweep.md
+  s_b11c3a70af1265::t_02a80cf35b1638 23
+megatron/core/transformer/moe/routing_profiles.py
+  s_b11c3a70af1265::t_aea8060d4cced3 410-429,735-741,744-745,747-748,751-753,776,779-782,791-792,799,803,809,817,822-853,856,860-866,917-962,964-965,968-981,1162-1167
+  s_b11c3a70af1265::t_af42d2fa1308c3 963,966-967
+megatron/core/pipeline_parallel/schedules.py
+  s_b11c3a70af1265::t_1ad813db97f503 1635,1644
+docs/lingep_paper_archive/scripts/parse_e1_sweep.py
+  s_b11c3a70af1265::t_2ad9ea9c656431 10-15,25,29-53,62-64,67-108,111-115,118-119,129-130,144-145,150-151,172-178,182,184,186-187,193-194,198,204-205,209-235,239-254,258,260,264-266,269-270,273-277,284-285,295-303,306-309,312
+docs/lingep_paper_archive/experiments/E6_scalability_drift_overhead.md
+  s_b11c3a70af1265::t_468ed736717218 3,36,55,108
+docs/lingep_paper_archive/figures/README.md
+  s_b11c3a70af1265::t_07871e0311dbad 14-15,17-19
+docs/lingep_paper_archive/03_related_work_matrix.md
+  s_b11c3a70af1265::t_a071168199969c 13,30
+docs/lingep_paper_archive/data/e2_bench_ep16_192e.json
+  s_b11c3a70af1265::t_ee5fab73ec7f1b 718-719,730-732,734,736,742-744,746,754-755,757-760,766-769,778-779,790-796,802-804,806,814-816,818-820,826-830,840-846,852-858
+docs/lingep_paper_archive/figures/Fig04_arena_hbm_and_hit_rate.md
+  s_b11c3a70af1265::t_f6c0dab42d36a9 25-26
+docs/lingep_paper_archive/figures/Fig03_planner_offline_and_tradeoff.md
+  s_b11c3a70af1265::t_3a317984994b9e 15-16
+docs/lingep_paper_archive/experiments/E1_end_to_end_main.md
+  s_b11c3a70af1265::t_5dadea2662354a 3,14,20,49
+docs/lingep_paper_archive/scripts/exp_e3_arena_param_sweep.py
+  s_b11c3a70af1265::t_d0344f038fd850 21,1020-1021,1023,1026,1028,1072
+examples/lingep_paper/staged_paper_10load.yaml
+  s_b11c3a70af1265::t_30856017fed1fd 134,142
+docs/lingep_paper_archive/figures/Fig08_ablation_drift_micro_and_overhead.md
+  s_b11c3a70af1265::t_b7b44bd0c51493 3-4,15
+docs/lingep_paper_archive/figures/Fig07_overlap_waterfall_and_breakdown.md
+  s_b11c3a70af1265::t_3627d601964d32 3-6,12-14,18,20-26,32-33
+  s_c6b1689c4e9c99::t_1ee4930c71ce0c 1
+docs/lingep_paper_archive/data/e2_bench_ep16_192e.md
+  s_b11c3a70af1265::t_ee5fab73ec7f1b 74-83,89-90
+megatron/training/arguments.py
+  s_b11c3a70af1265::t_11a59df7c47244 4400-4406
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_b11c3a70af1265::t_868b1b0d4065d2 508,528
+tools/lingep_eval/benchmark_planners.py
+  s_b11c3a70af1265::t_415eb832699106 146,151-157,159
+  s_b11c3a70af1265::t_ccc19f13c50bb9 148,158
+docs/lingep_paper_archive/data/e3_arena_param_sweep.json
+  s_b11c3a70af1265::t_ee5fab73ec7f1b 3,5497,5598,5700,5802,5904,6006,6108-6414
+docs/lingep_paper_archive/experiments/E3_arena_vs_slot_storage.md
+  s_b11c3a70af1265::t_70a19a5e61750c 54,67,115
+docs/lingep_paper_archive/experiments/E4_network_and_sync_ablation.md
+  s_b11c3a70af1265::t_7298af73f8bbb4 3-9,31-35,48,52-54,67
+docs/lingep_paper_archive/figures/Fig06_network_auto_and_barrier_free.md
+  s_b11c3a70af1265::t_af079e1c1a4cc4 1,3-4,10,12-15,19,21-22,25-27,30-33,39-40
+docs/lingep_paper_archive/experiments/E2_planner_comparison.md
+  s_b11c3a70af1265::t_90fc950fd76791 3-8,22,60-62
+megatron/core/transformer/moe/lingep/external_planners.py
+  s_b11c3a70af1265::t_a8a7969dd34ccc 1298-1300,1313,1319-1377,1401-1411,1413-1418,1424-1425,1459-1483,1486,1519-1520,1558-1560,1577
+docs/lingep_paper_archive/experiments/E5_overlap_and_quantization.md
+  s_b11c3a70af1265::t_ec0f5badc8456f 3-10,16-18,22,24-26,28-51,55,57,61,63-65,71-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "30a9d7372d9265bb30cb18d1796c71b2cd90e0de",
+  "prompts": {},
+  "sessions": {
+    "s_b11c3a70af1265": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "57582a05-ade9-49eb-a5ae-952206d83691",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_c6b1689c4e9c99": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "eb794926-4495-4070-a31a-38f4f1900782",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_02a80cf35b1638": 74,
+    "t_07871e0311dbad": 74,
+    "t_11a59df7c47244": 74,
+    "t_1ad813db97f503": 74,
+    "t_2ad9ea9c656431": 74,
+    "t_30856017fed1fd": 74,
+    "t_3627d601964d32": 74,
+    "t_3a317984994b9e": 74,
+    "t_415eb832699106": 74,
+    "t_468ed736717218": 74,
+    "t_5dadea2662354a": 74,
+    "t_70a19a5e61750c": 74,
+    "t_7298af73f8bbb4": 74,
+    "t_868b1b0d4065d2": 74,
+    "t_90fc950fd76791": 74,
+    "t_a071168199969c": 74,
+    "t_a8a7969dd34ccc": 74,
+    "t_aea8060d4cced3": 74,
+    "t_af079e1c1a4cc4": 74,
+    "t_af42d2fa1308c3": 74,
+    "t_b7b44bd0c51493": 74,
+    "t_ccc19f13c50bb9": 74,
+    "t_d0344f038fd850": 74,
+    "t_ec0f5badc8456f": 74,
+    "t_ee5fab73ec7f1b": 74,
+    "t_f6c0dab42d36a9": 74
+  }
+}

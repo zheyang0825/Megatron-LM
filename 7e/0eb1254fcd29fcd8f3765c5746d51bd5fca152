@@ -1,0 +1,28 @@
+megatron/training/arguments.py
+  s_36873382d9d34c::t_fe7033753ff553 4379
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_36873382d9d34c::t_e383edda9e3ffe 438,509-510,512-526
+megatron/core/transformer/moe/lingep/training.py
+  s_36873382d9d34c::t_501df4bfaa57e8 464-466,470,507-510,1302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "7e0eb1254fcd29fcd8f3765c5746d51bd5fca152",
+  "prompts": {},
+  "sessions": {
+    "s_36873382d9d34c": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "da0d21e1-4e41-498e-9bf4-a98a554f72e2",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_501df4bfaa57e8": 109,
+    "t_e383edda9e3ffe": 109,
+    "t_fe7033753ff553": 109
+  }
+}

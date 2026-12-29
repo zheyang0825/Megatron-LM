@@ -1,0 +1,23 @@
+megatron/core/ssm/cudnn_kda_cp.py
+  s_265c708da658f1::t_598dc9dc0f2519 10,63,84-90,92-96,122,143,218-323,498-500,514-518,520,522-563,584-585,588,593-597,614,630-651,676,683-686,699,714,716,723,783,785,824,879,893,908-912,961
+megatron/core/ssm/kda.py
+  s_265c708da658f1::t_d7e8f1d899a36b 1392-1396
+tests/unit_tests/ssm/test_cudnn_kda_cp_boundaries.py
+  s_265c708da658f1::t_960d461148b454 572-625
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "431a55d8d3b91d9c7be247a03c8dda1615c07c99",
+  "prompts": {},
+  "sessions": {
+    "s_265c708da658f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298c5-8399-7570-a573-9b9d58fb3e4c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+examples/lingep_paper/deepseek_v3_proxy_ep16_mxfp8.yaml
+  s_a5687f0a6288f1::t_fea42c2b6d2b4d 92,123-124
+examples/lingep_paper/qwen3_235b_a22b_proxy_ep16_mxfp8.yaml
+  s_a5687f0a6288f1::t_a101d263d096fb 80,110-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "5dde1870839135730699a32a584faf894437f048",
+  "prompts": {},
+  "sessions": {
+    "s_a5687f0a6288f1": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "f2438fe5-28c8-42e5-bce6-92f556818219",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Longxmas <1185267696@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8e1240d879f80a": 108,
+    "t_a101d263d096fb": 108,
+    "t_c80d693bbd7836": 108,
+    "t_fcd262085cbec7": 108,
+    "t_fea42c2b6d2b4d": 108
+  }
+}

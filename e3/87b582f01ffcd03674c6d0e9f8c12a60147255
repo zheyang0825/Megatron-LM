@@ -1,0 +1,14 @@
+AGENTS.md
+  h_11c2160c4efe2b 7-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e387b582f01ffcd03674c6d0e9f8c12a60147255",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

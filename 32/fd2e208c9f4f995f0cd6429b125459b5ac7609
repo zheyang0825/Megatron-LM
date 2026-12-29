@@ -1,0 +1,23 @@
+components/atorch/atorch/tests/common_tests/layerwise_virtual_optimizer_test.py
+  s_034bf1f9e6576e::t_06bf6a7807eb54 119-131,190-192
+  s_034bf1f9e6576e::t_f679a8651f731e 193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "32fd2e208c9f4f995f0cd6429b125459b5ac7609",
+  "prompts": {},
+  "sessions": {
+    "s_034bf1f9e6576e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac79-e304-7c51-9e27-0e0ec3d0122f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_06bf6a7807eb54": 160
+  }
+}

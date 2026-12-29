@@ -1,0 +1,25 @@
+tests/unit_tests/extensions/test_dsa_cp_fp32_reduce_scatter.py
+  s_e38cee9c7389f7::t_c97a98233d7ad8 186-189,193,196,234
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_e38cee9c7389f7::t_9df6693a29bb47 195-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "57448b3720cd7e62e9bca0ec8d2686719a9c6d63",
+  "prompts": {},
+  "sessions": {
+    "s_e38cee9c7389f7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "09718901-b8f1-4c36-baac-21e9848a4dfa",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9df6693a29bb47": 30,
+    "t_c97a98233d7ad8": 30
+  }
+}

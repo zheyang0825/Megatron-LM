@@ -1,0 +1,30 @@
+tests/unit_tests/test_ada_cp_plan.py
+  s_b195687a00f371::t_0167c70c300df5 1905-1906,1919,1924
+  s_b195687a00f371::t_06633c91bf7920 1920-1923
+  s_b195687a00f371::t_fc4921015983c6 1903-1904,1907-1918
+megatron/core/transformer/attention.py
+  s_b195687a00f371::t_a184226f6e817b 935-936
+  s_b195687a00f371::t_250491f0e1b721 880,897-923,925-934
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_b195687a00f371::t_e62a64b6a276ee 1015,1020
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_b195687a00f371::t_4753eddfc40cfd 32-36
+  s_b195687a00f371::t_337567deb7d5d2 184-188,1193-1197,1210,1799,1801-1805,1817,2095,2202-2205,2207-2251
+  s_b195687a00f371::t_5d8e5b9af3cf80 171-183,192,1800,1806-1811,1813-1816
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "ccbf787c138339694dff85bef8735d095ff59fbc",
+  "prompts": {},
+  "sessions": {
+    "s_b195687a00f371": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47ef2ed2-7d1e-4079-80ef-1644f5f850de",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

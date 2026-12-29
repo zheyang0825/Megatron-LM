@@ -1,0 +1,40 @@
+components/antmmf/antvl/data/data_factory.py
+  s_40f8245bd9fc89::t_48a4b8ae5087b5 224
+components/antmmf/tests/antvl/data/test_shared_loader_integration.py
+  s_40f8245bd9fc89::t_27cbe829d6d834 528,597
+components/antmmf/tests/antvl/data/dataset/test_ratio_dataset.py
+  s_40f8245bd9fc89::t_27cbe829d6d834 2148-2155,2162-2181,2185-2189,2198-2211,2213-2243
+  s_40f8245bd9fc89::t_b7e5187c30342b 2212
+  s_40f8245bd9fc89::t_f0d6d634730fa0 804-805,824
+  s_40f8245bd9fc89::t_afc998dd3d07a9 2156-2161,2182-2184,2190-2197
+components/antmmf/antvl/data/ratio_dataset_builder.py
+  s_40f8245bd9fc89::t_48a4b8ae5087b5 149
+components/antmmf/antvl/arguments/pipeline_args.py
+  s_40f8245bd9fc89::t_48a4b8ae5087b5 81,87-92
+  s_40f8245bd9fc89::t_85b8189bd2612d 93-94
+components/antmmf/antvl/data/dataset/scheduled_ratio_dataset.py
+  s_40f8245bd9fc89::t_48a4b8ae5087b5 13,98,182-196,283-284,385-386,466-499,501,503-520
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "71675ca7f8c283c4d1c1adf1d8d6bef44c9d0d8f",
+  "prompts": {},
+  "sessions": {
+    "s_40f8245bd9fc89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bf87-abc0-7330-b1b5-d76ccc839529",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_27cbe829d6d834": 2,
+    "t_48a4b8ae5087b5": 2,
+    "t_afc998dd3d07a9": 2,
+    "t_b7e5187c30342b": 2,
+    "t_f0d6d634730fa0": 2
+  }
+}

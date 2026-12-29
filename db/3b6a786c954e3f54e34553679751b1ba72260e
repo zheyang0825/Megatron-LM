@@ -1,0 +1,31 @@
+megatron/core/pipeline_parallel/schedules.py
+  s_20466d4ef24a81::t_7a44e890de1d46 1287-1288
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_20466d4ef24a81::t_2eeb552b912bb6 37,583-587,1054-1062,1398-1402,1769-1783
+megatron/core/transformer/transformer_block.py
+  s_20466d4ef24a81::t_fd43098e79915d 4,370-374,396-399
+megatron/core/transformer/transformer_config.py
+  s_20466d4ef24a81::t_68946f7a50d62a 57-58
+megatron/core/transformer/yoco.py
+  s_20466d4ef24a81::t_47d69ba68fb70e 26-65
+megatron/training/arguments.py
+  s_20466d4ef24a81::t_ddd9331da8db2f 1839-1840
+tests/unit_tests/transformer/test_yoco_psd.py
+  s_20466d4ef24a81::t_223d273347670d 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "db3b6a786c954e3f54e34553679751b1ba72260e",
+  "prompts": {},
+  "sessions": {
+    "s_20466d4ef24a81": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba2b-fc88-71b3-8565-f542f47df92d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  }
+}

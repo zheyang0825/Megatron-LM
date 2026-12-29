@@ -1,0 +1,14 @@
+tests/unit_tests/transformer/moe/test_lingep_online_calibration.py
+  h_2de9348b9ff0be 46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e881b79b9c1c85823923857d49a6a601015beea0",
+  "prompts": {},
+  "humans": {
+    "h_2de9348b9ff0be": {
+      "author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

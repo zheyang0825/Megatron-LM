@@ -1,0 +1,23 @@
+megatron/core/fusions/muon_expert.py
+  s_87308bfd10c545::t_3318f3068b7f1e 78-87,90-91
+megatron/core/fusions/muon_ns.py
+  s_87308bfd10c545::t_ca8d7aa2fe0d6b 36,48-50,69-71
+tests/unit_tests/test_muon_fused_expert.py
+  s_87308bfd10c545::t_2c91f3801c92a7 89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b35b385c553d6f5e4f3cf26c258810ae43a9e589",
+  "prompts": {},
+  "sessions": {
+    "s_87308bfd10c545": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bd2f-62db-7933-9e43-b4c441489d09",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

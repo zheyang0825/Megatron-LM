@@ -1,0 +1,26 @@
+components/atorch/atorch/ops/gemm_mxfp8.cpp
+  h_10bed068909023 356-357,444-445,532-533,750-751
+components/atorch/atorch/ops/gemm_mxfp8.h
+  h_10bed068909023 75-81
+components/atorch/atorch/ops/grouped_mxfp8_matmul.cu
+  h_10bed068909023 1-258
+components/atorch/atorch/ops/grouped_mxfp8_matmul.h
+  h_10bed068909023 1-21
+components/atorch/atorch/ops/mxfp8_activation_dispatch.cpp
+  h_10bed068909023 1-192
+components/atorch/atorch/tests/common_tests/fp8/test_act_grouped_mxfp8_gemm.py
+  h_10bed068909023 1-189
+components/atorch/setup.py.tpl
+  h_10bed068909023 73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "17ec51f0bda7903c6a3f82cebef13ae9f599ab8b",
+  "prompts": {},
+  "humans": {
+    "h_10bed068909023": {
+      "author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  }
+}

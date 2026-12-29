@@ -1,0 +1,19 @@
+tests/unit_tests/transformer/moe/test_lingep_pull_to_source.py
+  s_cb3aadc5a7d0ac::t_7d7e456c10ab2b 112-115,118-122,169,193-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "a444cf360812149cb687ea18d569dc84a98f87ec",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

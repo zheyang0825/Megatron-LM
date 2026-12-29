@@ -1,0 +1,40 @@
+examples/lingep_paper/qwen3_235b_a22b_proxy_ep16_mxfp8.yaml
+  s_b11c3a70af1265::t_1047311cf2aa17 81
+docs/lingep_paper_archive/scripts/run_b200_gpt_v3.sh
+  s_b11c3a70af1265::t_c55dd224e4f449 105,107
+megatron/core/transformer/moe/eplb_scheduler.py
+  s_b11c3a70af1265::t_984e3c0f959886 606,634
+  s_b11c3a70af1265::t_ef52b376389845 22,579-580,583-584,590-603
+  s_b11c3a70af1265::t_18640847ccbcfe 635-641,643-646,872-874,879
+  s_b11c3a70af1265::t_cc87dda8bb1139 703-715,719,725,909
+  s_b11c3a70af1265::t_1e13aafe506638 604
+examples/lingep_paper/deepseek_v3_proxy_ep16_mxfp8.yaml
+  s_b11c3a70af1265::t_a5951d0a14f12a 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c2bcbe098855026ddabcdbab20256ab5d670373e",
+  "prompts": {},
+  "sessions": {
+    "s_b11c3a70af1265": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "57582a05-ade9-49eb-a5ae-952206d83691",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_1047311cf2aa17": 95,
+    "t_18640847ccbcfe": 95,
+    "t_67413acfc23b34": 95,
+    "t_984e3c0f959886": 95,
+    "t_a5951d0a14f12a": 95,
+    "t_c55dd224e4f449": 95,
+    "t_cc87dda8bb1139": 95,
+    "t_e84330ec722f18": 95,
+    "t_ef52b376389845": 95
+  }
+}

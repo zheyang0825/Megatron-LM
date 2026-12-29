@@ -1,0 +1,51 @@
+tests/unit_tests/transformer/moe/test_lingep_pull_to_source.py
+  s_73f586910823f8::t_d94b62a84dd8f5 1,80,117,127-130,136-137,143,164,226
+  s_73f586910823f8::t_df55e3050e14ef 236-240,264-295
+megatron/core/transformer/moe/README.md
+  s_73f586910823f8::t_d94b62a84dd8f5 209-211
+tests/unit_tests/transformer/moe/lingep/test_flexible_gemm.py
+  s_73f586910823f8::t_d94b62a84dd8f5 33,37
+megatron/core/transformer/moe/lingep/training.py
+  s_73f586910823f8::t_8d29c3ff9208ce 30-35
+  s_73f586910823f8::t_d94b62a84dd8f5 42,393,399,443,447,476,545,848,877,1184,1378,1384,1552,1641
+megatron/training/arguments.py
+  s_73f586910823f8::t_d94b62a84dd8f5 4387,4389-4390,4396,4411,4413,4416
+docs/moe_scheduler_lingep.md
+  s_73f586910823f8::t_d94b62a84dd8f5 22,44-45,47-48,54-62,66-69,231
+  s_73f586910823f8::t_d7a3987dce664c 63-65
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_73f586910823f8::t_d94b62a84dd8f5 136-147,168-169,183,185-186,1143
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_73f586910823f8::t_d94b62a84dd8f5 532,540,601-612,615-617,619-623,626-627,629-630,712,733,735,740
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_73f586910823f8::t_d7a3987dce664c 343-354
+  s_73f586910823f8::t_d94b62a84dd8f5 146-147,170,334,2870,2906-2907,2909-2915
+megatron/core/transformer/moe/lingep/calibration.py
+  s_73f586910823f8::t_d94b62a84dd8f5 1,64
+tests/unit_tests/transformer/moe/test_lingep_online_calibration.py
+  s_73f586910823f8::t_d94b62a84dd8f5 1
+megatron/core/transformer/transformer_config.py
+  s_73f586910823f8::t_d94b62a84dd8f5 1772-1775,1784,1802,1805,1808
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1ba8c8378c13ea54d65e7a25e680c5cd0e6122ca",
+  "prompts": {},
+  "sessions": {
+    "s_73f586910823f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ace8-04e2-7a60-996b-e60801cd31fc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8d29c3ff9208ce": 64,
+    "t_d7a3987dce664c": 64,
+    "t_d94b62a84dd8f5": 64,
+    "t_df55e3050e14ef": 64
+  }
+}

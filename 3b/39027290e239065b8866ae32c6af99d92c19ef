@@ -1,0 +1,32 @@
+megatron/core/transformer/moe/lingep/external_planners.py
+  h_11c2160c4efe2b 30,1141,1166-1167,1255-1256,1260,1311-1323,1325-1348,1350-1356,1369-1372
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_11c2160c4efe2b 955-962,1079,1124-1125,1397-1400,1406,1677
+megatron/core/transformer/moe/lingep/trace_replay.py
+  h_11c2160c4efe2b 1-434
+megatron/core/transformer/moe/lingep/training.py
+  h_11c2160c4efe2b 200-205,210-214,1077-1080,1089-1097,1315-1316,1319,1518-1555,1560,1564,1566-1584,1586
+megatron/core/transformer/moe/router.py
+  h_11c2160c4efe2b 837-877
+megatron/core/transformer/moe/routing_profiles.py
+  h_11c2160c4efe2b 33,129-132
+megatron/core/transformer/transformer_config.py
+  h_11c2160c4efe2b 1639-1647,1797,1801-1828
+megatron/training/arguments.py
+  h_11c2160c4efe2b 4294-4300,4391,4394-4412
+tests/unit_tests/transformer/moe/test_lingep_paper_ablations.py
+  h_11c2160c4efe2b 1-350
+tools/lingep_eval/benchmark_planners.py
+  h_11c2160c4efe2b 52-55,165-174,179,183,214-223,225-274,291-420,424-438,448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "3b39027290e239065b8866ae32c6af99d92c19ef",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

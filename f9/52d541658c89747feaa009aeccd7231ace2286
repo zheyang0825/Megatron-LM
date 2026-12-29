@@ -1,0 +1,44 @@
+megatron/training/training.py
+  h_283ce2169356b7 2309-2311,2316-2318
+megatron/training/arguments.py
+  h_283ce2169356b7 864-896,3739-3764
+megatron/core/distributed/distributed_data_parallel_config.py
+  h_283ce2169356b7 78-109,189-210
+tests/unit_tests/distributed/test_single_vision_param_buckets.py
+  h_283ce2169356b7 36-59,94-102
+megatron/core/optimizer/optimizer_config.py
+  h_283ce2169356b7 295-299
+tests/unit_tests/distributed/test_param_and_grad_buffer.py
+  h_283ce2169356b7 119,121,131,157-161,171-173
+tests/unit_tests/distributed/test_separated_encoder_param_sync.py
+  h_283ce2169356b7 50-52,105-117,125-126,133-135,152-286,293-302,304-312
+tests/unit_tests/test_optimizer_muon.py
+  h_283ce2169356b7 789-791,816-817,822-824,839-840,853-855,885-892,895-898,902-903,909-910,916-918,923-924,949-950,953,956,958-960
+tests/unit_tests/optimizer/test_optimizer_state_slab.py
+  h_283ce2169356b7 180-375
+tests/unit_tests/distributed/test_layerwise_expert_reduce_scatter.py
+  h_283ce2169356b7 48-50
+tests/unit_tests/distributed/test_layerwise_resident_slab_resume_nccl.py
+  h_283ce2169356b7 1-344,352-367,369,372-373,378,380-409,411,414-557,559-602
+  h_283ce2169356b7 345-351,368,370-371,374-377,379,410,412-413,558
+megatron/core/optimizer/layer_wise_optimizer.py
+  h_283ce2169356b7 168-170,172-186,188,191-197,201-206,210-314,377-384,386,430-431,457-464,555,582-640,787-802,821,823,825,857-858,901-926,974-979
+  h_283ce2169356b7 388,448-456
+megatron/core/distributed/param_and_grad_buffer.py
+  h_283ce2169356b7 339-383,386,388-394,396,399-407,410-411,413-417,420,424-443,540,686-689,757-793,801,808-1130,1145-1168,1186-1189,1195-1196,1201-1205,1207-1220,1222-1223,1225-1227,1255-1257,1262-1265
+tests/unit_tests/distributed/test_layerwise_param_gather_memory.py
+  h_283ce2169356b7 1,5,13,29-39,70,76-78,92-136,162-184,186,188-190,194-202,205-314,575-913
+megatron/core/optimizer/layer_wise_muon.py
+  h_283ce2169356b7 48-83,123,698,1243,2291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f952d541658c89747feaa009aeccd7231ace2286",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

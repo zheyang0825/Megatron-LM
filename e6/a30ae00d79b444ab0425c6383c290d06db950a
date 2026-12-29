@@ -1,0 +1,22 @@
+tests/test_dsa_multimodal_rope.py
+  s_9c8a83b5fe05e1::t_6b60e97f03a483 31-39,55-56,113,124,179-181,198-201,203-204,220-224,226-227,231-235,242-244,256-263,342-420
+  s_9c8a83b5fe05e1::t_d015eaac23e888 421-452
+tests/test_dsa_global_kl_config.py
+  s_9c8a83b5fe05e1::t_9acbf673def1d1 135-136,145-154,163-164,183-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e6a30ae00d79b444ab0425c6383c290d06db950a",
+  "prompts": {},
+  "sessions": {
+    "s_9c8a83b5fe05e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28f01-bdce-74c3-aba4-208a36b5df17",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  }
+}

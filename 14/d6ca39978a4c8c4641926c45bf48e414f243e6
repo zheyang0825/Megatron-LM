@@ -1,0 +1,37 @@
+docs/dsa_indexer_q_a.md
+  s_2b5e08270f5a7f::t_8ef6dbe70e1690 1-30
+megatron/core/dist_checkpointing/serialization.py
+  s_2b5e08270f5a7f::t_15a07a7cfc580d 20,129-139,191-210
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_2b5e08270f5a7f::t_4b4447596d8572 112-132,147-151,1028-1030,1582,1586-1588,1592-1593,1763-1769,1857,2021-2022,2069-2070
+megatron/core/transformer/transformer_config.py
+  s_2b5e08270f5a7f::t_4f77adb452fc4e 323-325,1783-1786
+megatron/training/arguments.py
+  s_2b5e08270f5a7f::t_1983f5d164911a 2626-2627
+megatron/training/training.py
+  s_2b5e08270f5a7f::t_34b4f43d840319 1982-1989,1992,2014
+tests/standalone/test_dsa_indexer_q_a_gpu.py
+  s_2b5e08270f5a7f::t_7c428e00181759 1-181
+tests/standalone/test_dsa_lookahead_gemm.py
+  s_2b5e08270f5a7f::t_4cb41dd72bf508 4,10,17,28,31,38,62-63,67-69,101-102,106-111,118-120,132,134
+tests/test_dsa_indexer_q_a.py
+  s_2b5e08270f5a7f::t_99e02f70be8803 1-72
+tests/test_dsa_multimodal_rope.py
+  s_2b5e08270f5a7f::t_f80eb91e0f71d0 394,396,405,411-413,452-453,455-456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "14d6ca39978a4c8c4641926c45bf48e414f243e6",
+  "prompts": {},
+  "sessions": {
+    "s_2b5e08270f5a7f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28eff-8743-79d2-86d2-7f2baffa697b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  }
+}

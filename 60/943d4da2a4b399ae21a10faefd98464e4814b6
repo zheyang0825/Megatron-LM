@@ -1,0 +1,42 @@
+megatron/core/asystem/fp8_regions.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 22,37-38,40-43,45,52,54,57,63,71-75,89,113-114,116,119
+megatron/core/ssm/kda.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 326-328
+megatron/core/transformer/moe/experts.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 1032
+megatron/core/transformer/transformer_layer.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 529
+megatron/core/transformer/transformer_block.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 379-381,386
+tests/unit_tests/transformer/test_expert_weight_precision.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 55-56,80
+megatron/core/transformer/multi_latent_attention.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 713-714
+megatron/core/transformer/moe/moe_layer.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 396
+megatron/core/transformer/transformer_config.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 1116
+tests/unit_tests/test_selective_fp8_regions.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 43,45-46,54-55,59,85,98,121-123,126,134,524
+megatron/core/transformer/multi_token_prediction.py
+  s_b8bd3bef13bd41::t_9eeff6366b3219 1277,1451,1601
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "60943d4da2a4b399ae21a10faefd98464e4814b6",
+  "prompts": {},
+  "sessions": {
+    "s_b8bd3bef13bd41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f9c-bc98-7751-96bb-9f4dd72d59cf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9eeff6366b3219": 85
+  }
+}

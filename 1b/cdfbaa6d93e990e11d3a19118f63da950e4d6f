@@ -1,0 +1,31 @@
+docs/kda_fla_cp_transport.md
+  s_265c708da658f1::t_109752539cf0f3 1-25
+megatron/core/ssm/fla_kda_cp.py
+  s_265c708da658f1::t_1911d6c18acf38 1-277
+megatron/core/ssm/fla_kda_dispatch.py
+  s_265c708da658f1::t_9b904cfb147c2e 1-80
+megatron/core/ssm/kda.py
+  s_265c708da658f1::t_8b0d5d2b60d979 1425-1437
+megatron/core/transformer/transformer_config.py
+  s_265c708da658f1::t_907bead88ecdd4 842-844
+megatron/training/arguments.py
+  s_265c708da658f1::t_a57c968813837e 4752-4754
+tests/unit_tests/ssm/test_fla_kda_cp_dispatch.py
+  s_265c708da658f1::t_77718777aeb0f3 1-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "1bcdfbaa6d93e990e11d3a19118f63da950e4d6f",
+  "prompts": {},
+  "sessions": {
+    "s_265c708da658f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298c5-8399-7570-a573-9b9d58fb3e4c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

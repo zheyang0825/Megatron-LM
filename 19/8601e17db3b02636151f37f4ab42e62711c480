@@ -1,0 +1,31 @@
+megatron/core/dist_checkpointing/strategies/cached_metadata_filesystem_reader.py
+  s_394b88e197c6e4::t_21c192e1430095 13,56-60,68-69,91-94
+megatron/core/dist_checkpointing/strategies/fast_filesystem_reader.py
+  s_394b88e197c6e4::t_70ec4e555aadce 45,59,525,540-541,552-553,572-573,578-581,587-588,636-643,645,667-671,675,706,711-721,729
+megatron/core/dist_checkpointing/utils.py
+  s_394b88e197c6e4::t_a4814e63cdee6a 12,373-381
+megatron/core/startup_timing.py
+  s_394b88e197c6e4::t_3a390229fd578a 1-112
+megatron/training/checkpointing.py
+  s_394b88e197c6e4::t_5725aa509744db 22,2106-2107,2129-2130,2132-2133
+megatron/training/training.py
+  s_394b88e197c6e4::t_8d57f99529eec8 21,2444-2445,2461-2471,2516-2527
+tests/unit_tests/dist_checkpointing/test_startup_timing.py
+  s_394b88e197c6e4::t_399646b5fb8fd6 1-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "198601e17db3b02636151f37f4ab42e62711c480",
+  "prompts": {},
+  "sessions": {
+    "s_394b88e197c6e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c89-d967-7f90-86fb-f8b3d43aea6f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "qiukaida.qkd <qiukaida.qkd@antgroup.com>"
+    }
+  }
+}

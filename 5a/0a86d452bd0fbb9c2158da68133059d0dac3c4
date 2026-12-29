@@ -1,0 +1,16 @@
+megatron/training/arguments.py
+  h_92c7f15f5e2db7 580-585
+tests/unit_tests/test_mxfp8_weight_2d_init.py
+  h_92c7f15f5e2db7 99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "5a0a86d452bd0fbb9c2158da68133059d0dac3c4",
+  "prompts": {},
+  "humans": {
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    }
+  }
+}

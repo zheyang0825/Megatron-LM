@@ -1,0 +1,33 @@
+megatron/core/transformer/recompute_layer_layout.py
+  s_a4c2e5e2fb194b::t_ad212363ec5fef 57-66
+megatron/core/transformer/transformer_block.py
+  s_a4c2e5e2fb194b::t_8b138879259819 1216-1222,1265-1266,1275
+megatron/core/transformer/transformer_config.py
+  s_a4c2e5e2fb194b::t_9a1326a42f4235 794-795,2043-2049,3155-3156
+megatron/core/transformer/transformer_layer.py
+  s_a4c2e5e2fb194b::t_27d89faa5291db 492-497,501,773,1102,1214-1216
+megatron/training/arguments.py
+  s_a4c2e5e2fb194b::t_ab56ec10414dd5 4583-4584
+megatron/training/checkpointing.py
+  s_a4c2e5e2fb194b::t_9e651497cf90a5 115
+tests/standalone/test_lingyocs_dense_cpu.py
+  s_a4c2e5e2fb194b::t_c9f30f37092c62 27,146-149,151-162,174-177,192-193,205-207,209-212,214,230-236,238-240
+tests/standalone/test_lingyocs_packed_gpu.py
+  s_a4c2e5e2fb194b::t_04865cf85dd79c 8-9,35-37,48-53,60-63,76-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "62e777d5214a67e062446f1171673f62343ea7e7",
+  "prompts": {},
+  "sessions": {
+    "s_a4c2e5e2fb194b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c073-9193-7181-84ee-3b282b99860c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

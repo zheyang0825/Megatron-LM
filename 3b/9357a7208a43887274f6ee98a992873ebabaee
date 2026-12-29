@@ -1,0 +1,20 @@
+megatron/core/parallel_state.py
+  h_283ce2169356b7 2707-2727,2832
+megatron/core/pipeline_parallel/p2p_communication.py
+  h_283ce2169356b7 341,348,350,526-606,611-613,621-630,632-637,639,647,652,668,737-739,749
+megatron/training/arguments.py
+  h_283ce2169356b7 357-365,411,487
+tests/unit_tests/pipeline_parallel/test_bootstrap_communicators.py
+  h_283ce2169356b7 1048,1056,1325-1493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3b9357a7208a43887274f6ee98a992873ebabaee",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

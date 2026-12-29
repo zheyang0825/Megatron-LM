@@ -1,0 +1,28 @@
+megatron/training/arguments.py
+  s_20466d4ef24a81::t_82516c736b2a53 1839-1840
+tests/unit_tests/transformer/test_yoco_mla_only.py
+  s_20466d4ef24a81::t_82516c736b2a53 37-51
+megatron/core/transformer/transformer_block.py
+  s_20466d4ef24a81::t_82516c736b2a53 266,271-272,280-283,384-386,407-409
+megatron/core/transformer/transformer_config.py
+  s_20466d4ef24a81::t_82516c736b2a53 57-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "09a2f89039452df66f8a3a0a71f0dfc53704cfc6",
+  "prompts": {},
+  "sessions": {
+    "s_20466d4ef24a81": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba2b-fc88-71b3-8565-f542f47df92d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_82516c736b2a53": 31
+  }
+}

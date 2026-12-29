@@ -1,0 +1,14 @@
+dockerfile/pin_commits.yaml
+  h_ff572b4e5d943e 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "91f62f81ea96371d176ddfae07dad1f0a14f61cd",
+  "prompts": {},
+  "humans": {
+    "h_ff572b4e5d943e": {
+      "author": "duck7216 <chengkun.dck@antgroup.com>"
+    }
+  }
+}

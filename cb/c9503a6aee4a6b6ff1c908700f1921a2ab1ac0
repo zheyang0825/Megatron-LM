@@ -1,0 +1,41 @@
+megatron/core/fusions/fused_multimodal_rope_freqs.py
+  s_5e608e8e127062::t_93db4c5d874dea 1-54
+megatron/core/models/common/embeddings/rotary_pos_embedding.py
+  s_5e608e8e127062::t_dc1591cbefe505 251,266,299-306,309-314,342-357
+megatron/core/models/gpt/gpt_model.py
+  s_5e608e8e127062::t_3cb51745dd31fb 293
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_5e608e8e127062::t_ee38403eadc9d8 199
+megatron/core/transformer/multi_latent_attention.py
+  s_5e608e8e127062::t_7750ed6558406d 221
+megatron/core/transformer/transformer_config.py
+  s_5e608e8e127062::t_64e52e0642def8 1916-1920
+megatron/training/arguments.py
+  s_5e608e8e127062::t_7f12fe58252240 2088-2089
+megatron/training/yaml_arguments.py
+  s_5e608e8e127062::t_1d14d43db74848 440
+tests/test_dsa_multimodal_rope.py
+  s_5e608e8e127062::t_ec04f66f43f018 95
+tests/unit_tests/fusions/test_multi_rope_cat_fusion.py
+  s_5e608e8e127062::t_842e0c4b3834cb 137,172,177,681-687
+tests/unit_tests/transformer/test_dspark_multimodal_rope.py
+  s_5e608e8e127062::t_3b80e15a55d41b 36,77,88-161
+tests/unit_tests/transformer/test_vectorized_video_rope.py
+  s_5e608e8e127062::t_adacf62e2c92af 107-141,195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "cbc9503a6aee4a6b6ff1c908700f1921a2ab1ac0",
+  "prompts": {},
+  "sessions": {
+    "s_5e608e8e127062": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "ff56a4f8-d25d-465e-bebc-37d0a0553bbe",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Longxmas <1185267696@qq.com>"
+    }
+  }
+}

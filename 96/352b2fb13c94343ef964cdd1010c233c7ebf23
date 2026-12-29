@@ -1,0 +1,45 @@
+megatron/core/optimizer/distrib_optimizer.py
+  s_b09ccf34c3b6e7::t_5c8ab3dc264004 53,55,58
+  s_b09ccf34c3b6e7::t_55a4afc04dd5a8 845-847,849,861,867,870,872-873,881-883,890-891,893-896,917-923
+  s_b09ccf34c3b6e7::t_059e57b7eaa1a0 924
+tests/unit_tests/distributed/test_layerwise_checkpoint_reshard.py
+  s_b09ccf34c3b6e7::t_271e1ea38011e8 85
+  s_b09ccf34c3b6e7::t_7882ff59942f77 347-378
+tests/unit_tests/optimizer/test_param_group_matching_scale_lr.py
+  s_b09ccf34c3b6e7::t_88102f83bb8be6 189-289,298-302
+megatron/core/optimizer/param_group_matching.py
+  s_b09ccf34c3b6e7::t_2f88f9a37498e1 105-108,114-117,119,134-139
+  s_b09ccf34c3b6e7::t_01b59e7294f195 27-104,109-113,118,120-133,140-191,196,202-247
+  s_b09ccf34c3b6e7::t_4c1ce2e573ea80 192-195,197-201
+megatron/training/layerwise_ckpt_reshard.py
+  s_b09ccf34c3b6e7::t_b0c9cb78943908 57,75-76,78-87,90,92-101,105-109,113-115
+  s_b09ccf34c3b6e7::t_822f6ffb57acbe 18-19,22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "96352b2fb13c94343ef964cdd1010c233c7ebf23",
+  "prompts": {},
+  "sessions": {
+    "s_b09ccf34c3b6e7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69e2866a-ee8a-4583-8de2-3e88d1006c74",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "meilanyin.mly <meilanyin.mly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01b59e7294f195": 39,
+    "t_271e1ea38011e8": 39,
+    "t_2f88f9a37498e1": 39,
+    "t_4c1ce2e573ea80": 39,
+    "t_55a4afc04dd5a8": 39,
+    "t_5c8ab3dc264004": 39,
+    "t_7882ff59942f77": 39,
+    "t_822f6ffb57acbe": 39,
+    "t_88102f83bb8be6": 39,
+    "t_b0c9cb78943908": 39
+  }
+}

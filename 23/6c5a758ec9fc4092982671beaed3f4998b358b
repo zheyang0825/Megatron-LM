@@ -1,0 +1,83 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_98cd4e0af37507::t_305943f13b14e8 4396,4401,4408-4415,4749,4925-4933
+  s_98cd4e0af37507::t_cc6dcd03286aaa 4796-4800,4802
+  s_98cd4e0af37507::t_f2a1b89f006bbf 217,4358,4838
+megatron/core/extensions/sparse_attention/dsa_key_grad.py
+  s_98cd4e0af37507::t_305943f13b14e8 10,19
+megatron/core/distributed/finalize_model_grads.py
+  s_98cd4e0af37507::t_305943f13b14e8 83,656
+  s_98cd4e0af37507::t_6d93265ff792b2 85-86
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_98cd4e0af37507::t_305943f13b14e8 97,209-214,386,389-390
+megatron/core/extensions/sparse_attention/dsa_kernels.py
+  s_98cd4e0af37507::t_305943f13b14e8 28-33
+megatron/core/extensions/sparse_attention/ling_csa_ntp_kernels.py
+  s_98cd4e0af37507::t_cc6dcd03286aaa 106-107,182
+  s_98cd4e0af37507::t_ea42eeb47d2bf1 1-105,108-181,183-203
+tests/test_ling_csa_ntp.py
+  s_98cd4e0af37507::t_b607eebedbdb7d 14,378-389,391-393,395,398-399,411-423,425-439,445,447-448,451-453,455-457
+  s_98cd4e0af37507::t_1260345c14d160 21-27,36-38,42-62,71-73,78-88,101-108,112-119,121,124-128,130-134,138-140,142-149,162,171-172,194-197,200-205,214-217,219-220,240-245,249-256,261-264,269-273,277-300,315-320,342,358,361-366,368,370-372,375,377,390,394,396-397,400-410,424,440-441,446,449-450,454,458
+  s_98cd4e0af37507::t_96e592a839d816 8,74-77,90-94
+  s_98cd4e0af37507::t_3997de82549ec9 218,311-314,442-444
+  s_98cd4e0af37507::t_cc6dcd03286aaa 15
+  s_98cd4e0af37507::t_1699ecea5bc7cc 1-2,4-5,7,9-13,16-20,28-35,39-41,63-70,89,150-161,163-170,173-193,198-199,206-213,221-239,246-248,257-260,265-268,274-276,301-310,321-341,343-357,359-360,367,369,373-374,376
+  s_98cd4e0af37507::t_828590407b1164 123,129
+  s_98cd4e0af37507::t_3b7ba6962f6146 3,6,95-100,109-111,120,122,135-137,141
+megatron/training/arguments.py
+  s_98cd4e0af37507::t_305943f13b14e8 3234-3239
+tests/standalone/test_csa_throughput_cpu.py
+  s_98cd4e0af37507::t_3b7ba6962f6146 110-111,113-114
+  s_98cd4e0af37507::t_cc6dcd03286aaa 108-109,112,115
+megatron/training/training.py
+  s_98cd4e0af37507::t_cc6dcd03286aaa 535,538,540-543
+  s_98cd4e0af37507::t_6d93265ff792b2 536-537
+megatron/core/extensions/sparse_attention/ling_csa_ntp.py
+  s_98cd4e0af37507::t_1260345c14d160 13-18,22-28,98,115-134,157-163,171-180
+  s_98cd4e0af37507::t_7d09d4b55ab1fe 1-12,19-21,29-97,99-114,135-144,146-148,151-152,154-156,164-170,181-184
+  s_98cd4e0af37507::t_cc6dcd03286aaa 145,149-150,153
+megatron/core/transformer/transformer_config.py
+  s_98cd4e0af37507::t_305943f13b14e8 714-722,2653-2656
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "236c5a758ec9fc4092982671beaed3f4998b358b",
+  "prompts": {},
+  "sessions": {
+    "s_98cd4e0af37507": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28ed6-aec6-7683-9eb5-adf327818571",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1260345c14d160": 14,
+    "t_1699ecea5bc7cc": 13,
+    "t_24e43de1b9d2ad": 11,
+    "t_305943f13b14e8": 13,
+    "t_3997de82549ec9": 14,
+    "t_3b7ba6962f6146": 14,
+    "t_433b467fa94e92": 12,
+    "t_60bff0e232cc91": 4,
+    "t_65fd044f1ffffb": 4,
+    "t_6d93265ff792b2": 14,
+    "t_7c7d023153720a": 12,
+    "t_7d09d4b55ab1fe": 13,
+    "t_828590407b1164": 14,
+    "t_89d2f4d1f157f7": 2,
+    "t_96e592a839d816": 14,
+    "t_a730cb8e74cc97": 2,
+    "t_b47cff6cd8c33c": 2,
+    "t_b607eebedbdb7d": 14,
+    "t_ba76eaef7cf999": 10,
+    "t_bb2add59a24a9d": 2,
+    "t_cb8a270a0276fe": 14,
+    "t_cc6dcd03286aaa": 14,
+    "t_ea42eeb47d2bf1": 13,
+    "t_f2a1b89f006bbf": 13,
+    "t_f8a8f09520c431": 14
+  }
+}

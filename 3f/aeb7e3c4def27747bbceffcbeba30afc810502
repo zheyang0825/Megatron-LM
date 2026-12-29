@@ -1,0 +1,28 @@
+megatron/core/transformer/moe/moe_layer.py
+  s_30841fc8bd9c5d::t_1688b16a377484 27,154-164
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_30841fc8bd9c5d::t_6ff3709e8ab9ff 800-915
+megatron/core/transformer/moe/deepep_overlap.py
+  s_30841fc8bd9c5d::t_80f9713d7062d7 83-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "3faeb7e3c4def27747bbceffcbeba30afc810502",
+  "prompts": {},
+  "sessions": {
+    "s_30841fc8bd9c5d": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "452e91d0-54de-4984-9bc2-6b11d8c831fc",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1688b16a377484": 31,
+    "t_6ff3709e8ab9ff": 31,
+    "t_80f9713d7062d7": 31
+  }
+}

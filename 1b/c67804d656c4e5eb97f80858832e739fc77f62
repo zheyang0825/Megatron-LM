@@ -1,0 +1,34 @@
+tests/unit_tests/test_ling_csa_checkpoint.py
+  s_0665ee5ed6437c::t_cc64b8bde97bbe 21-23,46-54,102-115,125-148,150-152
+  s_0665ee5ed6437c::t_9192373efeb6ae 1-20,24-45,55-101,116-124,149,153-154
+megatron/training/checkpointing.py
+  s_0665ee5ed6437c::t_d6a61a70f6ce87 2782-2791,2936-2938
+megatron/training/ling_csa_checkpoint.py
+  s_0665ee5ed6437c::t_d6a61a70f6ce87 1-61
+  s_0665ee5ed6437c::t_eeb586579dfc85 62-73
+megatron/training/arguments.py
+  s_0665ee5ed6437c::t_d6a61a70f6ce87 3240-3242
+tests/test_ling_csa_ntp.py
+  s_0665ee5ed6437c::t_9192373efeb6ae 35-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "1bc67804d656c4e5eb97f80858832e739fc77f62",
+  "prompts": {},
+  "sessions": {
+    "s_0665ee5ed6437c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28f6e-9453-7202-a16f-5a9c7e7c3905",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9192373efeb6ae": 16,
+    "t_cc64b8bde97bbe": 16,
+    "t_d6a61a70f6ce87": 16
+  }
+}

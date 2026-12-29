@@ -1,0 +1,39 @@
+megatron/core/extensions/transformer_engine.py
+  s_b8bd3bef13bd41::t_cfbbd6809729a5 1510-1511,1694-1700
+tests/unit_tests/test_dbfp4.py
+  s_b8bd3bef13bd41::t_d67df5b4172681 61
+  s_b8bd3bef13bd41::t_5c1f9fc165550c 20-24
+  s_b8bd3bef13bd41::t_2dc6f426dd95e2 10-12,51-53,62-64
+  s_b8bd3bef13bd41::t_b2234a23ac6e00 1-9,13-19,25-50,54-60
+tests/unit_tests/test_selective_fp8_regions.py
+  s_b8bd3bef13bd41::t_5c1f9fc165550c 83-93
+megatron/core/asystem/fp8_regions.py
+  s_b8bd3bef13bd41::t_cfbbd6809729a5 62-66,69-79
+megatron/core/extensions/dbfp4.py
+  s_b8bd3bef13bd41::t_2dc6f426dd95e2 39,42-45,78,82,85-107,123-126,148,159-161,185,197-199
+  s_b8bd3bef13bd41::t_b2234a23ac6e00 71-77,122,127-147,163-184
+  s_b8bd3bef13bd41::t_257c2b31692527 1-38,40-41,46-70,79-81,83-84,108-121,149-158,162,186-196,200-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8e5bb0ff47792ba4c6130b7eeaaaa0b2efc3d266",
+  "prompts": {},
+  "sessions": {
+    "s_b8bd3bef13bd41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f9c-bc98-7751-96bb-9f4dd72d59cf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2dc6f426dd95e2": 163,
+    "t_5c1f9fc165550c": 163,
+    "t_b2234a23ac6e00": 163,
+    "t_cfbbd6809729a5": 163,
+    "t_d67df5b4172681": 163
+  }
+}

@@ -1,0 +1,31 @@
+tests/test_dsa_determinism.py
+  s_e38cee9c7389f7::t_d431c45585c4fe 2549-2577
+megatron/core/extensions/sparse_attention/dsa_cudnn_warmup.py
+  s_e38cee9c7389f7::t_1306baca22d779 463-468,470
+megatron/core/extensions/sparse_attention/determinism.py
+  s_e38cee9c7389f7::t_8bc4cef5d6bc84 436-440
+tests/unit_tests/extensions/test_dsa_compressed_indexer.py
+  s_e38cee9c7389f7::t_595fb27c1f1673 3013-3086
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "ae524d3f5d6d9b1ce7bc5da9b6fed02ffa813354",
+  "prompts": {},
+  "sessions": {
+    "s_e38cee9c7389f7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "09718901-b8f1-4c36-baac-21e9848a4dfa",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1306baca22d779": 24,
+    "t_595fb27c1f1673": 24,
+    "t_8bc4cef5d6bc84": 24,
+    "t_d431c45585c4fe": 24
+  }
+}

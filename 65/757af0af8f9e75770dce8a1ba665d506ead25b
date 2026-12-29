@@ -1,0 +1,29 @@
+megatron/core/ssm/kda.py
+  s_89768ff67b92ee::t_cda4d61ca3cba3 60,64-65,149,217,943-946
+  s_89768ff67b92ee::t_545d433a62baf8 956,971
+megatron/core/transformer/transformer_config.py
+  s_89768ff67b92ee::t_cda4d61ca3cba3 2243-2244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "65757af0af8f9e75770dce8a1ba665d506ead25b",
+  "prompts": {},
+  "sessions": {
+    "s_89768ff67b92ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bc2f-87c5-7081-a267-fc604b2efc43",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "卧云 <yyf548747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_179abf0711068d": 5,
+    "t_545d433a62baf8": 3,
+    "t_64df42d7a7541f": 3,
+    "t_be0f11fefe150d": 3,
+    "t_cda4d61ca3cba3": 2
+  }
+}

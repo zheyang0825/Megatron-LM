@@ -1,0 +1,47 @@
+megatron/legacy/fused_kernels/__init__.py
+  s_9c7a29780a98ba::t_f655c449565c46 9-11,15-26
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_9c7a29780a98ba::t_a1425a763177ac 295,300,304-305,307-317,437,648-652,659,662,664,667,682,685-686,690,699-703,4919,4921,4924
+megatron/core/extensions/jit_utils.py
+  s_9c7a29780a98ba::t_93fad13d73c1cb 49-50,68
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_9c7a29780a98ba::t_982d85ca4dab8e 14,18,60-63,78-80,158-161,170-172,178-183,201-203,214-216,252-302,311-317,322-331,333-336,387-397,403
+  s_9c7a29780a98ba::t_9554fd6ccc13c5 344
+megatron/training/initialize.py
+  s_9c7a29780a98ba::t_dfb5ca986e3223 488,491-499,502-504,507-509,512
+megatron/core/extensions/sparse_attention/csrc/fast_topk_v2.cu
+  s_9c7a29780a98ba::t_ac135fd19805f6 15,123-127,129,1435-1438,2082-2095
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_9c7a29780a98ba::t_0c6049170d7565 4928,4972-4987,5084,5089-5217
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_9c7a29780a98ba::t_bfb1f2c4143488 708
+  s_9c7a29780a98ba::t_86c39697bace49 705-707,709-884
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1ffef63d8fd91a0dae2c34a14aec357329ec109f",
+  "prompts": {},
+  "sessions": {
+    "s_9c7a29780a98ba": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "5b56149e-b5be-4f17-a80b-25d92382bd82",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c6049170d7565": 6,
+    "t_86c39697bace49": 6,
+    "t_93fad13d73c1cb": 6,
+    "t_9554fd6ccc13c5": 6,
+    "t_982d85ca4dab8e": 6,
+    "t_a1425a763177ac": 6,
+    "t_ac135fd19805f6": 6,
+    "t_bfb1f2c4143488": 6,
+    "t_dfb5ca986e3223": 6,
+    "t_f655c449565c46": 6
+  }
+}

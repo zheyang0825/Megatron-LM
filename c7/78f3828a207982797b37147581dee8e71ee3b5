@@ -1,0 +1,24 @@
+docs/moe_rank_gmv.md
+  h_1668fb468bb203 84-87,112-114,211-213
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_1668fb468bb203 447-465,531
+megatron/core/transformer/moe/lingep/training.py
+  h_1668fb468bb203 1510-1513
+megatron/core/transformer/transformer_config.py
+  h_1668fb468bb203 2273-2277
+megatron/training/rank_gmv.py
+  h_1668fb468bb203 296-298,335,342
+tests/unit_tests/transformer/moe/test_rank_gmv.py
+  h_1668fb468bb203 93,109-115,327-341,597-600,611-634,682-694,698,801,831-832,872,898,913,931,933
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c778f3828a207982797b37147581dee8e71ee3b5",
+  "prompts": {},
+  "humans": {
+    "h_1668fb468bb203": {
+      "author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  }
+}

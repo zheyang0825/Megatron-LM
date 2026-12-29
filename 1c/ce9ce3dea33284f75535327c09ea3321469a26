@@ -1,0 +1,28 @@
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_a5687f0a6288f1::t_03d45657a08014 505
+megatron/training/arguments.py
+  s_a5687f0a6288f1::t_5eb55d40c85b0d 4404
+megatron/core/transformer/moe/lingep/external_planners.py
+  s_a5687f0a6288f1::t_5bb7064fd90f72 1280,1344,1425
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1cce9ce3dea33284f75535327c09ea3321469a26",
+  "prompts": {},
+  "sessions": {
+    "s_a5687f0a6288f1": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "f2438fe5-28c8-42e5-bce6-92f556818219",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_03d45657a08014": 130,
+    "t_5bb7064fd90f72": 130,
+    "t_5eb55d40c85b0d": 130
+  }
+}

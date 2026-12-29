@@ -1,0 +1,32 @@
+megatron/core/fusions/fused_attnres.py
+  h_4728c394d6ee66 9,72-81,89,102-103,112-113,126-127,139-144,201-202,218-222,231-233,304-306,320-326,340-345,347-351,353-369,378,389-391,397,406-408,417-421,427-431,491-492,513-514,536-539,558-568,571-572,591-592,603,610-612,625-626,633,636-637,640,656-657,662,665-666,668,680-682,698-699,710-717,720-721,736-738,747
+megatron/core/transformer/attention_residual.py
+  h_4728c394d6ee66 962-963,971-973,996-997,1009-1010,1033-1036
+megatron/core/transformer/looped_decoder.py
+  h_4728c394d6ee66 104-112,183-195
+megatron/core/transformer/transformer_block.py
+  h_4728c394d6ee66 26,37,460-479,535-555,1195-1197,1220-1229,1305-1308
+megatron/core/transformer/transformer_config.py
+  h_4728c394d6ee66 67-69
+megatron/core/transformer/transformer_layer.py
+  h_4728c394d6ee66 652-653,670-672,680-686,837-840,856-858,866,939-940,993-994,1076-1079,1185,1357-1359,1435-1436
+megatron/training/arguments.py
+  h_4728c394d6ee66 1575-1577
+tests/test_looped_decoder.py
+  h_4728c394d6ee66 81-93,230-239
+tests/unit_tests/fusions/test_fused_attnres.py
+  h_4728c394d6ee66 43-89
+tests/unit_tests/transformer/test_looped_transformer_block.py
+  h_4728c394d6ee66 33,42,49,68-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e12c0ae451c005743558ba19f5498c43c8f4baed",
+  "prompts": {},
+  "humans": {
+    "h_4728c394d6ee66": {
+      "author": "jiangxiaowen.jxw <jiangxiaowen.jxw@U-F496F3QH-1956.local>"
+    }
+  }
+}

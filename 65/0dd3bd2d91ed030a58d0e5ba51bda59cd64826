@@ -1,0 +1,62 @@
+megatron/training/arguments.py
+  s_b195687a00f371::t_35cffa428e41bb 4765-4772
+tests/unit_tests/test_ada_cp_plan.py
+  s_b195687a00f371::t_c3fec65a6c54d8 1831-1833,1855
+  s_b195687a00f371::t_3ce2b5896c3b24 1209-1211,1231,1244,1258,1271,1281,1776-1830,1834-1854,1856-1908
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_b195687a00f371::t_dd773bf72151c6 221,4826,4859-4863,4890-4899,4911-4980,5344,5423,5430
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_b195687a00f371::t_9aa0ac8e2b7992 95,386-418,451
+tests/unit_tests/transformer/test_dsa_ada_cp.py
+  s_b195687a00f371::t_879151c5ac27f2 2084-2086
+  s_b195687a00f371::t_541dbd46626b10 2079-2083,2087-2302
+megatron/core/transformer/transformer_config.py
+  s_b195687a00f371::t_65d5cc4f7a240b 720-730,4398-4402,4484-4494
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_b195687a00f371::t_7cedb5c3b983f2 34,37,77-87,2036-2067,2076,2156-2239,2260-2261,2281-2364
+  s_250b25b82965c9::t_cdf6eb5d26bada 2365-2366
+megatron/core/extensions/transformer_engine.py
+  s_b195687a00f371::t_6031479db96660 1039,1527
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_b195687a00f371::t_512364d435c974 163-170,271,314,354,371,1097,1100,1119-1132,1726,1744
+megatron/core/models/gpt/gpt_model.py
+  s_b195687a00f371::t_eefb97d5ad901b 2180,2192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "650dd3bd2d91ed030a58d0e5ba51bda59cd64826",
+  "prompts": {},
+  "sessions": {
+    "s_250b25b82965c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a8b5-77d0-7700-b346-fa52eeaaa73a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_b195687a00f371": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47ef2ed2-7d1e-4079-80ef-1644f5f850de",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_35cffa428e41bb": 74,
+    "t_3ce2b5896c3b24": 74,
+    "t_512364d435c974": 74,
+    "t_541dbd46626b10": 74,
+    "t_6031479db96660": 74,
+    "t_65d5cc4f7a240b": 74,
+    "t_7cedb5c3b983f2": 74,
+    "t_879151c5ac27f2": 74,
+    "t_9aa0ac8e2b7992": 74,
+    "t_c3fec65a6c54d8": 74,
+    "t_dd773bf72151c6": 74,
+    "t_eefb97d5ad901b": 74
+  }
+}

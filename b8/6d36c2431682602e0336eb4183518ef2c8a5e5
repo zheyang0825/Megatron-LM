@@ -1,0 +1,30 @@
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_07354bf8c2d812::t_a70428b1df3831 1024-1036
+  s_07354bf8c2d812::t_fe778494de8298 764-786
+megatron/core/extensions/sparse_attention/determinism.py
+  s_07354bf8c2d812::t_917a4ac212e6a0 607-608
+megatron/core/extensions/jit_utils.py
+  s_07354bf8c2d812::t_4eb34c18ed15ae 51,53,70-76
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_07354bf8c2d812::t_4eb34c18ed15ae 331-336
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b86d36c2431682602e0336eb4183518ef2c8a5e5",
+  "prompts": {},
+  "sessions": {
+    "s_07354bf8c2d812": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba98-8716-7a21-bf05-9c41a959eb03",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4eb34c18ed15ae": 8,
+    "t_fe778494de8298": 8
+  }
+}

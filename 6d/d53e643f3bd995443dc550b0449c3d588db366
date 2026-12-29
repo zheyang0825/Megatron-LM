@@ -1,0 +1,14 @@
+tests/unit_tests/transformer/moe/test_mxfp8_weight_2d_moe_cuda.py
+  h_92c7f15f5e2db7 23,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "6dd53e643f3bd995443dc550b0449c3d588db366",
+  "prompts": {},
+  "humans": {
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    }
+  }
+}

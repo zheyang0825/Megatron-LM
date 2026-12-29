@@ -1,0 +1,49 @@
+megatron/core/models/vision/qwen3_vit_model.py
+  s_416879418d52d2::t_baefbcac4230f0 19,57-101,1263-1270,1274-1276,1284-1285,1308,1310
+tests/unit_tests/models/test_qwen3_vit_local_merger_cp.py
+  s_416879418d52d2::t_005fa9513a624f 168
+tests/unit_tests/models/test_qwen3_vit_reorder_cpu.py
+  s_416879418d52d2::t_d74db49f629b91 14,188-190,193,216,238,324-326,330-373
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "5aedb1b327ba10d72c1c1e76a63191ad63cbf840",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    },
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    },
+    "h_7615000277fe62": {
+      "author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    },
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    },
+    "h_e08869d2f317ec": {
+      "author": "泽艎 <zhenghuihuang.zhh@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  }
+}

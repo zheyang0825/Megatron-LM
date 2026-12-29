@@ -1,0 +1,23 @@
+docs/moe_scheduler_lingep.md
+  s_cb3aadc5a7d0ac::t_d8af9bfbe31087 113-117,122-124
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_cb3aadc5a7d0ac::t_061f907d2eac3a 357-358,360,373,379-392,396,398
+megatron/core/transformer/moe/lingep/training.py
+  s_cb3aadc5a7d0ac::t_cc13dfd3e45190 418-427,1268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "b0257bd3af663ac009472785e8309b3540267220",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

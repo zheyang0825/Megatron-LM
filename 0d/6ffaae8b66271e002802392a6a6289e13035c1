@@ -1,0 +1,52 @@
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_bea73bf63e0218::t_ca4183b11b8830 1242-1267,1270-1271,1279,1488-1497,1718-1729,1735-1736,1965-1969
+  s_bea73bf63e0218::t_88bb0eefc407c9 1268-1269,1272-1278,1280-1287
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_bea73bf63e0218::t_22ed156fb0b798 4876-4881
+  s_bea73bf63e0218::t_2dba148c0dc3e2 4882-4888,4891-4899
+megatron/core/parallel_state.py
+  s_e38cee9c7389f7::t_d4a9e7eb5c57a3 234-238,620
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_bea73bf63e0218::t_041149d7fd2839 162-163,181-182,184-189,229-261,273-278
+tests/unit_tests/extensions/test_dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_97d5e09a94523d 439,1031-1147,1322,1324-1327,1676,1678
+megatron/core/extensions/sparse_attention/dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_d40fa4b340c710 41,378-379,384,387-389,397,399,410,421,427,444,467,476-540,600,605,609-610,614-615,633-634,649,667-669,675-679,681-683,690,694,711-712,735,754-756,773-778,789,793-794,802-803,810,814,821,826-827,832,892,913-914,938-939,952-953
+megatron/core/extensions/transformer_engine.py
+  s_bea73bf63e0218::t_bfc97ca605b873 1039,1233-1239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0d6ffaae8b66271e002802392a6a6289e13035c1",
+  "prompts": {},
+  "sessions": {
+    "s_bea73bf63e0218": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9cf5f495-75ba-4f67-993d-762f7c11c3e9",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_e38cee9c7389f7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "09718901-b8f1-4c36-baac-21e9848a4dfa",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_041149d7fd2839": 40,
+    "t_22ed156fb0b798": 40,
+    "t_2dba148c0dc3e2": 40,
+    "t_88bb0eefc407c9": 40,
+    "t_97d5e09a94523d": 40,
+    "t_bfc97ca605b873": 40,
+    "t_ca4183b11b8830": 40,
+    "t_d40fa4b340c710": 40,
+    "t_d4a9e7eb5c57a3": 41
+  }
+}

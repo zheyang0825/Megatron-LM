@@ -1,0 +1,24 @@
+tests/standalone/benchmark_dsa_first_step.py
+  s_87327d032b5848::t_378611f0dfe26f 14-17,35,37,39,41-45,80,83-86,99-104,114
+  s_87327d032b5848::t_b4c368faf6f00a 1-13,18-34,36,40,46-79,81-82,87-98,105-113,115-117
+  s_87327d032b5848::t_b5c46a67482422 38
+docs/dsa_csa_first_step.md
+  s_87327d032b5848::t_b5c46a67482422 14-15
+  s_87327d032b5848::t_a56ef0d7d19809 1-13,16-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "47c236bc8536bac92e79f87492a7b1f5badb13e2",
+  "prompts": {},
+  "sessions": {
+    "s_87327d032b5848": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282b3-bb8d-7a23-ab73-186e881a6cb3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+megatron/core/extensions/sparse_attention/triton_kernel.py
+  s_d881782059b826::t_c48c7edbb8a122 189
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_d881782059b826::t_c48c7edbb8a122 347
+  s_d881782059b826::t_b19e677734a522 1,371-391
+  s_d881782059b826::t_7178da7637e0c1 392-393
+megatron/core/fusions/multi_rope_cat_fusion.py
+  s_d881782059b826::t_c48c7edbb8a122 256-257,261,379,480
+  s_d881782059b826::t_0d076db2901129 258-260
+megatron/core/extensions/jit_utils.py
+  s_d881782059b826::t_0d076db2901129 3,34-35,37-44,52,54-55
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_d881782059b826::t_c48c7edbb8a122 12,82-85,146-149,158,195-196
+tests/unit_tests/test_fwd_bwd_jit_optimizations.py
+  s_d881782059b826::t_ac1832fe8a6fa5 174,184-188,305-306,334-338
+  s_d881782059b826::t_cd36b1b6475b94 1,4,6,130,140-173,175-183,189-191,240-246,249-261,264-267,270-271,283-304,307-333,339,347
+aci_pipeline/config.yaml
+  s_d881782059b826::t_c48c7edbb8a122 206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f418960332fbc4b1a48b557c8343bd11edc20412",
+  "prompts": {},
+  "sessions": {
+    "s_d881782059b826": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a288cc-abe0-77a3-b456-97f752cdfcd0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0d076db2901129": 4,
+    "t_ac1832fe8a6fa5": 4,
+    "t_b19e677734a522": 4,
+    "t_c48c7edbb8a122": 4,
+    "t_cd36b1b6475b94": 4
+  }
+}

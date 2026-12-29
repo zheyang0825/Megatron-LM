@@ -1,0 +1,107 @@
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_d7de0af3a0ca50::t_441b14219e327d 752
+  s_d7de0af3a0ca50::t_3ee88e6cfa20d0 73-81,136,138-139,586,681,801,807,826-830
+  h_11c2160c4efe2b 41-46,85-86,88-89,92-94,137,140-160,162,180-182,185,195-205,206-225,240-241,244,480-481,486-488,582-583,809-810,836-837,878,901,1041-1042,1071,1486-1493,1605,1694,1698
+  s_d7de0af3a0ca50::t_71aba6e0b84b98 174-175,471-473,475-479,484
+megatron/core/transformer/moe/lingep/overlap.py
+  s_d7de0af3a0ca50::t_0236814a090864 69-73,150-160
+  s_d7de0af3a0ca50::t_35fac438ba835e 116,180,198,224,238
+  h_11c2160c4efe2b 1-68,74-115,117-142,143-149,161-179,181-197,199-223,225-237,239
+tests/unit_tests/transformer/moe/test_lingep_pull_to_source.py
+  h_11c2160c4efe2b 15-16,19-20,23-28,34-36,59-64,73,80-82,87,93-99,106-116,118-121,125-126,131-141,159,181,185-187,189-190,192,195-197,199-204,210-215,218,220,224-226,228,238,254-255
+  s_d7de0af3a0ca50::t_de436889e159fb 129,179,249
+megatron/training/yaml_arguments.py
+  h_11c2160c4efe2b 422,424
+megatron/core/transformer/moe/lingep/calibration.py
+  h_11c2160c4efe2b 30,34,43,45,51,53
+tests/unit_tests/transformer/moe/test_lingep_fp8_transport.py
+  h_11c2160c4efe2b 51,54,56-62,131-134,161-163,166-169,175,181
+megatron/core/transformer/moe/moe_scheduler.py
+  h_11c2160c4efe2b 31-40,865-872,879
+tests/unit_tests/transformer/moe/lingep/test_flexible_gemm.py
+  h_11c2160c4efe2b 29-33,35-36
+megatron/core/transformer/moe/lingep/training.py
+  s_d7de0af3a0ca50::t_1963b301ad6c65 303,1286
+  h_11c2160c4efe2b 30-31,146,152-172,192,237-238,247,253,261-266,268,272-280,308-309,311,331-340,345,347,349,361,367,384-385,387,405,407,411-413,417-433,449-453,481,502-511,513-519,521,849,1129,1134,1136,1139-1141,1145,1155-1156,1185,1216-1217,1251-1255,1269-1270,1272,1287-1290,1305,1307,1309,1311,1324-1332,1337-1338,1341-1342,1344,1347-1348,1430,1446-1449,1451-1452,1454,1499,1504,1517
+  s_d7de0af3a0ca50::t_3bf832fe816bc3 40,59,236,341,373,476,1127,1137-1138,1143,1308,1334,1453,1505
+megatron/training/arguments.py
+  s_d7de0af3a0ca50::t_0ce6081e746e07 4372-4374,4377,4389-4390
+  h_11c2160c4efe2b 4357-4359,4364,4370-4371,4375-4376,4378-4388,4391-4399
+tests/unit_tests/transformer/moe/test_lingep_dispatch_overlap.py
+  h_11c2160c4efe2b 48-51,77,82,86-87
+megatron/core/transformer/moe/lingep/prefetch_schedule.py
+  h_11c2160c4efe2b 66,75-76,105,117-118,244,248,281,288,308-309
+megatron/core/profiling.py
+  h_11c2160c4efe2b 199,212
+docs/moe_scheduler_lingep.md
+  s_d7de0af3a0ca50::t_df8ec0cf7c1158 22,43
+  s_d7de0af3a0ca50::t_f7a48b8431242b 18,37,39-40,44,114,157-159
+  h_11c2160c4efe2b 8-10,13-17,19-21,23-30,36,38,41-42,45-49,90-100,123-126,174-178
+tests/unit_tests/transformer/moe/lingep/test_prefetch_execution.py
+  h_11c2160c4efe2b 89,105,112,116,173
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  h_11c2160c4efe2b 81,83,86,96,105,131,134,143-148,150,152-166,169-170,215-216,227-228,230-234,240-245,248-250,252,348,381,512,516-518,520-525,529-530,533,562-565,569,573-578,580,583-584,586,590-592,594-595,598,602-612,615,631-633,654-655,658-660,670-671,679,684,686-689,692,699-700,702,704,713,718-719,721-722,796,947
+  s_d7de0af3a0ca50::t_9f6c5117cb92aa 570-571,581-582,587-588,685,690
+  s_d7de0af3a0ca50::t_839049cb76e3e8 481
+  s_d7de0af3a0ca50::t_54ed600b198f63 149,151,229,618,641
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_d7de0af3a0ca50::t_5ee228d467ffae 292-328
+  h_11c2160c4efe2b 88,142-143,145-146,148-150,153-156,159-162,165,167-170,175-177,184-188,199-250,265-291,330,337,591,1955-1959,1962,1982,1985,1995,1997,1999,2013-2018,2020,2022-2036,2038-2039,2042,2061-2062,2315-2316,2318-2319,2323,2354-2355,2357-2373
+  s_d7de0af3a0ca50::t_8747555e63eb66 329
+  s_d7de0af3a0ca50::t_6b16cb7145adb0 144,151,189-190,251-264,344-346,348-349,352-353,356-358,586-587,589-590,592-593,1954,1984,2019,2021
+  s_d7de0af3a0ca50::t_af1469fdfb9e45 191,1155
+megatron/core/pipeline_parallel/schedules.py
+  h_11c2160c4efe2b 61-63,1616-1618,1657,1739-1741
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  h_11c2160c4efe2b 276-280,291
+tests/unit_tests/transformer/moe/test_lingep_arena_transport.py
+  s_d7de0af3a0ca50::t_cc62c05b181ff4 36-37,364-365,375,377,379,381,504,511-512,524-526,531,533-534
+  h_11c2160c4efe2b 18-19,24-26,106,108-109,112-114,197-198,203-204,367,373,376,378,380,505-510,513,520-522,527-530,532
+tests/unit_tests/transformer/moe/test_lingep_online_calibration.py
+  h_11c2160c4efe2b 70,73-74,80,83,85,310,325-326,345,383,386
+megatron/core/transformer/moe/README.md
+  s_d7de0af3a0ca50::t_0052191053f444 208
+  h_11c2160c4efe2b 187-207
+tests/unit_tests/transformer/moe/test_lingep_fp4_transport.py
+  h_11c2160c4efe2b 112-114,139,146-148,150,153,156
+  s_d7de0af3a0ca50::t_e0e7ed208e2c60 392-406,412,420-424,453-455,458
+megatron/core/transformer/transformer_config.py
+  s_d7de0af3a0ca50::t_3669d32560f27b 3718,3723
+  s_d7de0af3a0ca50::t_30ab317ae51aa5 1765-1766,1772,1786-1787
+  h_11c2160c4efe2b 1750-1752,1756,1762-1763,1768-1769,1771,1774-1775,1777-1778,1780-1781,1783-1784,1789-1790,1795-1796,1798-1799,1801-1802,3260-3290,3304-3307,3317-3318,3323-3326,3715,3722,3724-3725,3729,3731
+tests/unit_tests/transformer/moe/lingep/test_prefetch_schedule.py
+  h_11c2160c4efe2b 13,16,60,74-79,90,97,142,147-148,150,162,164,170,191,194,196-197
+megatron/core/transformer/moe/fused_moe_expert.py
+  h_11c2160c4efe2b 1589-1591,1600
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "30fa4065ac5237c7b04bc0b02e028866286d4023",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "sessions": {
+    "s_d7de0af3a0ca50": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "1ece7477-c224-4ae1-8a25-739e617d43e3",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_33aa3ec5c08ef9": 17,
+    "t_56b124a4cbf537": 17,
+    "t_67861a7f2575c6": 17,
+    "t_9178dbe0ddf189": 17,
+    "t_be26dbbea5d529": 17,
+    "t_dd2fce767e7107": 17,
+    "t_e0e7ed208e2c60": 17,
+    "t_ea7746c799477f": 17
+  }
+}

@@ -1,0 +1,25 @@
+docs/lingep_paper_archive/TODO_optimizations_and_paper_fixes.md
+  s_b11c3a70af1265::t_701c21ad43d506 185-193
+docs/lingep_paper_archive/experiments/E2_planner_comparison.md
+  s_b11c3a70af1265::t_838a84dd236f42 117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "9a4d97907b747ab84e3ebb9040c77ba4acae1f1f",
+  "prompts": {},
+  "sessions": {
+    "s_b11c3a70af1265": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "57582a05-ade9-49eb-a5ae-952206d83691",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_701c21ad43d506": 111,
+    "t_838a84dd236f42": 111
+  }
+}

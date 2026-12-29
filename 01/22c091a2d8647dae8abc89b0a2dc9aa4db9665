@@ -1,0 +1,29 @@
+tests/unit_tests/transformer/test_expert_weight_precision.py
+  s_b8bd3bef13bd41::t_435924a83b4a0d 88
+  s_b8bd3bef13bd41::t_73e27b524c0404 1,70-87,89-103
+  s_b8bd3bef13bd41::t_c9375ccfc858f0 104
+megatron/core/extensions/transformer_engine.py
+  s_b8bd3bef13bd41::t_9fe21df56e120e 1548-1552,1684-1694
+  s_b8bd3bef13bd41::t_31f267b7d65260 1695
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0122c091a2d8647dae8abc89b0a2dc9aa4db9665",
+  "prompts": {},
+  "sessions": {
+    "s_b8bd3bef13bd41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f9c-bc98-7751-96bb-9f4dd72d59cf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_435924a83b4a0d": 137,
+    "t_73e27b524c0404": 137,
+    "t_9fe21df56e120e": 137
+  }
+}

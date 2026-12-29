@@ -1,0 +1,18 @@
+megatron/core/pipeline_parallel/p2p_communication.py
+  h_283ce2169356b7 481-482,614,624
+megatron/training/training.py
+  h_283ce2169356b7 1920-1924
+tests/unit_tests/pipeline_parallel/test_bootstrap_communicators.py
+  h_283ce2169356b7 3-4,36,44,1036-1207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "73f6f19af143c536bcecc74f6604a708f6da57e0",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

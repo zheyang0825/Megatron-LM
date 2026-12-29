@@ -1,0 +1,25 @@
+examples/lingep_paper/staged_paper_10load.yaml
+  s_b11c3a70af1265::t_b176b985044718 174,176,184
+docs/lingep_paper_archive/scripts/run_e1_sweep_b200.sh
+  s_b11c3a70af1265::t_59bdaf66036936 112,122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b1c4a001c5ea84ed3124f761f4fafeaa06086a31",
+  "prompts": {},
+  "sessions": {
+    "s_b11c3a70af1265": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "57582a05-ade9-49eb-a5ae-952206d83691",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_59bdaf66036936": 99,
+    "t_b176b985044718": 99
+  }
+}

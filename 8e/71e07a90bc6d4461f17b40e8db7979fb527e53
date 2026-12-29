@@ -1,0 +1,31 @@
+tests/unit_tests/test_mxfp8_weight_2d_grouped_update.py
+  s_416879418d52d2::t_566a5dc66bb539 137-138,142-143,219-220,265,268
+  s_416879418d52d2::t_02bd4df542b2f7 210-212,235-236,252-255
+  s_416879418d52d2::t_428e4ecb87820f 59,67,131-136,139-141,144-153,213-214,224,227,264,266-267,269-271,285-287
+megatron/core/fp8_utils.py
+  s_416879418d52d2::t_1593159300f982 211-213
+  s_416879418d52d2::t_495314b2b2769b 4,195-210,214-231,244,251-252,254,270-271,287,296,298-301
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8e71e07a90bc6d4461f17b40e8db7979fb527e53",
+  "prompts": {},
+  "sessions": {
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02bd4df542b2f7": 172,
+    "t_1593159300f982": 172,
+    "t_428e4ecb87820f": 172,
+    "t_495314b2b2769b": 172,
+    "t_566a5dc66bb539": 172
+  }
+}

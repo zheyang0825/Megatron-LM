@@ -1,0 +1,49 @@
+tests/standalone/test_kda_node_reduce_overlap_cpu.py
+  s_3c311e2111baef::t_e984adaa3e3417 6-7,292-304,309-343
+  s_3c311e2111baef::t_0c36e88f305c04 305-308
+  s_3c311e2111baef::t_8d680b303ded3c 143-144,164-166,201-226,266-267
+  s_3c311e2111baef::t_1059ceba565236 1-5,8-142,145-163,167-200,227-265,268-291,344-347
+docs/kda_in_proj_node_grad_sharding.md
+  s_3c311e2111baef::t_0c36e88f305c04 27,32-33,86-114,189-191
+megatron/training/arguments.py
+  s_3c311e2111baef::t_195f7801b101ec 857-858,3712-3714
+tests/unit_tests/distributed/test_kda_node_grad.py
+  s_3c311e2111baef::t_5df2bc1bfdeeca 67,85,356-361
+tests/standalone/test_kda_node_reduce_overlap_cuda.py
+  s_3c311e2111baef::t_92bb13f462b277 1-24,26-32,34-59,63-67,69-109
+  s_3c311e2111baef::t_8d680b303ded3c 60-62
+  s_3c311e2111baef::t_5df2bc1bfdeeca 25,33,68
+megatron/core/optimizer/optimizer_config.py
+  s_3c311e2111baef::t_f70a7fd9ba643b 302-303
+  s_3c311e2111baef::t_195f7801b101ec 294-295
+megatron/core/distributed/node_grad_accumulator.py
+  s_3c311e2111baef::t_195f7801b101ec 25-27,91,113-115,134-135,139-140,146-147,164-178,242,282,315,382,393-405,411-428,431,436-439,446-447,527,551,554-559,588
+tests/standalone/test_kda_node_grad_validation_cpu.py
+  s_3c311e2111baef::t_e984adaa3e3417 181,194,211,215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "667dfe70d7c1db74400f294cfade713888d46d59",
+  "prompts": {},
+  "sessions": {
+    "s_3c311e2111baef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-eaa1-7a21-b6b3-c995fad3f7ff",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c36e88f305c04": 56,
+    "t_1059ceba565236": 56,
+    "t_195f7801b101ec": 56,
+    "t_5df2bc1bfdeeca": 56,
+    "t_8d680b303ded3c": 56,
+    "t_92bb13f462b277": 56,
+    "t_e984adaa3e3417": 56,
+    "t_f70a7fd9ba643b": 56
+  }
+}

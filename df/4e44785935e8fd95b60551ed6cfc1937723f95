@@ -1,0 +1,26 @@
+docs/lingep_paper_archive/data/e1_4_gmv_sweep_summary.json
+  h_11c2160c4efe2b 1-2762
+docs/lingep_paper_archive/data/offline_real_pretrain_98544_98546.json
+  h_11c2160c4efe2b 1-236
+docs/lingep_paper_archive/experiments/E1_end_to_end_main.md
+  h_11c2160c4efe2b 3,41,64-85,95
+docs/lingep_paper_archive/experiments/E2_planner_comparison.md
+  h_11c2160c4efe2b 3,9,62-63,71,81
+docs/lingep_paper_archive/figures/Fig02_e2e_synthetic_gmv_sweep.md
+  h_11c2160c4efe2b 4-5,32
+docs/lingep_paper_archive/figures/Fig03_planner_offline_and_tradeoff.md
+  h_11c2160c4efe2b 4-5,28
+docs/lingep_paper_archive/scripts/parse_e1_sweep.py
+  h_11c2160c4efe2b 36,38,55-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "df4e44785935e8fd95b60551ed6cfc1937723f95",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

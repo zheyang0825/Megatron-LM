@@ -1,0 +1,33 @@
+megatron/core/transformer/yoco_shared_window.py
+  s_eb17bd42d3acdc::t_c64fa2c6295f61 1754-1759,1761-1762
+  s_eb17bd42d3acdc::t_e2310c397ee655 411-450,506-507,602-610,1740,1748,1753,1760
+megatron/training/checkpointing.py
+  s_eb17bd42d3acdc::t_f1b48857fd0147 927-931
+tools/checkpoint/convert_mla_to_mlaa_dcp.py
+  s_eb17bd42d3acdc::t_5057445705850a 10,996-1003
+tests/standalone/test_yocs_v16.py
+  s_eb17bd42d3acdc::t_df5c61b489cbc4 346-496
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1f2fbced9089b98e3f4f994a8b21061da95db505",
+  "prompts": {},
+  "sessions": {
+    "s_eb17bd42d3acdc": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "dcf49537-50bb-4134-b337-c5a78319bf49",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5057445705850a": 14,
+    "t_c64fa2c6295f61": 14,
+    "t_df5c61b489cbc4": 14,
+    "t_e2310c397ee655": 14,
+    "t_f1b48857fd0147": 14
+  }
+}

@@ -1,0 +1,28 @@
+aci_pipeline/config.yaml
+  h_1bc82c4a2bb6e9 186
+aci_pipeline/prepare_dsa_cudnn.sh
+  h_1bc82c4a2bb6e9 10,12
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  h_1bc82c4a2bb6e9 233-234
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  h_1bc82c4a2bb6e9 33-38,181-185
+megatron/core/extensions/transformer_engine.py
+  h_1bc82c4a2bb6e9 1191-1196,1198-1203
+tests/test_dsa_global_kl_cp_overlap.py
+  h_1bc82c4a2bb6e9 48,120,134-135,137,151,164,169-177,193,207
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  h_1bc82c4a2bb6e9 388
+tests/unit_tests/extensions/test_dsa_cp_fp32_reduce_scatter.py
+  h_1bc82c4a2bb6e9 83-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "71b0f7331e96a164b6119312dd5d2c998b58f065",
+  "prompts": {},
+  "humans": {
+    "h_1bc82c4a2bb6e9": {
+      "author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

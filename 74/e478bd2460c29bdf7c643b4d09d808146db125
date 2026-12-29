@@ -1,0 +1,37 @@
+megatron/core/transformer/moe/lingep/training.py
+  s_9c195783609123::t_9bea1cac71be98 21-39,243-282,285-286,289-300,401-417
+megatron/core/transformer/moe/lingep/cold_bind.py
+  s_9c195783609123::t_63191b9bed73c5 1-181
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_9c195783609123::t_2ff92e1e57bdb5 12,30-42
+megatron/core/transformer/transformer_config.py
+  s_9c195783609123::t_4e4823c3f23f6b 3697,3699
+megatron/core/transformer/moe/experts.py
+  s_9c195783609123::t_31218980883ae4 2652-2669
+megatron/core/transformer/moe/lingep/config.py
+  s_9c195783609123::t_86f3bd516de623 1-328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "74e478bd2460c29bdf7c643b4d09d808146db125",
+  "prompts": {},
+  "sessions": {
+    "s_9c195783609123": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "fd8112a8-2a2c-4e4f-a54d-f23021d3161a",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_2ff92e1e57bdb5": 2,
+    "t_31218980883ae4": 2,
+    "t_4e4823c3f23f6b": 2,
+    "t_63191b9bed73c5": 2,
+    "t_86f3bd516de623": 2,
+    "t_9bea1cac71be98": 2
+  }
+}

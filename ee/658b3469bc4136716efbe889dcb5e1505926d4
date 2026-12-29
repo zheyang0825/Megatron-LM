@@ -1,0 +1,41 @@
+megatron/core/distributed/param_and_grad_buffer.py
+  s_de3775c0219764::t_4e02b6cd937e67 1212-1216,1235,1241,1346,1433-1434,1448,1472
+megatron/core/optimizer/elr.py
+  s_de3775c0219764::t_42233ee30a0324 1-309
+megatron/core/optimizer/layer_wise_muon.py
+  s_de3775c0219764::t_6f0063e15f140a 60-62,1765-1767,1925-1933,2256,2260-2262
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_de3775c0219764::t_b999dac38b3535 186,188-189,206-207,211-218,291-293,406-409,417-419,547-555
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_de3775c0219764::t_77c468ac370ecd 1190-1193,1452-1457,1633-1641,1829
+megatron/core/transformer/moe/moe_layer.py
+  s_de3775c0219764::t_64d398fb8801ce 528-536,1615-1619,1637,1642-1648
+megatron/core/transformer/transformer_config.py
+  s_de3775c0219764::t_2ac5362fc8c5d2 1826-1828
+megatron/training/arguments.py
+  s_de3775c0219764::t_8cc754edff415b 2563-2570
+megatron/training/checkpointing.py
+  s_de3775c0219764::t_313b30f924210c 109-115
+megatron/training/training.py
+  s_de3775c0219764::t_54a134fef56f19 2287-2294
+tests/unit_tests/distributed/test_param_and_grad_buffer.py
+  s_de3775c0219764::t_52b8308b56df1b 568-596
+tests/unit_tests/test_ling4_elr.py
+  s_de3775c0219764::t_baae979fed029e 1-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ee658b3469bc4136716efbe889dcb5e1505926d4",
+  "prompts": {},
+  "sessions": {
+    "s_de3775c0219764": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2801f-ab6c-7a81-9481-86909f44a1aa",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

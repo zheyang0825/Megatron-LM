@@ -1,0 +1,22 @@
+tests/standalone/test_kda_node_reduce_overlap_cpu.py
+  s_3c311e2111baef::t_b58904a7a752e6 96-101,109-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e3ee21dc55b48c570e9901675139f7564087df53",
+  "prompts": {},
+  "sessions": {
+    "s_3c311e2111baef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-eaa1-7a21-b6b3-c995fad3f7ff",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b58904a7a752e6": 58
+  }
+}

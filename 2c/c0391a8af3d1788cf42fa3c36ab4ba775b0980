@@ -1,0 +1,33 @@
+megatron/core/parallel_state.py
+  h_283ce2169356b7 149-203,586-587,984-985,992-994,1009-1016,1018-1024,1027-1034,1375-1383,1385-1395,2557-2568,2602-2607,2667-2672,2674-2675,2677,2789-2877
+megatron/training/arguments.py
+  h_283ce2169356b7 3778-3781,3959-3967
+megatron/training/initialize.py
+  h_283ce2169356b7 663-670
+tests/unit_tests/test_share_same_member_process_groups.py
+  h_283ce2169356b7 1-408
+megatron/training/yaml_arguments.py
+  h_283ce2169356b7 452
+tests/unit_tests/pipeline_parallel/test_nccl_rma_big_window.py
+  h_283ce2169356b7 1-320,322-327
+  h_283ce2169356b7 321
+megatron/core/model_parallel_config.py
+  h_283ce2169356b7 319-325
+megatron/core/pipeline_parallel/packet_shared_pools.py
+  h_283ce2169356b7 23,31-151,376-378,390-399,402-408,486-487,513-595,618-620
+megatron/core/pipeline_parallel/nccl_rma_window.py
+  h_283ce2169356b7 1-682
+megatron/core/pipeline_parallel/schedules.py
+  h_283ce2169356b7 229,233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2cc0391a8af3d1788cf42fa3c36ab4ba775b0980",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

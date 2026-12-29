@@ -1,0 +1,22 @@
+megatron/core/pipeline_parallel/schedules.py
+  h_11c2160c4efe2b 61-62,65,1618-1620,1622-1623,1662,1744-1746,1748-1749
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_11c2160c4efe2b 135-143,163,219,226
+megatron/core/transformer/moe/lingep/training.py
+  h_11c2160c4efe2b 37
+megatron/training/arguments.py
+  h_11c2160c4efe2b 1665-1666,1668
+megatron/training/yaml_arguments.py
+  h_11c2160c4efe2b 430-431,433
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "bb5334733ed36f3f420f2a699b3d8aa11cc5dd8d",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

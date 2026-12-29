@@ -1,0 +1,31 @@
+megatron/core/dist_checkpointing/strategies/cached_metadata_filesystem_reader.py
+  s_e99368a5400536::t_62e9526dd14f4a 18,82-86,94,98-99,101-103
+megatron/core/dist_checkpointing/strategies/fast_filesystem_reader.py
+  s_af86e129b7cabd::t_bbf885a4425973 589,597,600-601,622-623
+tests/unit_tests/dist_checkpointing/test_startup_timing.py
+  s_e99368a5400536::t_eb189199263820 23-26,43-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "672edf6fc6c2d8b457a9482e94cf8b7a1531497c",
+  "prompts": {},
+  "sessions": {
+    "s_af86e129b7cabd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29bc5-9ea9-7403-b1d3-fa6ad774ace0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "qiukaida.qkd <qiukaida.qkd@antgroup.com>"
+    },
+    "s_e99368a5400536": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1e6-31b7-7a30-a826-7de2f27f462a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "qiukaida.qkd <qiukaida.qkd@antgroup.com>"
+    }
+  }
+}

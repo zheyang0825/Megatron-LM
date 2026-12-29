@@ -1,0 +1,63 @@
+megatron/core/extensions/transformer_engine.py
+  s_bea73bf63e0218::t_be91642f42bf8e 1038,1090-1100
+megatron/training/arguments.py
+  s_bea73bf63e0218::t_447fd6cd5a983f 3200-3205
+  s_bea73bf63e0218::t_0a0d13057d4f86 3199
+megatron/core/extensions/sparse_attention/dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_18cf148edea025 1-17,21-23,26-27,29-34,36-38,117,131,133-302,306-343,347-401,507-509,511-529,532-535,542,546-553,556-561,563-570,586-595
+  s_bea73bf63e0218::t_2509017ca78d72 344-346
+  s_bea73bf63e0218::t_3204ec6c4177ac 800
+  s_bea73bf63e0218::t_2de3dc89224324 596-799,801-862
+  s_bea73bf63e0218::t_e62d8290252142 18-20,24-25,28,35,39-116,118-130,132,303-305,402-506,510,530-531,536-541,543-545,554-555,562,571-585
+tests/unit_tests/extensions/test_dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_70d456c0818ddc 278-346,716-725,750-753
+  s_bea73bf63e0218::t_11186b60076bdd 458-472,478,487-488,492-493,565-566,573,617,627-630,667-669,673,684,687-691,695,702-703,708-715,727-749
+  s_bea73bf63e0218::t_d6d602edceb5f8 571
+  s_bea73bf63e0218::t_6a91ece8c6e6d8 1-277,347-414,419,421-436,438-457,473-477,479-486,489-491,494-564,567-570,572,574-616,618-626,631-666,670-672,674-683,685-686,692-694,696-701,704-707,726,754-818
+  s_bea73bf63e0218::t_1e0a523837e64f 415-418,420,437
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_bea73bf63e0218::t_ea6ba1cc7c5c4d 1215-1236,1328-1329,1334-1336,1373,1427-1463,1493-1494,1520-1545,1570,1605-1626,1711-1777,1820
+  s_bea73bf63e0218::t_fa0c8c2d59241a 729-837,1367-1372,1418-1419,1425,1467-1470,1561-1562,1566-1568,1571-1575,1580-1584,1586,1591-1593,1596-1601
+  s_bea73bf63e0218::t_dbfb0c3710dba5 1374-1417,1426,1474-1476,1491-1492,1495-1519,1546-1559,1563-1565,1569,1578,1585,1587-1590,1595,1602-1603,1628,1660-1668,1670-1681,1683-1700,1702-1704
+  s_bea73bf63e0218::t_d0d55ca03f129a 1560
+  s_bea73bf63e0218::t_c02d47d448e996 1576-1577
+megatron/core/transformer/transformer_config.py
+  s_bea73bf63e0218::t_c5373b985acaeb 631-640,2666,2668-2686,2692-2699
+megatron/training/yaml_arguments.py
+  s_bea73bf63e0218::t_9b921708b1baf9 445
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "bfea21650ed671c2d87829b3601c90fdbd680fc0",
+  "prompts": {},
+  "sessions": {
+    "s_bea73bf63e0218": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9cf5f495-75ba-4f67-993d-762f7c11c3e9",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11186b60076bdd": 6,
+    "t_18cf148edea025": 4,
+    "t_1e0a523837e64f": 4,
+    "t_2509017ca78d72": 4,
+    "t_2de3dc89224324": 6,
+    "t_3204ec6c4177ac": 7,
+    "t_447fd6cd5a983f": 4,
+    "t_6a91ece8c6e6d8": 4,
+    "t_70d456c0818ddc": 6,
+    "t_9b921708b1baf9": 4,
+    "t_be91642f42bf8e": 6,
+    "t_c5373b985acaeb": 4,
+    "t_d6d602edceb5f8": 4,
+    "t_dbfb0c3710dba5": 6,
+    "t_e62d8290252142": 6,
+    "t_ea6ba1cc7c5c4d": 6,
+    "t_fa0c8c2d59241a": 4
+  }
+}

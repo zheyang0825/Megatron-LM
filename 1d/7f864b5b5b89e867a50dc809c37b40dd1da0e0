@@ -1,0 +1,22 @@
+tests/test_ling_csa_ntp.py
+  s_98cd4e0af37507::t_6463077683993e 416-417,429-433,443,454-458,468-469,471-474
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "1d7f864b5b5b89e867a50dc809c37b40dd1da0e0",
+  "prompts": {},
+  "sessions": {
+    "s_98cd4e0af37507": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28ed6-aec6-7683-9eb5-adf327818571",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6463077683993e": 15
+  }
+}

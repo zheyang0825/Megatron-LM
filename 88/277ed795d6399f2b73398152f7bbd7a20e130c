@@ -1,0 +1,70 @@
+megatron/core/transformer/transformer_config.py
+  s_b11c3a70af1265::t_11124a5e33ffa8 1777-1785,3374,3376,3380,3383,3388-3390,3439
+tests/unit_tests/transformer/moe/test_eplb_scheduler.py
+  s_b11c3a70af1265::t_f0e175956ef790 1-461,607-609
+  s_b11c3a70af1265::t_d1857b24d58f68 462-606
+docs/lingep_paper_archive/figures/README.md
+  s_b11c3a70af1265::t_5fc0760d9ce5a8 11,13-14
+examples/lingep_paper/staged_paper_10load.yaml
+  s_b11c3a70af1265::t_89dc10a3a02a0d 141-151,154-158,293-301
+  s_b11c3a70af1265::t_fafd2653c2de2f 302
+megatron/core/transformer/moe/moe_layer.py
+  s_b11c3a70af1265::t_d2c4391609efea 482-484
+docs/lingep_paper_archive/experiments/E1_end_to_end_main.md
+  s_b11c3a70af1265::t_2b797371a6cb49 1,3-5,9,13-14,16-20,33,37,40,42-53,59-60,66-69
+megatron/core/transformer/moe/eplb_scheduler.py
+  s_b11c3a70af1265::t_b41a3065bc12b5 1-983
+megatron/training/yaml_arguments.py
+  s_b11c3a70af1265::t_486034e7ea17a4 430-432
+docs/lingep_paper_archive/scripts/run_e1_sweep_b200.sh
+  s_b11c3a70af1265::t_9e1d18b7b1a0f1 4-14,16,23-26,32-33,41,52-61,63-67,73,88,91-95,135-140,144-170,172-173,175,177,179,197
+megatron/training/arguments.py
+  s_b11c3a70af1265::t_879bbbf69c7baa 4370,4373,4379-4384,4410
+docs/lingep_paper_archive/scripts/run_e2_3_same_backend_b200.sh
+  s_b11c3a70af1265::t_e0fc441bec6713 5,9,17,19,26,56,65
+docs/lingep_paper_archive/figures/Fig02_e2e_synthetic_gmv_sweep.md
+  s_b11c3a70af1265::t_5c713268c71242 1,4-5,13-15,19,21-31,37-40
+megatron/core/transformer/moe/moe_scheduler.py
+  s_b11c3a70af1265::t_fc5e12b82d266a 28-39,67-70,107-108,878,882-909,968-972
+docs/lingep_paper_archive/figures/Tab01_e2e_real_and_synthetic.md
+  s_b11c3a70af1265::t_0481251f1e0c3b 4,16,26,39
+docs/lingep_paper_archive/figures/Fig03_planner_offline_and_tradeoff.md
+  s_b11c3a70af1265::t_48b2da9f09efc7 24,33
+docs/lingep_paper_archive/experiments/E2_planner_comparison.md
+  s_b11c3a70af1265::t_d7dfb7a8639b4b 82-84,95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "88277ed795d6399f2b73398152f7bbd7a20e130c",
+  "prompts": {},
+  "sessions": {
+    "s_b11c3a70af1265": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "57582a05-ade9-49eb-a5ae-952206d83691",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0481251f1e0c3b": 94,
+    "t_11124a5e33ffa8": 94,
+    "t_2b797371a6cb49": 94,
+    "t_486034e7ea17a4": 94,
+    "t_48b2da9f09efc7": 94,
+    "t_5c713268c71242": 94,
+    "t_5fc0760d9ce5a8": 94,
+    "t_879bbbf69c7baa": 94,
+    "t_89dc10a3a02a0d": 94,
+    "t_9e1d18b7b1a0f1": 94,
+    "t_b41a3065bc12b5": 94,
+    "t_d1857b24d58f68": 94,
+    "t_d2c4391609efea": 94,
+    "t_d7dfb7a8639b4b": 94,
+    "t_e0fc441bec6713": 94,
+    "t_f0e175956ef790": 94,
+    "t_fc5e12b82d266a": 94
+  }
+}

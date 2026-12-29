@@ -1,0 +1,26 @@
+megatron/core/parallel_state.py
+  h_283ce2169356b7 7,150,269-281,293-294,339,341,355-356,369-371,415,419-424,430,444,446-448,456,466,474-479,482,487-618,1109,1390-1410,1412-1423,1590-1600,1742-1751,1753-1762,1764-1784,1786-1800,1802-1804,1825-1834,2789
+megatron/core/pipeline_parallel/dt_async_forward.py
+  h_283ce2169356b7 106-148,150,152-153,157-164
+megatron/core/pipeline_parallel/encoder_comm/multi_pp.py
+  h_283ce2169356b7 71-176,180,192-198
+megatron/core/pipeline_parallel/encoder_comm/p2p.py
+  h_283ce2169356b7 10,333-377,401
+megatron/core/pipeline_parallel/p2p_communication.py
+  h_283ce2169356b7 481-489
+megatron/training/training.py
+  h_283ce2169356b7 1805,1811,1813-1818,1821,1823-1832,1846,1848,1850,1852-1858,1860,1863-1871
+tests/unit_tests/pipeline_parallel/test_parallel_state_comm_split.py
+  h_283ce2169356b7 215-397
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c71a08ed6af1d52bd5740a8369910a5762406316",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

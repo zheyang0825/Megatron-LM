@@ -1,0 +1,33 @@
+tests/unit_tests/extensions/test_dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_37e7bae47a767b 1016,1025
+  s_bea73bf63e0218::t_56c8b22585a6fb 435-623
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_bea73bf63e0218::t_735247526de85e 794-801,1240,1593-1597,1652-1667,1704-1708,2195-2200
+megatron/core/parallel_state.py
+  s_bea73bf63e0218::t_72794cf4407d49 224,239-244,626-628,1091-1104,1110
+megatron/core/extensions/sparse_attention/dsa_local_pool_halo.py
+  s_bea73bf63e0218::t_5f60619da32701 413,599,614,625,627,632,635-640,676,686,700,720,731,747,763,779,838,858,885-887,894,910,932,948-955,964,976,1112,1310-1315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "182286f760f8fa2b8f90327f16a4f2735ce7f49b",
+  "prompts": {},
+  "sessions": {
+    "s_bea73bf63e0218": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9cf5f495-75ba-4f67-993d-762f7c11c3e9",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_37e7bae47a767b": 36,
+    "t_56c8b22585a6fb": 32,
+    "t_5f60619da32701": 32,
+    "t_72794cf4407d49": 32,
+    "t_735247526de85e": 32
+  }
+}

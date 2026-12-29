@@ -1,0 +1,27 @@
+megatron/training/arguments.py
+  h_283ce2169356b7 2576-2580
+megatron/core/optimizer/optimizer_config.py
+  h_283ce2169356b7 298-301
+megatron/core/optimizer/layer_wise_muon.py
+  h_283ce2169356b7 54-56,600-602
+megatron/core/optimizer/layer_wise_optimizer.py
+  h_283ce2169356b7 137-147
+megatron/core/optimizer/optimizer_state_slab.py
+  h_283ce2169356b7 1-133
+tests/unit_tests/optimizer/test_optimizer_state_slab.py
+  h_283ce2169356b7 1-229,231-233
+  h_283ce2169356b7 230
+megatron/training/checkpointing.py
+  h_283ce2169356b7 2772-2776
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f57fc7aaaf12d18e0accd380e0119c0f5eb95411",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

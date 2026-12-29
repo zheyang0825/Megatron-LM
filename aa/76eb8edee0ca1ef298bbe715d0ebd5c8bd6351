@@ -1,0 +1,30 @@
+tests/unit_tests/transformer/test_dsa_config.py
+  s_a634ba6b86c597::t_c28c1fe6a15047 76,87-90,92,127,134,180-181,192-193,201,209,299-303,308,310-317,320
+megatron/training/arguments.py
+  s_a634ba6b86c597::t_9a0cd28faa5819 3110,3112-3115
+megatron/core/transformer/transformer_config.py
+  s_a634ba6b86c597::t_9a0cd28faa5819 666,669-673,2163-2190,3711-3712
+  s_a634ba6b86c597::t_6be710100c32db 3713
+megatron/training/yaml_arguments.py
+  s_a634ba6b86c597::t_9a0cd28faa5819 461
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "aa76eb8edee0ca1ef298bbe715d0ebd5c8bd6351",
+  "prompts": {},
+  "sessions": {
+    "s_a634ba6b86c597": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dd1-7e08-7ef2-8362-ac8f76d7ed15",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9a0cd28faa5819": 1,
+    "t_c28c1fe6a15047": 1
+  }
+}

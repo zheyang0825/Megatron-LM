@@ -1,0 +1,41 @@
+tests/unit_tests/ssm/test_kda_opt_common.py
+  s_317cb20aae780e::t_50dea677620083 174-179
+megatron/core/transformer/transformer_layer.py
+  s_317cb20aae780e::t_50dea677620083 827-844,856,892,1088,1192-1195
+megatron/training/arguments.py
+  s_317cb20aae780e::t_50dea677620083 4570-4572
+megatron/training/yaml_arguments.py
+  s_317cb20aae780e::t_50dea677620083 436
+tests/standalone/test_attention_residual_block_ready_checkpoint_cpu.py
+  s_317cb20aae780e::t_754fe592769287 32,59-114
+  s_317cb20aae780e::t_3b5563f9f8e674 115-116
+megatron/core/transformer/transformer_config.py
+  s_317cb20aae780e::t_50dea677620083 809-812
+megatron/core/fusions/fused_attnres.py
+  s_317cb20aae780e::t_50dea677620083 71-79,87,109,112,161,173,175,185,211,215,250,289,416,437,459,500,528,534,540,563,565,577,593-595,629-631,633,635-638
+tests/unit_tests/fusions/test_fused_attnres.py
+  s_317cb20aae780e::t_50dea677620083 50,64-65,255-279
+  s_317cb20aae780e::t_111d6f1f5eb7ea 280
+megatron/core/transformer/attention_residual.py
+  s_317cb20aae780e::t_50dea677620083 1028,1059
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1dd4dbd0b3a3f07bbd6834a007444c52fad21d18",
+  "prompts": {},
+  "sessions": {
+    "s_317cb20aae780e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d2b-1f91-7d21-a60a-ec372357390b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yanxiu <yanxiu.yyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_50dea677620083": 10,
+    "t_754fe592769287": 10
+  }
+}

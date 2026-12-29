@@ -1,0 +1,14 @@
+megatron/core/transformer/moe/lingep/external_planners.py
+  h_11c2160c4efe2b 1304-1308,1311-1312,1314-1320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "fbd44171bd097b1ce4b0e391f33745dc8715de44",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

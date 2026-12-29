@@ -1,0 +1,24 @@
+tests/unit_tests/aci_pipeline/test_gpu_scheduler.py
+  s_2f27b98ed4e99b::t_c4a9c53857022e 66-70
+aci_pipeline/submit_megatron_ut_task.py
+  s_2f27b98ed4e99b::t_c4a9c53857022e 56-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "929a8881b3a0673f59fd3d2bd6f9458aac436a35",
+  "prompts": {},
+  "sessions": {
+    "s_2f27b98ed4e99b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27357-4d72-7430-b704-b89e29ce48e0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c4a9c53857022e": 22
+  }
+}

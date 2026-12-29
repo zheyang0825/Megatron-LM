@@ -1,0 +1,31 @@
+tests/unit_tests/transformer/moe/test_lingep_arena_transport.py
+  s_52b05624f87a06::t_fe951a2aa58b99 24-25,442,455-457
+  s_52b05624f87a06::t_654db15119ec81 18,26,196-198,393,403-412,417-422,425,428-434,437
+megatron/core/transformer/moe/lingep/training.py
+  s_52b05624f87a06::t_fe951a2aa58b99 1205
+megatron/core/transformer/moe/lingep/bf16.py
+  s_52b05624f87a06::t_fe951a2aa58b99 44
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_52b05624f87a06::t_fe951a2aa58b99 1496
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_52b05624f87a06::t_fe951a2aa58b99 494-495,538-549,551,553,556-557
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "71672f83fe4966b53267c63276c20989ccdf3317",
+  "prompts": {},
+  "sessions": {
+    "s_52b05624f87a06": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297f2-7117-7b00-ad9f-d57608d281ba",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_fe951a2aa58b99": 2
+  }
+}

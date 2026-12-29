@@ -1,0 +1,28 @@
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_710049919ff4e0::t_376329e8ac0fdd 4,681-684,957-984,993-998
+tests/unit_tests/transformer/moe/test_lingep_fp4_transport.py
+  s_710049919ff4e0::t_23b36327225156 74,83,87,89-95,373-390,626,639,642-645,649,705-706
+megatron/core/extensions/fp4_mxfp8_quant.py
+  s_710049919ff4e0::t_4d8476cfb1a5af 200,217-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "719bda29c63f2d8acbfdd5d8da9bf329c5aa5772",
+  "prompts": {},
+  "sessions": {
+    "s_710049919ff4e0": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d6a99ea1-0bb7-4daf-a8c2-5306455ec6a3",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_23b36327225156": 68,
+    "t_376329e8ac0fdd": 68,
+    "t_4d8476cfb1a5af": 68
+  }
+}

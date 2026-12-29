@@ -1,0 +1,14 @@
+examples/lingep_paper/launch_pretrain_gpt.sh
+  h_11c2160c4efe2b 88-92,114-118,120,124-128,130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "accae4ffbaaabe7d6c7c472ab51e1ebb58e27c1a",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

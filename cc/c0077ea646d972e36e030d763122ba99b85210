@@ -1,0 +1,21 @@
+megatron/core/dist_checkpointing/strategies/fast_filesystem_reader.py
+  s_0c6bded1377223::t_e173938d96ce8f 9-11,48,52,76,539-544,603-621
+tests/unit_tests/dist_checkpointing/test_fast_filesystem_reader.py
+  s_0c6bded1377223::t_1e632b80c33ccf 239-365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ccc0077ea646d972e36e030d763122ba99b85210",
+  "prompts": {},
+  "sessions": {
+    "s_0c6bded1377223": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d82-aff0-7b60-bc3f-c28e284e7b1f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

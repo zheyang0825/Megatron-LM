@@ -1,0 +1,51 @@
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_2b5e08270f5a7f::t_3508a9e5492824 64-94,128,205-213,388
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_2b5e08270f5a7f::t_c9c957c7fca5c0 4540,4604-4605,4608,4637-4658,4667-4679
+megatron/core/extensions/sparse_attention/dsa_lookahead_async.py
+  s_2b5e08270f5a7f::t_ed3f0b7295c780 1-49
+megatron/core/extensions/sparse_attention/dsa_lookahead_selection.py
+  s_2b5e08270f5a7f::t_e573a960083dab 1-98
+megatron/core/extensions/transformer_engine.py
+  s_2b5e08270f5a7f::t_afcdcb37ded86e 1034,1319
+megatron/core/pipeline_parallel/schedules.py
+  s_2b5e08270f5a7f::t_db01bf1c4bca28 123-126,4531-4536
+megatron/core/transformer/dsa_lookahead.py
+  s_2b5e08270f5a7f::t_ae8bfd96a7fb89 1-151
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_2b5e08270f5a7f::t_7cf3376921dc95 125-133,265,274,289-291,307-308,371-374,937-938,940-950,952-987,989-999,1001-1002,1004-1007,1010,1012-1017,1019-1037,1039,1041-1049,1066-1067,1072,1333,1356-1492,1497,1816-1817,1890-1891,1894-1895,1903-1907,1911-1912,1925-1926,1928-1929,1932
+megatron/core/transformer/transformer_block.py
+  s_2b5e08270f5a7f::t_d1e8de7cefec84 471-514,535,541-542,578,593-595,620,631-632,667-668,692,700-701,738,748-749,787,802-804,828,843,855,1013-1021,1105-1110,1134,1152,1196,1238-1239
+megatron/core/transformer/transformer_config.py
+  s_2b5e08270f5a7f::t_074436a99e0064 338-343,1930-1939
+megatron/core/transformer/transformer_layer.py
+  s_2b5e08270f5a7f::t_b61dde58ae8752 602-605,640-641,643-644,683-686,768-775,777-782,825-826,914-915,919-920,948,950-951,1002-1003,1086-1094
+megatron/training/arguments.py
+  s_2b5e08270f5a7f::t_2324d8b63b8c1e 2685-2689
+megatron/training/training.py
+  s_2b5e08270f5a7f::t_f99620fdbcced6 1417-1423,1425
+tests/standalone/test_dsa_lookahead_gemm.py
+  s_2b5e08270f5a7f::t_9678689280ae78 1-128
+tests/standalone/test_dsa_lookahead_pp.py
+  s_2b5e08270f5a7f::t_9a0d4d04f0f0d9 1-167
+tests/test_dsa_indexer_lookahead.py
+  s_2b5e08270f5a7f::t_321046f3d5e4c1 1-241
+tests/test_dsa_multimodal_rope.py
+  s_2b5e08270f5a7f::t_8c8f6b2a3e4cdf 326-455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "7d8b294b46bdf6f0c5938b8539f7206009023949",
+  "prompts": {},
+  "sessions": {
+    "s_2b5e08270f5a7f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28eff-8743-79d2-86d2-7f2baffa697b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  }
+}

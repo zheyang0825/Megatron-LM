@@ -1,0 +1,19 @@
+megatron/core/transformer/moe/lingep/training.py
+  s_cb3aadc5a7d0ac::t_2aa2b46e5c9962 1212-1216,1219-1221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "6f6ca3833a0c7ebbd918975ad431aeea14126b33",
+  "prompts": {},
+  "sessions": {
+    "s_cb3aadc5a7d0ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291a1-e608-7eb2-9afd-d4623eec6dbc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

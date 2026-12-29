@@ -1,0 +1,23 @@
+components/antmmf/antvl/data/dataset/llm_pretrain_dataset.py
+  s_6fc09c719186eb::t_2bf094bba45166 37-38,334-335,837-845
+components/antmmf/tests/antvl/data/dataset/test_llm_pretrain_dataset.py
+  s_6fc09c719186eb::t_c389312b84f484 1105-1148
+components/antmmf/tests/antvl/training/test_vl_dataset_index_callback_registration.py
+  s_6fc09c719186eb::t_058027444c4c5b 432-438
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "464b713a3fdef5498a3cf93fcdc6792be509367d",
+  "prompts": {},
+  "sessions": {
+    "s_6fc09c719186eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26539-58ac-7503-bf1c-4b07c385d7fc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

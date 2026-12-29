@@ -1,0 +1,30 @@
+tests/test_ling_csa_ntp.py
+  s_98cd4e0af37507::t_5060dc90c466ca 198-199,268,327,471
+  s_98cd4e0af37507::t_08a935e585d979 267,326,383,390-391,399,440-446,450-453,457,469
+megatron/core/extensions/sparse_attention/ling_csa_ntp.py
+  s_98cd4e0af37507::t_844f9a2f619283 98-99,104
+  s_98cd4e0af37507::t_08a935e585d979 102-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "1b06ef1c721de6405f4427fcb5ff9a9315fc7115",
+  "prompts": {},
+  "sessions": {
+    "s_98cd4e0af37507": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28ed6-aec6-7683-9eb5-adf327818571",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_08a935e585d979": 15,
+    "t_5060dc90c466ca": 15,
+    "t_844f9a2f619283": 15,
+    "t_cfe41c8011c314": 14,
+    "t_e788f7498232a8": 14
+  }
+}

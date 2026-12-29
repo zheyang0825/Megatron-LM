@@ -1,0 +1,20 @@
+docs/moe_scheduler_lingep.md
+  h_1668fb468bb203 71-85
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_1668fb468bb203 6,382-387,391-392,402,425,439-444,447-454,459-463,476,479-489,629,839,850,880,937,963,1148-1152,1798-1801,1827-1829
+megatron/core/transformer/moe/lingep/training.py
+  h_1668fb468bb203 1548,1557-1563,1565-1569,1609-1627,1634-1645,1650-1655,1657,1663-1665,1676,1689-1690
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  h_1668fb468bb203 1457,2124,2134-2135,2170,2213-2214,2219,2221,2225-2226,2231-2232,2262,2278,2312-2314,2319-2320,2333-2335,2338-2342,2473,3037-3039,3052-3053,3055-3056,3094,3105,3131-3237,3280,3297,3320-3321,3344,3349-3350,3353-3356,3363-3364
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "dfa0788e7c197c1e75cfa7e95002f3a02ed4405c",
+  "prompts": {},
+  "humans": {
+    "h_1668fb468bb203": {
+      "author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+tests/features/mok.yaml
+  s_eebdd8ec04ee92::t_fed1b857d7ccb8 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0966eb51c2f39643affc0d21f0271e30fd5a2f11",
+  "prompts": {},
+  "sessions": {
+    "s_eebdd8ec04ee92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b5a8-f865-75a3-a64a-4fb2ab41700d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "梨茄 <hermit.ljy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_fed1b857d7ccb8": 19
+  }
+}

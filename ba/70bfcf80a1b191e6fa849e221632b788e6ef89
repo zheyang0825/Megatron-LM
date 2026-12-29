@@ -1,0 +1,29 @@
+docs/moe_scheduler_lingep.md
+  s_710049919ff4e0::t_ce0f55e449ae72 84-89,91
+megatron/core/transformer/moe/lingep/blockwise.py
+  s_710049919ff4e0::t_7adb8f31deb2b3 22,26-32,84-114,119,123,128-131,157-159,162-239,244-245,270-291,331,338-378,392-394,402-429,432-433,442-443,457-511,549-550,552-553
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_710049919ff4e0::t_ebd8073355795d 883-885,1513-1515
+megatron/core/transformer/moe/lingep/training.py
+  s_710049919ff4e0::t_9b55ff827da323 146,149-151,165-168,175-184,284,1142,1144,1468-1481,1487-1493,1495-1497
+tests/unit_tests/transformer/moe/test_lingep_blockwise_grouped_linear.py
+  s_710049919ff4e0::t_c0e8f3e22f385e 12-15,191-662
+tests/unit_tests/transformer/moe/test_lingep_fp8_transport.py
+  s_710049919ff4e0::t_60860c1effc359 154-155,157-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "ba70bfcf80a1b191e6fa849e221632b788e6ef89",
+  "prompts": {},
+  "sessions": {
+    "s_710049919ff4e0": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d6a99ea1-0bb7-4daf-a8c2-5306455ec6a3",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

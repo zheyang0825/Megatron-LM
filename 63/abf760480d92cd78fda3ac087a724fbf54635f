@@ -1,0 +1,19 @@
+megatron/core/transformer/moe/routing_profiles.py
+  h_11c2160c4efe2b 904-906
+tests/unit_tests/transformer/moe/test_routing_profiles.py
+  h_11c2160c4efe2b 1055-1057
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "63abf760480d92cd78fda3ac087a724fbf54635f",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_4bf303734231c7": 118
+  }
+}

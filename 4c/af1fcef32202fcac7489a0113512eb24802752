@@ -1,0 +1,45 @@
+megatron/training/checkpointing.py
+  s_34e83721e7d9c7::t_0c9b5b0cad7591 2698-2703
+megatron/training/arguments.py
+  s_34e83721e7d9c7::t_175c73e98deb26 864-870,873-878,3753-3759
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_34e83721e7d9c7::t_bd83e5b450bad9 450-453,456,486-514,571-574
+  s_34e83721e7d9c7::t_e50c1f68295a52 40-64,133-148,384-394
+tests/unit_tests/distributed/test_layerwise_expert_reduce_scatter.py
+  s_34e83721e7d9c7::t_6b185827747fb6 59-60,64,146-164
+  s_34e83721e7d9c7::t_949ac194d3dced 165
+megatron/training/training.py
+  s_34e83721e7d9c7::t_1fc9cddf0e39da 2313-2320
+megatron/core/optimizer/optimizer_config.py
+  s_34e83721e7d9c7::t_61120936671d7d 291-294
+megatron/core/distributed/layerwise_param_sync.py
+  s_34e83721e7d9c7::t_13657d9c01b263 60-62,196-197,215-216
+  s_34e83721e7d9c7::t_2a894398d2bf71 14,28,34-36,41-42,47,54,68,71,73-74,107-108,114-116,120,134-136,202-203,208-214,248-249,261,278,317
+  s_34e83721e7d9c7::t_5f8bf53303d8d9 1-4,11-13,15-27,29-33,44-46,48-53,55-59,65-67,69-70,72,75-81,84-88,90,96-100,103-106,109-112,117-118,121,126,129-133,165-181,184-186,188-189,191-195,198-201,204-206,217-218,222,229-233,235-247,251,255-260,262-271,274-277,279-287,289-292,296-301,303-316,318-319,325-328,330-343
+  s_34e83721e7d9c7::t_4f8544566d8e3c 101-102
+  s_34e83721e7d9c7::t_a778ac967b253e 82-83,122-125,127-128,137-143,161,187,190,254,293-294
+  s_34e83721e7d9c7::t_9c618c3806a125 5-10,37-40,43,63-64,89,91-95,113,119,144-160,162-164,182-183,207,219-221,223-228,234,250,252-253,272-273,288,295,302,320-324,329
+megatron/core/distributed/distributed_data_parallel_config.py
+  s_34e83721e7d9c7::t_015708e1e9c3d2 105-111,190-195
+tests/unit_tests/distributed/test_layerwise_param_sync.py
+  s_34e83721e7d9c7::t_061026e6b34fe3 61-62,136-138,140,192
+  s_34e83721e7d9c7::t_f39d67645a7935 1-60,63-135,139,141-191,193-274
+megatron/core/distributed/param_and_grad_buffer.py
+  s_34e83721e7d9c7::t_f779e49c1575c2 308-310,477-484,1392-1402
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4caf1fcef32202fcac7489a0113512eb24802752",
+  "prompts": {},
+  "sessions": {
+    "s_34e83721e7d9c7": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a279ac-487f-721a-b23c-a81fb7223c9d",
+        "model": "claude-opus-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

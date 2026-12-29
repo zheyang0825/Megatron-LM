@@ -1,0 +1,29 @@
+tests/unit_tests/test_ada_cp_plan.py
+  s_340c369abd59c8::t_5351c59ba8cd95 658-660,663-671,673-683
+aci_pipeline/config.yaml
+  s_340c369abd59c8::t_a48bc4e142d4de 324-325
+tests/standalone/test_ada_cp_plan_latency_cpu.py
+  s_340c369abd59c8::t_5613f278fd1b87 1-4
+  s_340c369abd59c8::t_5351c59ba8cd95 5-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b1f867bfb00b66a2c5e164eeb8f2c24a33e5d03b",
+  "prompts": {},
+  "sessions": {
+    "s_340c369abd59c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2829c-122c-7f71-bff9-f8a84fc0a13a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5351c59ba8cd95": 22,
+    "t_5613f278fd1b87": 22,
+    "t_a48bc4e142d4de": 22
+  }
+}

@@ -1,0 +1,26 @@
+tests/unit_tests/test_layer_wise_optimizer.py
+  s_b3f6f2b549eed8::t_0a0c49618efc9e 596-599,613,616-619,629-632,635-643,647-665
+  s_b3f6f2b549eed8::t_c0aab35cd014fb 666-667
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_b3f6f2b549eed8::t_1c9dd3f44baf2e 1084-1089
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "64b0f2afd51a516754773bbab6b52dca05f7ccad",
+  "prompts": {},
+  "sessions": {
+    "s_b3f6f2b549eed8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258fb-90ef-74d0-8de0-598c8a4f47e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a0c49618efc9e": 5,
+    "t_1c9dd3f44baf2e": 176
+  }
+}

@@ -1,0 +1,40 @@
+megatron/core/fusions/fused_attnres.py
+  s_2d273b219ec234::t_893867a2895f61 96-97,132-137,206-207,282-284,425,446,469,510,539,545,551,575,577,589,601,640
+megatron/core/transformer/attention_residual.py
+  s_2d273b219ec234::t_01b0a1c98a7737 9,694,701,828-829,834,951-952,964,989,1001
+megatron/core/transformer/transformer_config.py
+  s_2d273b219ec234::t_01b0a1c98a7737 379-383,1595-1603
+  s_2d273b219ec234::t_fec39a9da4ff9f 1604
+megatron/training/arguments.py
+  s_2d273b219ec234::t_01b0a1c98a7737 1667-1674
+tests/unit_tests/transformer/test_attention_residual.py
+  s_2d273b219ec234::t_a592daf3cd15cb 368-389
+tests/unit_tests/transformer/test_attn_res_truncate.py
+  s_2d273b219ec234::t_b144753482e021 1-86
+megatron/training/yaml_arguments.py
+  s_2d273b219ec234::t_01b0a1c98a7737 418-419
+megatron/core/transformer/attn_res_truncate.py
+  s_2d273b219ec234::t_01b0a1c98a7737 1-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ca5a313803fa7bdf6dc1894303ac958eb935921c",
+  "prompts": {},
+  "sessions": {
+    "s_2d273b219ec234": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28805-30d2-76c1-a6ce-7fb3400d036a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "卧云 <yyf548747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01b0a1c98a7737": 8,
+    "t_893867a2895f61": 8,
+    "t_a592daf3cd15cb": 8,
+    "t_b144753482e021": 8
+  }
+}

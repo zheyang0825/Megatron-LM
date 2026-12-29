@@ -1,0 +1,47 @@
+tests/unit_tests/dist_checkpointing/test_decoder_loop_conversion.py
+  s_227e5b5cf83ca3::t_e1e2bd1c3dd0aa 1598,1600-1603,1607,1643-1644,1679-1680,1727-1737,1759-1760,1807
+megatron/training/arguments.py
+  s_227e5b5cf83ca3::t_f7b9ebb1bbf578 1885-1888
+megatron/core/transformer/decoder_loop_metrics.py
+  s_227e5b5cf83ca3::t_10c5aa4ea1d395 77-78,144-154,161-163,165-169,171-174,179-180,307-308,310,319-321,332-333
+megatron/core/transformer/transformer_block.py
+  s_227e5b5cf83ca3::t_1d3e3006bb2df8 374,391-392,592
+megatron/core/transformer/decoder_loop.py
+  s_227e5b5cf83ca3::t_e9757894b13474 807,831,854
+megatron/core/transformer/transformer_config.py
+  s_227e5b5cf83ca3::t_2463dff8b2e445 87-90
+megatron/core/transformer/decoder_loop_alf.py
+  s_227e5b5cf83ca3::t_15bc4484a43883 18,35,66,76,107-114,138-141,191,196,199-200,202-207,237-239,258-266,364,366-386,391-396,398,400-405,416,425,429-433,436,441-453
+tests/unit_tests/transformer/test_decoder_loop.py
+  s_227e5b5cf83ca3::t_907d91c90ed329 1575-1576,1596-1608,1945-2154
+tests/unit_tests/transformer/test_decoder_loop_plt_cp.py
+  s_227e5b5cf83ca3::t_ff48b05ca39b9f 914-1013
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "56db0d3579e8d4da60b65d688a07ede5b6a08528",
+  "prompts": {},
+  "sessions": {
+    "s_227e5b5cf83ca3": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "6476d4e7-8126-4ecb-ada2-d246a6284489",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "tangxuan.tx <tx554806@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_10c5aa4ea1d395": 140,
+    "t_1111fc0c41fa77": 137,
+    "t_15bc4484a43883": 140,
+    "t_1d3e3006bb2df8": 140,
+    "t_2463dff8b2e445": 140,
+    "t_907d91c90ed329": 140,
+    "t_e1e2bd1c3dd0aa": 140,
+    "t_e9757894b13474": 140,
+    "t_f7b9ebb1bbf578": 140,
+    "t_ff48b05ca39b9f": 140
+  }
+}

@@ -1,0 +1,36 @@
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_function.py
+  s_30841fc8bd9c5d::t_aaf42d024d0b46 132-214
+  s_30841fc8bd9c5d::t_6d3c0a43ba253f 215-242,244-278,284-350
+  s_30841fc8bd9c5d::t_e22c5074510afe 243
+  s_30841fc8bd9c5d::t_81cd8b8755fb4f 279-283
+megatron/core/transformer/moe/experts.py
+  s_30841fc8bd9c5d::t_2a3fc460b2e322 2945-2948,2969,3033-3035,3038,3215,3236
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_memory.py
+  s_30841fc8bd9c5d::t_fa333721f05ec8 84,92,231,252,543-563
+  s_30841fc8bd9c5d::t_d0cc3dfee8571d 284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "dd8e274f7a4fc676c3f03677cfd94371adacf6e4",
+  "prompts": {},
+  "sessions": {
+    "s_30841fc8bd9c5d": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "452e91d0-54de-4984-9bc2-6b11d8c831fc",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2a3fc460b2e322": 34,
+    "t_6d3c0a43ba253f": 34,
+    "t_81cd8b8755fb4f": 34,
+    "t_aaf42d024d0b46": 34,
+    "t_d0cc3dfee8571d": 34,
+    "t_e22c5074510afe": 34,
+    "t_fa333721f05ec8": 34
+  }
+}

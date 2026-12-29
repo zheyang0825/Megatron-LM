@@ -1,0 +1,45 @@
+megatron/core/tensor_parallel/random.py
+  s_3c311e2111baef::t_77e6967d26074e 79,730,753,861-865,879
+tests/standalone/test_kda_node_grad_recompute_cpu.py
+  s_3c311e2111baef::t_b2b4647427c220 35
+tests/unit_tests/transformer/moe/test_dispatch_recompute_release.py
+  s_3c311e2111baef::t_b2b4647427c220 37
+tests/test_dsa_full_attn_checkpoint.py
+  s_3c311e2111baef::t_b2b4647427c220 47,97
+docs/kda_in_proj_node_grad_sharding.md
+  s_3c311e2111baef::t_fb98e7d36ce05c 126-137,198
+megatron/core/pipeline_parallel/schedules.py
+  s_3c311e2111baef::t_fb98e7d36ce05c 3270-3273
+  s_3c311e2111baef::t_b2b4647427c220 735-736,745,748,751,763,773,775,778,785-812,1630-1651
+tests/standalone/test_kda_pp_early_recompute_cpu.py
+  s_3c311e2111baef::t_99eeef79e952ee 329-381
+  s_3c311e2111baef::t_fb98e7d36ce05c 79-80,233-238,241,264-274,294-296
+  s_3c311e2111baef::t_e2f71363fcfbdf 7,11,14,45-48
+  s_3c311e2111baef::t_4ea25f105ce951 1-6,8-10,12-13,15-44,49-78,81-232,239-240,242-263,275-293,297-328,382-384
+megatron/core/tensor_parallel/checkpoint_manager.py
+  s_3c311e2111baef::t_77e6967d26074e 38-85,290,972-975
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b912586dfe633eb4d5eab3d629ce7e6e068ec587",
+  "prompts": {},
+  "sessions": {
+    "s_3c311e2111baef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-eaa1-7a21-b6b3-c995fad3f7ff",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4ea25f105ce951": 61,
+    "t_77e6967d26074e": 61,
+    "t_99eeef79e952ee": 61,
+    "t_b2b4647427c220": 61,
+    "t_e2f71363fcfbdf": 61,
+    "t_fb98e7d36ce05c": 61
+  }
+}

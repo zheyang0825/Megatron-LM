@@ -1,0 +1,18 @@
+megatron/core/dist_checkpointing/strategies/filesystem_async.py
+  h_9df5503c94b8f9 39-43,45,90
+megatron/training/arguments.py
+  h_9df5503c94b8f9 3556-3558
+tests/unit_tests/dist_checkpointing/test_filesystem_async.py
+  h_9df5503c94b8f9 13,17,19,40-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "b8530728bbe26a950e24c3d8dd617cb87faa795b",
+  "prompts": {},
+  "humans": {
+    "h_9df5503c94b8f9": {
+      "author": "乙划 <zht108229@antgroup.com>"
+    }
+  }
+}

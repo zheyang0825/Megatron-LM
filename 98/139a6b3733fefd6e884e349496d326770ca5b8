@@ -1,0 +1,20 @@
+megatron/core/parallel_state.py
+  h_283ce2169356b7 149-203,586-587,984-985,992-994,1009-1016,1018-1024,1027-1034,1375-1383,1385-1395,2557-2568,2602-2607,2667-2672,2674-2675,2677,2789-2877
+megatron/training/arguments.py
+  h_283ce2169356b7 3955-3963
+megatron/training/initialize.py
+  h_283ce2169356b7 663-670
+tests/unit_tests/test_share_same_member_process_groups.py
+  h_283ce2169356b7 1-408
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "98139a6b3733fefd6e884e349496d326770ca5b8",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

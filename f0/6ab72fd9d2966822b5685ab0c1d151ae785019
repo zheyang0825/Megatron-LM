@@ -1,0 +1,25 @@
+megatron/core/distributed/distributed_data_parallel.py
+  s_034bf1f9e6576e::t_e5a44b7799fe1e 18,250
+megatron/core/distributed/muon_utils.py
+  s_034bf1f9e6576e::t_676dd577d4bbda 15-25
+megatron/core/optimizer/layer_wise_muon.py
+  s_034bf1f9e6576e::t_e19c221d5617d5 2371
+tests/standalone/test_hybrid_muon.py
+  s_034bf1f9e6576e::t_740d6b5f20f305 66-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f06ab72fd9d2966822b5685ab0c1d151ae785019",
+  "prompts": {},
+  "sessions": {
+    "s_034bf1f9e6576e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac79-e304-7c51-9e27-0e0ec3d0122f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

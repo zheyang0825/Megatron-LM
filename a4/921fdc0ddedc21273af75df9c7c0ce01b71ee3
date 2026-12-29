@@ -1,0 +1,18 @@
+docs/lingep_paper_archive/scripts/run_b200_gpt_v3.sh
+  h_11c2160c4efe2b 19-20,22,25,29
+docs/lingep_paper_archive/scripts/run_b200_ling3_v3.sh
+  h_11c2160c4efe2b 19-20,22,25,33
+docs/lingep_paper_archive/scripts/run_e1_sweep_b200.sh
+  h_11c2160c4efe2b 52-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "a4921fdc0ddedc21273af75df9c7c0ce01b71ee3",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

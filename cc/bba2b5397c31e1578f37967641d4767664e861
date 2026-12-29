@@ -1,0 +1,38 @@
+components/antmmf/tests/antvl/data/test_vision_token_indices_cpu.py
+  s_61f62b47908c19::t_986826ab6ae269 360,366,376
+  s_61f62b47908c19::t_d3e064f0bd7b50 352,380-385,392-401,423-428,436,440-441,445-459
+  s_61f62b47908c19::t_2a153e4d16dd8f 353-359,361-365,367-375,377-379,386-391,402-422,429-435,437-439,442-444,460-467
+components/antmmf/bailingmm/models/bailingmm/modeling_bailingmm.py
+  s_61f62b47908c19::t_bf50e7ca0d0f2c 1137,1167
+  s_61f62b47908c19::t_f411ef414665d1 1135-1136,1142-1147
+  s_61f62b47908c19::t_be5f3ce6b5cd7e 960,1127-1134,1138-1141,1184-1185
+  s_61f62b47908c19::t_d052fa02d5affb 1148,1161-1166,1168-1170,1186-1197
+components/antmmf/antvl/data/processor/post_processor.py
+  s_61f62b47908c19::t_dfd161e82575c4 363
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "ccbba2b5397c31e1578f37967641d4767664e861",
+  "prompts": {},
+  "sessions": {
+    "s_61f62b47908c19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b154-4f73-7c02-9be7-8a2b850bb16c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2a153e4d16dd8f": 1,
+    "t_986826ab6ae269": 1,
+    "t_be5f3ce6b5cd7e": 1,
+    "t_bf50e7ca0d0f2c": 1,
+    "t_d052fa02d5affb": 1,
+    "t_d3e064f0bd7b50": 1,
+    "t_dfd161e82575c4": 1,
+    "t_f411ef414665d1": 1
+  }
+}

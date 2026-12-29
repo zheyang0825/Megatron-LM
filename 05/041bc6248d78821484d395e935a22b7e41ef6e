@@ -1,0 +1,20 @@
+megatron/core/transformer/transformer_config.py
+  h_2de9348b9ff0be 1778-1783,1780,1783
+megatron/core/transformer/moe/lingep/training.py
+  h_2de9348b9ff0be 3,353-359,388-396,484-489
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_2de9348b9ff0be 3,161-176
+megatron/training/arguments.py
+  h_2de9348b9ff0be 4378-4381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "05041bc6248d78821484d395e935a22b7e41ef6e",
+  "prompts": {},
+  "humans": {
+    "h_2de9348b9ff0be": {
+      "author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+megatron/core/ssm/kda.py
+  s_e6b9aa7798a581::t_cf8f92497b79d2 96-113,160,175-186,252-270,374,384-387
+megatron/core/transformer/transformer_config.py
+  s_e6b9aa7798a581::t_223718ccecaf97 376-385
+megatron/training/arguments.py
+  s_e6b9aa7798a581::t_d9452d527d5dd3 3485-3493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "0e36c3ae6e569b17c6bab615732dabe90ed814a1",
+  "prompts": {},
+  "sessions": {
+    "s_e6b9aa7798a581": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282b3-a58b-71d0-a3e0-d705e0057063",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "jiangpeijie.jpj <jiangpeijie.jpj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+megatron/core/pipeline_parallel/schedules.py
+  s_8fada893402925::t_85fdb43c7b1e91 18,1931,2558,4781
+megatron/core/tensor_parallel/checkpoint_manager.py
+  s_8fada893402925::t_9478122b4b9ecf 876-879
+megatron/core/transformer/moe/moe_layer.py
+  s_8fada893402925::t_deddfa428e7eab 518-521,560-584,806,825,827-828,1136-1137,1535-1544,1735-1743,1832-1833
+megatron/core/transformer/moe/mok_backend.py
+  s_8fada893402925::t_549d6450567f34 1-246
+megatron/core/transformer/moe/mok_grouped_wgrad.py
+  s_8fada893402925::t_86e42f2b7e0ea2 1-169
+megatron/core/transformer/moe/mok_routed.py
+  s_8fada893402925::t_9a347af405fb0f 1-166
+megatron/core/transformer/moe/router.py
+  s_8fada893402925::t_1fc01aa4c63aab 250-255,1148,1150,1219,1221,1631,1732-1733,1740-1745,1781,1874,1888,2150,2152,2169
+megatron/core/transformer/transformer_config.py
+  s_8fada893402925::t_99b8d65e9520b0 733-756,2681-2702
+megatron/training/arguments.py
+  s_8fada893402925::t_212746fd5c2075 3940-3958
+tests/standalone/mok_grouped_wgrad_ep4.py
+  s_8fada893402925::t_d2dd41dc1c8763 1-222
+tests/standalone/mok_mxfp8_ep4.py
+  s_8fada893402925::t_12cf71b92e49d9 1-389
+tests/standalone/mok_routed_ab_ep4.py
+  s_8fada893402925::t_4097a6e57e48f0 1-268
+tests/standalone/test_mok_backend_cpu.py
+  s_8fada893402925::t_6e5ea4bdb719c6 1-410
+tests/standalone/test_mok_grouped_wgrad_cpu.py
+  s_8fada893402925::t_c366b542e162cd 1-268
+tests/standalone/tiny_moe_ep4_ab.py
+  s_8fada893402925::t_c135b6b631b80a 1-419
+tests/unit_tests/pipeline_parallel/test_step_memory_schedule.py
+  s_8fada893402925::t_936455826938da 59-61,304,309-311,314-317,337,346
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_8fada893402925::t_f36aad6c12240a 119,122-123,741-768
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_8fada893402925::t_b9bb964faac27a 140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "dba30602f13288a1eb4a6990a1273c41955440a1",
+  "prompts": {},
+  "sessions": {
+    "s_8fada893402925": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a108-7006-7841-b1b1-769fe17d70dc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  }
+}

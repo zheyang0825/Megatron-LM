@@ -1,0 +1,24 @@
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_973e86498069b3::t_d531a38ad4bd33 2337-2341
+  s_973e86498069b3::t_6810cc0bf544a9 2239-2241,2248,2265-2270,2292-2294,2296,2324-2326,2357-2369
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "9ba0ccd2c08c9d5d8d94f4d4c1167f476dddfe8a",
+  "prompts": {},
+  "sessions": {
+    "s_973e86498069b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b370-7a2b-7831-a212-047ed2395b4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_6810cc0bf544a9": 23,
+    "t_d531a38ad4bd33": 23
+  }
+}

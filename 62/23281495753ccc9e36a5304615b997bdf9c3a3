@@ -1,0 +1,25 @@
+megatron/core/ssm/kda.py
+  s_3e2b8ae973d3da::t_8e8c28e12d79c7 142-145,1322-1328,1490-1493,1520
+megatron/core/transformer/moe/moe_layer.py
+  s_3e2b8ae973d3da::t_875fb5d407917e 1102-1119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "6223281495753ccc9e36a5304615b997bdf9c3a3",
+  "prompts": {},
+  "sessions": {
+    "s_3e2b8ae973d3da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cce-3fcb-7b02-9d8e-128ca20d8169",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "博愿 <mengboyuan.mby@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_875fb5d407917e": 3,
+    "t_8e8c28e12d79c7": 3
+  }
+}

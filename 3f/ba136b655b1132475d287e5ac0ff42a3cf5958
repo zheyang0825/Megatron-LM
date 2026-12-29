@@ -1,0 +1,36 @@
+megatron/training/arguments.py
+  s_317cb20aae780e::t_65e72caf0d39ed 4762-4766
+tests/unit_tests/ssm/test_kda_custom_cp_split_layout.py
+  s_317cb20aae780e::t_65e72caf0d39ed 23,25,43,102,145,208-226,290-291,294-295,297-319,323-325,328
+  s_317cb20aae780e::t_2f0f8a0d0e5ad0 292-293,296,320-322,326-327
+tests/unit_tests/ssm/test_kda_opt_common.py
+  s_317cb20aae780e::t_2f0f8a0d0e5ad0 158,173-175
+megatron/core/ssm/kda.py
+  s_317cb20aae780e::t_2f0f8a0d0e5ad0 1546-1548,1550,1609-1610,1646
+  s_317cb20aae780e::t_65e72caf0d39ed 1549,1551-1564,1568-1569,1721
+megatron/core/transformer/transformer_config.py
+  s_317cb20aae780e::t_65e72caf0d39ed 812,814-817
+megatron/training/yaml_arguments.py
+  s_317cb20aae780e::t_2f0f8a0d0e5ad0 442
+  s_317cb20aae780e::t_65e72caf0d39ed 443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3fba136b655b1132475d287e5ac0ff42a3cf5958",
+  "prompts": {},
+  "sessions": {
+    "s_317cb20aae780e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d2b-1f91-7d21-a60a-ec372357390b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yanxiu <yanxiu.yyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2f0f8a0d0e5ad0": 3,
+    "t_65e72caf0d39ed": 3
+  }
+}

@@ -1,0 +1,27 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_87327d032b5848::t_7bda41b7c27c29 1339-1347
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_87327d032b5848::t_ae4630a6de2999 2748-2778
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "850f8f898e983273476f9afaddfb747fef80ba55",
+  "prompts": {},
+  "sessions": {
+    "s_87327d032b5848": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282b3-bb8d-7a23-ab73-186e881a6cb3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7bda41b7c27c29": 6,
+    "t_ae4630a6de2999": 6,
+    "t_b2cce1cdc8d6ba": 6,
+    "t_d1017763e69782": 6
+  }
+}

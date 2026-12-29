@@ -1,0 +1,22 @@
+tests/test_dt_gpu_direct_source_leases.py
+  s_98624195b25d92::t_9eadd8e3489734 331,334-342,350-351,385-386
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "de4e183b0da50881b6ead32dfd5bf0919980e274",
+  "prompts": {},
+  "sessions": {
+    "s_98624195b25d92": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "db0c70c4-1c8c-4bc8-8fc8-7e9037153ca7",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Longxmas <1185267696@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9eadd8e3489734": 212
+  }
+}

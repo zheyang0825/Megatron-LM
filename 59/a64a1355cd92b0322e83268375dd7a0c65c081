@@ -1,0 +1,41 @@
+megatron/core/dist_checkpointing/strategies/cached_save.py
+  s_034bf1f9e6576e::t_60c4bfb9e23171 7,29-35,119-125
+megatron/core/dist_checkpointing/mapping.py
+  s_034bf1f9e6576e::t_60c4bfb9e23171 90-91
+megatron/core/dist_checkpointing/strategies/flat_views.py
+  s_034bf1f9e6576e::t_60c4bfb9e23171 1-39
+megatron/core/dist_checkpointing/strategies/resharding.py
+  s_034bf1f9e6576e::t_60c4bfb9e23171 86-90
+megatron/core/optimizer/hybrid_muon.py
+  s_034bf1f9e6576e::t_ef273f0a2f6a43 4,8,12-14,30-31,98-123,127,129-131,136,139,142-150,152-195
+megatron/core/dist_checkpointing/strategies/torch.py
+  s_034bf1f9e6576e::t_60c4bfb9e23171 14,143-175,227-234,316-323,423-424
+tests/standalone/hybrid_dcp_roundtrip.py
+  s_034bf1f9e6576e::t_00f722d1ec0454 1-8,13-138,142-143,146-368
+  s_034bf1f9e6576e::t_010478c624805b 9-12,139-141,144-145
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_034bf1f9e6576e::t_874f5d28ad4af6 248
+tests/standalone/test_hybrid_muon.py
+  s_034bf1f9e6576e::t_9a05f8c24805d4 295-303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "59a64a1355cd92b0322e83268375dd7a0c65c081",
+  "prompts": {},
+  "sessions": {
+    "s_034bf1f9e6576e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac79-e304-7c51-9e27-0e0ec3d0122f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00f722d1ec0454": 139,
+    "t_60c4bfb9e23171": 132,
+    "t_ef273f0a2f6a43": 132
+  }
+}

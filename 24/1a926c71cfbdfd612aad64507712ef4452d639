@@ -1,0 +1,51 @@
+tests/unit_tests/transformer/test_kda_dsa_hybrid_ada_cp.py
+  s_b195687a00f371::t_1e6b5e41913974 143,383
+megatron/core/transformer/transformer_config.py
+  s_b195687a00f371::t_7e7f63e1fc3b92 706-707,719-721,728,733-734,744-745,749,751,766,4383,4385,4388,4391,4395,4398,4403,4407,4409,4422-4424,4427-4428,4442,4445
+megatron/training/yaml_arguments.py
+  s_b195687a00f371::t_944faa38ff2a22 461
+megatron/training/arguments.py
+  s_b195687a00f371::t_8bdbb9609cadce 483,485,488-490,494,504-505,4759-4768,4770,4772-4775,4779-4781,4784-4786,4792
+megatron/core/transformer/dspark_prediction.py
+  s_b195687a00f371::t_d49ff4a1e3d1f5 1154
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_b195687a00f371::t_f4f8b2e4530b17 163-165,365
+tests/unit_tests/transformer/test_dsa_ada_cp.py
+  s_b195687a00f371::t_b4020e6840cd7f 117,418,640,886,1144,1351,1527,1743,1929,2153
+tests/unit_tests/test_ada_cp_plan.py
+  s_b195687a00f371::t_8965ec31efc5d7 1217
+  s_b195687a00f371::t_db2c8d54dbc406 275,278,281,303-306,308,312-316,326-338,353,634-635,650,1192,1202,1206-1209,1228,1232,1241,1250-1251,1260,1268,1298,1789,1791-1792
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  s_b195687a00f371::t_8aa6dc202c4941 83,85,150,153
+megatron/core/models/gpt/gpt_model.py
+  s_b195687a00f371::t_7c5c8d39cbd76e 2174,2191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "241a926c71cfbdfd612aad64507712ef4452d639",
+  "prompts": {},
+  "sessions": {
+    "s_b195687a00f371": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47ef2ed2-7d1e-4079-80ef-1644f5f850de",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1e6b5e41913974": 76,
+    "t_7c5c8d39cbd76e": 76,
+    "t_7e7f63e1fc3b92": 76,
+    "t_8965ec31efc5d7": 76,
+    "t_8aa6dc202c4941": 76,
+    "t_8bdbb9609cadce": 76,
+    "t_944faa38ff2a22": 76,
+    "t_b4020e6840cd7f": 76,
+    "t_d49ff4a1e3d1f5": 76,
+    "t_db2c8d54dbc406": 76,
+    "t_f4f8b2e4530b17": 76
+  }
+}

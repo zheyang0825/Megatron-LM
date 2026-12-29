@@ -1,0 +1,60 @@
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_87327d032b5848::t_b5e1eacd16601f 574-576,578
+megatron/core/extensions/sparse_attention/dsa_layout.py
+  s_87327d032b5848::t_b5e1eacd16601f 112-113
+tests/test_dsa_multimodal_rope.py
+  s_87327d032b5848::t_81dad539ef7df4 1,16,49,56,70,73-74,78-79,108,139,155,215-248
+  s_6555819dc1b89d::t_f8f09ed46651fa 249-250
+megatron/core/extensions/transformer_engine.py
+  s_87327d032b5848::t_b5e1eacd16601f 1336-1340
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_87327d032b5848::t_2b7950dd1e4153 100-105
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_87327d032b5848::t_e2f815307c3781 14
+  s_87327d032b5848::t_be732b643ac9a9 1077-1078,1302-1303,1305,1864-1865
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_87327d032b5848::t_2b7950dd1e4153 167
+tests/unit_tests/extensions/test_dsa_causal_bounds.py
+  s_87327d032b5848::t_2b7950dd1e4153 100-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "439889b6351bfb61540d57ca926f5783e2f11201",
+  "prompts": {},
+  "sessions": {
+    "s_6555819dc1b89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a00-2302-7311-abe8-18dd6fa227ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_87327d032b5848": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282b3-bb8d-7a23-ab73-186e881a6cb3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2447862d261cf6": 1,
+    "t_2b7950dd1e4153": 3,
+    "t_378611f0dfe26f": 3,
+    "t_4775d4cbc7191b": 3,
+    "t_81dad539ef7df4": 1,
+    "t_8934044c557c0d": 3,
+    "t_8cc467d1f5bd33": 1,
+    "t_95f890c5fef9fb": 2,
+    "t_a56ef0d7d19809": 3,
+    "t_b4c368faf6f00a": 3,
+    "t_b5c46a67482422": 3,
+    "t_b5e1eacd16601f": 3,
+    "t_de817d9f085681": 1,
+    "t_e010f739b75067": 1,
+    "t_e2f815307c3781": 2
+  }
+}

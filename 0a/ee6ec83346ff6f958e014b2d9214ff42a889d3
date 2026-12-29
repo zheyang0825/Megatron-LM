@@ -1,0 +1,54 @@
+megatron/training/arguments.py
+  s_227e5b5cf83ca3::t_04a069cb7776ed 1893-1894
+megatron/core/transformer/decoder_loop.py
+  s_227e5b5cf83ca3::t_c36e45db0f7dd3 858-859
+megatron/core/transformer/decoder_loop_alf.py
+  s_227e5b5cf83ca3::t_9ebd73c835a8f9 27,230-231,233,236-255,259,269-273,286-294,298-308,311,316-326,328-329,334-340,343,357-360,362,379-388,391-399,418-424,426-458,475-477,559-560,589-590,593-594,603-607,652-656,728-729,736-738,745-757,778,797-804
+megatron/core/transformer/transformer_block.py
+  s_227e5b5cf83ca3::t_42fd0742142fd2 374,393
+  s_227e5b5cf83ca3::t_010b568e58eac4 597-598
+tests/unit_tests/dist_checkpointing/test_decoder_loop_conversion.py
+  s_227e5b5cf83ca3::t_69b89692625759 1598,1600-1604,1608,1636,1639,1646,1681,1730,1732-1735,1739,1764,1811
+tests/unit_tests/transformer/test_decoder_loop.py
+  s_227e5b5cf83ca3::t_22033a18a4eb5c 2459-2754
+megatron/core/transformer/decoder_loop_metrics.py
+  s_227e5b5cf83ca3::t_ce7c093824f815 77-78,153-157,159-163,165-189,206,211,334,342-344,348,359
+megatron/core/transformer/transformer_config.py
+  s_227e5b5cf83ca3::t_493d88e28ead6f 95-96
+megatron/core/transformer/decoder_loop_alf_kernels.py
+  s_227e5b5cf83ca3::t_2ed59b6350b5c2 249-250,261,274,301-310,328-329,340,353,371-372,375,387-391,394-401,408,429-430,437-439,445-447,468-470,475-476,479-481,487-519,521,524-525,528-553,555-560,562-575,577-608,617-618,625-627,633-635,656-658,663-664,667-669,672-736,738-739,741-774,776-811,982-983,1001-1003,1006,1017-1018,1029,1042,1052-1053,1064,1077,1098-1109,1112-1114,1122-1123,1136-1137,1139,1152-1159,1163-1178,1180,1190-1191,1198-1200,1206-1208,1229-1231,1236-1237,1248-1249,1256-1258,1264-1266,1287-1289,1294-1295,1303-1306
+tests/unit_tests/transformer/test_decoder_loop_plt_cp.py
+  s_227e5b5cf83ca3::t_5052b2104fe2d6 1019-1029,1045,1055,1074-1076
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0aee6ec83346ff6f958e014b2d9214ff42a889d3",
+  "prompts": {},
+  "sessions": {
+    "s_227e5b5cf83ca3": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "6476d4e7-8126-4ecb-ada2-d246a6284489",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "tangxuan.tx <tx554806@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_010b568e58eac4": 151,
+    "t_04a069cb7776ed": 151,
+    "t_22033a18a4eb5c": 151,
+    "t_283a61281e7302": 145,
+    "t_2ed59b6350b5c2": 151,
+    "t_42fd0742142fd2": 151,
+    "t_493d88e28ead6f": 151,
+    "t_5052b2104fe2d6": 151,
+    "t_69b89692625759": 151,
+    "t_92c7d5cd2dc5dd": 144,
+    "t_9ebd73c835a8f9": 151,
+    "t_a0e0f4381b2589": 143,
+    "t_c36e45db0f7dd3": 151,
+    "t_ce7c093824f815": 151
+  }
+}

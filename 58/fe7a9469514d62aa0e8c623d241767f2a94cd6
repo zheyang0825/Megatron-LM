@@ -1,0 +1,32 @@
+megatron/core/parallel_state.py
+  h_283ce2169356b7 531,664-666,1061-1078,1086-1087,1116-1120
+megatron/core/ssm/kda_cp_state.py
+  h_283ce2169356b7 227-233
+megatron/core/ssm/kda_cp_state_adaptive.py
+  h_283ce2169356b7 1-780
+megatron/core/ssm/kda_cp_state_domain_kernels.py
+  h_283ce2169356b7 1-201
+megatron/core/ssm/kda_cp_state_window.py
+  h_283ce2169356b7 1-621
+tests/unit_tests/ssm/_kda_adaptive_test_helpers.py
+  h_283ce2169356b7 1-235
+tests/unit_tests/ssm/test_kda_cp_dist_gpu.py
+  h_283ce2169356b7 1-344
+tests/unit_tests/ssm/test_kda_cp_state_adaptive_admission.py
+  h_283ce2169356b7 1-154
+tests/unit_tests/ssm/test_kda_cp_state_adaptive_lifecycle.py
+  h_283ce2169356b7 1-502
+tests/unit_tests/ssm/test_kda_cp_state_adaptive_window.py
+  h_283ce2169356b7 1-738
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "58fe7a9469514d62aa0e8c623d241767f2a94cd6",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+tests/unit_tests/transformer/test_mxfp8_weight_2d_dense_parity_cuda.py
+  s_416879418d52d2::t_8dedef8027ed15 1-4,6-81,84-85,97-111,113-114,116-129,131-153,155-156,158-160,163-164,166-171,173,177-178,184,188-201,251
+  s_416879418d52d2::t_9741f406a72d42 5
+  s_416879418d52d2::t_5bd49eb78caf69 112,115,130,154
+  s_416879418d52d2::t_6b2bc377dbec2d 203-205
+  s_416879418d52d2::t_6938703e1cd5fe 82-83,86-96,157,161-162,165,172,174-176,179-183,185-187,202,206-250,252-297
+tests/unit_tests/transformer/moe/test_mxfp8_weight_2d_shared_parity_cuda.py
+  s_416879418d52d2::t_9741f406a72d42 6
+  s_416879418d52d2::t_5b74e84a4b50ab 1-5,7-201
+tests/unit_tests/distributed/test_mxfp8_weight_2d_distributed_parity_cuda.py
+  s_416879418d52d2::t_d347b075fc3d54 213-214
+  s_416879418d52d2::t_558db3769c17ae 1-5,7-172,174-177,182-195,199-212,215-234,236-271,273,275,277-279,292-297,300-315,317-324,333-348,351-357,362,369-380
+  s_416879418d52d2::t_77bca10040ce94 235
+  s_416879418d52d2::t_af5efe339f2412 363-368
+  s_416879418d52d2::t_a95d81a10de69e 173,178-181,196-198,272,274,276,280-291,298-299,316,325-332,349-350,358-361
+  s_416879418d52d2::t_9741f406a72d42 6
+tests/unit_tests/transformer/moe/test_mxfp8_weight_2d_moe_cuda.py
+  s_416879418d52d2::t_5205bbf0f85a00 195-318
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "eda8273003e3c9c36075d877f4afa47b9bd744b5",
+  "prompts": {},
+  "sessions": {
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5205bbf0f85a00": 13,
+    "t_558db3769c17ae": 13,
+    "t_5b74e84a4b50ab": 13,
+    "t_5bd49eb78caf69": 42,
+    "t_6938703e1cd5fe": 13,
+    "t_6b2bc377dbec2d": 42,
+    "t_77bca10040ce94": 13,
+    "t_8dedef8027ed15": 13,
+    "t_9741f406a72d42": 42,
+    "t_a95d81a10de69e": 13,
+    "t_af5efe339f2412": 13,
+    "t_d347b075fc3d54": 13,
+    "t_e85ea8a774be9f": 13
+  }
+}

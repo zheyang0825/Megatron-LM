@@ -1,0 +1,22 @@
+megatron/core/optimizer/layer_wise_optimizer.py
+  h_283ce2169356b7 138
+megatron/core/optimizer/optimizer_config.py
+  h_283ce2169356b7 298,300-301
+megatron/training/arguments.py
+  h_283ce2169356b7 521-530,2586-2594
+megatron/training/checkpointing.py
+  h_283ce2169356b7 2186-2196,2783
+tests/unit_tests/optimizer/test_optimizer_state_slab.py
+  h_283ce2169356b7 2-5,7,213,219-222,225-242,257-371
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5c47e5670124ce111a01cd6592b51f9a95b37bc9",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

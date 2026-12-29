@@ -1,0 +1,22 @@
+tests/unit_tests/test_dspark_random_init_router.py
+  s_cadaaa450313ea::t_595a4c20d010e3 188-189,201,207,216-217,225,228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "b7d32563742fb33d3b95f108884fb51b0ab193f6",
+  "prompts": {},
+  "sessions": {
+    "s_cadaaa450313ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a6c-b582-7c80-a786-70fd515fbf92",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_595a4c20d010e3": 41
+  }
+}

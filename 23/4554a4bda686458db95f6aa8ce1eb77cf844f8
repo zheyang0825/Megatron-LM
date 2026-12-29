@@ -1,0 +1,29 @@
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_e7f4a745bfdb66::t_cfc6af89c3611a 366,389,398-403,440,450-453,456,1088,1101-1105,1253-1258,1288-1289,1304,1311,1369-1370,1528-1530,1602-1604
+megatron/core/transformer/moe/lingep/training.py
+  s_e7f4a745bfdb66::t_cfc6af89c3611a 126,373,396-403,407-416,1085-1093,1102-1105,1231,1395-1396,1398-1399,1404-1405,1459,1461-1464,1467,1472,1476,1479,1484-1485
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_e7f4a745bfdb66::t_cfc6af89c3611a 822-827,853-854,1705,1775-1776,1778,1787,2266-2269,2315-2337,2450,2457,2461-2462
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_e7f4a745bfdb66::t_cfc6af89c3611a 605,610-649
+  s_e7f4a745bfdb66::t_4feb87e60ec61c 650
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "234554a4bda686458db95f6aa8ce1eb77cf844f8",
+  "prompts": {},
+  "sessions": {
+    "s_e7f4a745bfdb66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a01435-55be-7382-801c-39d105367cdd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "linying <linying.zcy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_cfc6af89c3611a": 2054
+  }
+}

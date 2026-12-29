@@ -1,0 +1,26 @@
+tests/unit_tests/test_mxfp8_weight_2d_init_parity_cuda.py
+  s_416879418d52d2::t_b81019ad47bf91 3-4,26-27,155
+tests/unit_tests/test_mxfp8_weight_2d_optimizer_parity_cuda.py
+  s_416879418d52d2::t_b81019ad47bf91 3-4,112-113
+tests/unit_tests/test_mxfp8_weight_2d_sync_parity_cuda.py
+  s_416879418d52d2::t_b81019ad47bf91 5,8,34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b42f049e20ccf6ea46aa5154ab33d968fa82733d",
+  "prompts": {},
+  "sessions": {
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b81019ad47bf91": 36
+  }
+}

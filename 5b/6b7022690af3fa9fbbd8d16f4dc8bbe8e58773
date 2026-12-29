@@ -1,0 +1,48 @@
+tests/unit_tests/transformer/moe/test_dispatch_recompute_release.py
+  s_5e1a7d85ffd69e::t_df543eef3822dd 146-147,204-206,224-227,229,236-238,240-245,250-256,261-265,267-276,280-281,283-285,287,289-313
+  s_5e1a7d85ffd69e::t_e56aff745e9ece 219-223,228,230-235,239,246-249,257-260,266,277-279,282,286,288
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  s_5e1a7d85ffd69e::t_115d963884f9f3 382
+tests/unit_tests/transformer/moe/test_fused_moe_transport.py
+  s_5e1a7d85ffd69e::t_d7128915c1d14f 642-644,655-656,660-661,1320-1382
+tests/unit_tests/transformer/moe/test_grouped_mlp_bf16_recompute_order.py
+  s_5e1a7d85ffd69e::t_00479116389131 236-318
+  s_5e1a7d85ffd69e::t_115d963884f9f3 192,196,206-212,217-219,222-229
+megatron/core/transformer/moe/moe_layer.py
+  s_5e1a7d85ffd69e::t_8f97ab5422ddc6 1239,1244,1287-1304,1389-1393,1395-1399
+megatron/core/transformer/moe/experts.py
+  s_5e1a7d85ffd69e::t_57c60f987db165 149-164,946-947,1222-1241
+megatron/core/transformer/moe/fused_a2a.py
+  s_5e1a7d85ffd69e::t_5df62d3ea4fbef 18,244-246,299-310,1504,1514-1515,1520,1549-1570,1673-1676,1712,1763
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5b6b7022690af3fa9fbbd8d16f4dc8bbe8e58773",
+  "prompts": {},
+  "sessions": {
+    "s_5e1a7d85ffd69e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb78-7853-7252-b261-4fdd7614d7ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00479116389131": 1,
+    "t_02477f5cce31df": 1,
+    "t_115d963884f9f3": 1,
+    "t_4b1cbe8b82a5e6": 1,
+    "t_52bac9148588ed": 1,
+    "t_57c60f987db165": 1,
+    "t_5df62d3ea4fbef": 1,
+    "t_62b27e3eb06717": 12,
+    "t_8f97ab5422ddc6": 1,
+    "t_d53ea250f75e15": 12,
+    "t_d7128915c1d14f": 1,
+    "t_df543eef3822dd": 1,
+    "t_e56aff745e9ece": 1
+  }
+}

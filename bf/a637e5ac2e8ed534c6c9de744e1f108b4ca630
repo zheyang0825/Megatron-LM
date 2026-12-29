@@ -1,0 +1,30 @@
+docs/moe_scheduler_lingep.md
+  h_11c2160c4efe2b 54,71-99
+megatron/core/transformer/moe/experts.py
+  h_11c2160c4efe2b 2828-2829,3129-3131,3158-3159
+megatron/core/transformer/moe/lingep/calibration.py
+  h_11c2160c4efe2b 1,7,65-68,95-96,154,195-197,199-211,214-215,220-223
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_11c2160c4efe2b 384,388-427,431,442-445,469-509,545,562,569-570,1235-1238,1264-1265,1274-1278,1284-1285,1431-1433,1437,1441,1561-1567,1569-1570,1605-1606,1774-1780,1790,1799,1827-1830,1919,1922
+megatron/core/transformer/moe/lingep/training.py
+  h_11c2160c4efe2b 54-58,1423,1566,1625,1633-1655,1657-1658,1662,1666,1670,1686-1708,1711,1720,1723
+megatron/core/transformer/transformer_config.py
+  h_11c2160c4efe2b 1858
+megatron/training/arguments.py
+  h_11c2160c4efe2b 4645
+tests/unit_tests/transformer/moe/test_lingep_online_calibration.py
+  h_11c2160c4efe2b 89-90,93-100,102,105-106,108,112-116,118-119,121-122,124-131,135,162
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  h_11c2160c4efe2b 2135-2139,2151-2157,2159,2168,2200-2209,2229,2231,2241-2246,2250-2252,2255,2257-2260,2266,2277-2279,2288,2301-2308,2316-2319,2367,2376,2380,2397-2400,2405-2406,2409,2419-2423,2430-2432,3277,3436,3443,3445-3447,3449-3469,3474,3539-3591
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bfa637e5ac2e8ed534c6c9de744e1f108b4ca630",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

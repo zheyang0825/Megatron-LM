@@ -1,0 +1,24 @@
+megatron/core/transformer/looped_decoder.py
+  h_4728c394d6ee66 105,111-112
+megatron/core/transformer/transformer_block.py
+  h_4728c394d6ee66 478,480
+megatron/core/transformer/transformer_config.py
+  h_4728c394d6ee66 68
+megatron/training/arguments.py
+  h_4728c394d6ee66 1576-1577
+tests/test_looped_decoder.py
+  h_4728c394d6ee66 230-243
+tests/unit_tests/transformer/test_looped_transformer_block.py
+  h_4728c394d6ee66 68-73,80,82-83,85,89,94-111,117-118,124,128-129,136,140-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "4ea92bdb18501ebf4a4c9bcaeef20ae387b51357",
+  "prompts": {},
+  "humans": {
+    "h_4728c394d6ee66": {
+      "author": "jiangxiaowen.jxw <jiangxiaowen.jxw@U-F496F3QH-1956.local>"
+    }
+  }
+}

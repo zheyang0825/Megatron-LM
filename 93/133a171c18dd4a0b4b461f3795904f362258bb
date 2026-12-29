@@ -1,0 +1,24 @@
+tests/unit_tests/test_fwd_bwd_jit_optimizations.py
+  s_d881782059b826::t_a18077244df1c1 319-320,322-326,330-334,340,347
+  s_d881782059b826::t_916458c2866cbb 336-338,346,348-349
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "93133a171c18dd4a0b4b461f3795904f362258bb",
+  "prompts": {},
+  "sessions": {
+    "s_d881782059b826": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a288cc-abe0-77a3-b456-97f752cdfcd0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_916458c2866cbb": 5,
+    "t_a18077244df1c1": 5
+  }
+}

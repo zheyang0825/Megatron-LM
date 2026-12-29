@@ -1,0 +1,22 @@
+LINGYOCS_V2.md
+  s_43b04e11f91ece::t_a6073849d2e1ae 5,7-9,14-16,41,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "319baf512428da0b440ed857cfc2d808bc32c897",
+  "prompts": {},
+  "sessions": {
+    "s_43b04e11f91ece": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a163-b7a9-7191-b401-e7c97a12be40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a6073849d2e1ae": 2
+  }
+}

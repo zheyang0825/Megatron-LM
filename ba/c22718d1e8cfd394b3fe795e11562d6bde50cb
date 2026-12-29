@@ -1,0 +1,56 @@
+megatron/core/extensions/transformer_engine.py
+  s_b3f6f2b549eed8::t_9c51bb9e47d8b5 129-157,370,1481
+tests/unit_tests/test_mxfp8_weight_2d_init.py
+  s_b3f6f2b549eed8::t_266365a9e761aa 1-75,77-276,329,335-337,341-356,358-372,374,383-384,387-398
+  s_b3f6f2b549eed8::t_01922adc16185d 277-328
+  s_b3f6f2b549eed8::t_c0e0b622282c76 76
+  s_b3f6f2b549eed8::t_0da0579bfdda7d 330-334,338-340,357,373,375-382,385-386
+megatron/core/transformer/transformer_config.py
+  s_b3f6f2b549eed8::t_1c3222a72a34d4 1397-1399,2988-2992
+  s_b3f6f2b549eed8::t_f23840c04f713d 2993-2994
+  s_b3f6f2b549eed8::t_635bfe7ceb5e83 2995
+megatron/training/arguments.py
+  s_b3f6f2b549eed8::t_ec3e470b3da3ad 544-572,575-576,993-994,1824-1825,1899-1901,4655
+  s_b3f6f2b549eed8::t_eba6e1f41bda46 573-574
+megatron/training/training.py
+  s_b3f6f2b549eed8::t_02c97655028b44 42-47,2254-2263,2271-2273,2291-2292,2297-2299
+megatron/core/distributed/distributed_data_parallel.py
+  s_b3f6f2b549eed8::t_d0474c7f2437cb 11,56-72,302-305,556,983,999-1019,1022
+  s_b3f6f2b549eed8::t_ae5374d6a3b70a 301
+megatron/core/fp8_utils.py
+  s_b3f6f2b549eed8::t_5720911a12c9d1 195,215-216,219,223-229
+  s_b3f6f2b549eed8::t_b4e642b6a93abc 4-5,50-57,88-194,196-214,217-218,220-222,230-255
+  s_b3f6f2b549eed8::t_bbffa9027157ee 256-257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "bac22718d1e8cfd394b3fe795e11562d6bde50cb",
+  "prompts": {},
+  "sessions": {
+    "s_b3f6f2b549eed8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258fb-90ef-74d0-8de0-598c8a4f47e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01922adc16185d": 6,
+    "t_02c97655028b44": 166,
+    "t_0da0579bfdda7d": 6,
+    "t_1c3222a72a34d4": 6,
+    "t_266365a9e761aa": 6,
+    "t_5720911a12c9d1": 166,
+    "t_9c51bb9e47d8b5": 6,
+    "t_ae5374d6a3b70a": 6,
+    "t_b4e642b6a93abc": 166,
+    "t_c0e0b622282c76": 6,
+    "t_d0474c7f2437cb": 6,
+    "t_eba6e1f41bda46": 166,
+    "t_ec3e470b3da3ad": 6,
+    "t_f23840c04f713d": 166
+  }
+}

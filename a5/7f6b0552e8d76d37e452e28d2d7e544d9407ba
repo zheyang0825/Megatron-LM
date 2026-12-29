@@ -1,0 +1,33 @@
+docs/moe_scheduler_ultraep.md
+  s_416879418d52d2::t_60b83a15b15f11 83-87
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_416879418d52d2::t_ce15e1d6ac77de 137-149,151-159
+  s_416879418d52d2::t_ac0a4951628277 132-136,150
+tests/unit_tests/transformer/moe/test_ultraep_mxfp8_cache.py
+  s_416879418d52d2::t_ce15e1d6ac77de 11-12,30-31,64,96,98
+megatron/core/transformer/transformer_config.py
+  s_416879418d52d2::t_60b83a15b15f11 3262-3263
+megatron/core/transformer/moe/ultraep_mxfp8_cache.py
+  s_416879418d52d2::t_60b83a15b15f11 58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a57f6b0552e8d76d37e452e28d2d7e544d9407ba",
+  "prompts": {},
+  "sessions": {
+    "s_416879418d52d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a071-1605-70e3-bc97-69aafc949262",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "BO SANG <b.sang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_60b83a15b15f11": 117,
+    "t_ac0a4951628277": 117,
+    "t_ce15e1d6ac77de": 117
+  }
+}

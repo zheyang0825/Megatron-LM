@@ -1,0 +1,22 @@
+megatron/training/dspark_dt.py
+  s_b09ccf34c3b6e7::t_684872fba17ca9 1946
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "891940faaa4618e758d6f381f241a6887ca5725b",
+  "prompts": {},
+  "sessions": {
+    "s_b09ccf34c3b6e7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69e2866a-ee8a-4583-8de2-3e88d1006c74",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "meilanyin.mly <meilanyin.mly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_684872fba17ca9": 73
+  }
+}

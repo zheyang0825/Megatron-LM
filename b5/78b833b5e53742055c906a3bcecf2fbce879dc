@@ -1,0 +1,36 @@
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_c365ffa1ef9175::t_e1e931e00c7d72 1590-1597,1603-1608,1610,1621,1624-1634,1655,1659,1756
+  s_c365ffa1ef9175::t_f482c3d8f6fae0 1635-1637
+  s_c365ffa1ef9175::t_922fa2b74da0cc 1656-1658
+  s_c365ffa1ef9175::t_9074d29030ce93 1660-1662
+  s_c365ffa1ef9175::t_13335e23960445 1753-1755
+  s_c365ffa1ef9175::t_fb1227eb8b7922 1757-1758
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_grad_cache.py
+  s_c365ffa1ef9175::t_e1e931e00c7d72 109-150
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_c365ffa1ef9175::t_e1e931e00c7d72 1810-1814,1823
+  s_c365ffa1ef9175::t_21dbdb05fae763 1807-1809
+  s_c365ffa1ef9175::t_76fabddac32f97 1815-1817,1820-1822
+  s_c365ffa1ef9175::t_949b159af9a123 1824-1826
+megatron/core/transformer/moe/experts.py
+  s_c365ffa1ef9175::t_e1e931e00c7d72 3046-3047,3049,3054-3056,3095,3115,3376-3382
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b578b833b5e53742055c906a3bcecf2fbce879dc",
+  "prompts": {},
+  "sessions": {
+    "s_c365ffa1ef9175": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a420-d15a-7702-b55e-997c99972e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "trace_turns": {
+    "t_e1e931e00c7d72": 20
+  }
+}

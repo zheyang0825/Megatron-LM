@@ -1,0 +1,24 @@
+tests/unit_tests/dist_checkpointing/test_metadata_finalize.py
+  s_a70aa2032086bd::t_2768c78c7e5a82 71,158-160,162-164
+megatron/training/async_utils.py
+  s_a70aa2032086bd::t_2768c78c7e5a82 88-102,114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "36669e32ae88075bba90994ec488e22197f05065",
+  "prompts": {},
+  "sessions": {
+    "s_a70aa2032086bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a01961-37e1-7820-ac03-077b5256aa71",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "linying <linying.zcy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2768c78c7e5a82": 509
+  }
+}

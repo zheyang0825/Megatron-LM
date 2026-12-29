@@ -1,0 +1,16 @@
+megatron/core/transformer/transformer_config.py
+  h_92c7f15f5e2db7 3276-3283
+tests/unit_tests/test_mxfp8_weight_2d_init.py
+  h_92c7f15f5e2db7 111-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "83dcffd26ae2fa427c77c563804213b89c60e332",
+  "prompts": {},
+  "humans": {
+    "h_92c7f15f5e2db7": {
+      "author": "BO SANG <b.sang@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+tests/standalone/test_kda_node_grad_recompute_cpu.py
+  s_3c311e2111baef::t_b775debee1d918 1-160
+megatron/core/pipeline_parallel/schedules.py
+  s_3c311e2111baef::t_76a03a4314be0b 5234
+  s_3c311e2111baef::t_93ec37bca8cd5a 1341-1346,3230,5170
+megatron/core/distributed/node_grad_accumulator.py
+  s_3c311e2111baef::t_49c2914323f822 13,87-88,108-109,128,154-191,402,422-424,522-527
+  s_3c311e2111baef::t_b34623f2b1f242 11,117,218-219,257-259,286-309,312-350
+  s_3c311e2111baef::t_cc3ba34f4d0568 462-490
+  s_3c311e2111baef::t_c9d4d0f7c41c94 310-311
+  s_3c311e2111baef::t_821ff27edfd3ad 351
+tests/standalone/test_kda_node_grad_rerun_cpu.py
+  s_3c311e2111baef::t_35a5fbb5b5eb6a 209-211,250-252
+  s_3c311e2111baef::t_68693dad250593 1-208,212-249,253-282
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_3c311e2111baef::t_cc3ba34f4d0568 386-400
+  s_3c311e2111baef::t_cbc7bfde23687e 385
+tests/unit_tests/distributed/test_kda_node_grad.py
+  s_3c311e2111baef::t_ee6940303ea8c8 86-98,104-116
+  s_3c311e2111baef::t_071756f6e12a0b 78-79
+  s_3c311e2111baef::t_35a5fbb5b5eb6a 99-103
+tests/standalone/test_kda_node_grad_warmup_cpu.py
+  s_3c311e2111baef::t_8ab32c222b7a05 1-225,227-234,236-255
+  s_3c311e2111baef::t_c9d4d0f7c41c94 226,235
+megatron/training/training.py
+  s_3c311e2111baef::t_b34623f2b1f242 1397,1427-1430,1703-1706
+  s_3c311e2111baef::t_cc3ba34f4d0568 2619-2620,2622-2627,2656-2657
+docs/kda_in_proj_node_grad_sharding.md
+  s_3c311e2111baef::t_ee6940303ea8c8 112-122,163
+  s_3c311e2111baef::t_c9d4d0f7c41c94 124-134,164
+  s_3c311e2111baef::t_199666fc95bc42 102-111,123,162
+  s_3c311e2111baef::t_76a03a4314be0b 98-100,161
+  s_3c311e2111baef::t_d6f6feb9934587 101
+tests/standalone/test_kda_node_grad_validation_cpu.py
+  s_3c311e2111baef::t_199666fc95bc42 120-131,193-211
+  s_3c311e2111baef::t_1af98dfaa13388 1-119,132-192,212-215
+megatron/core/distributed/distributed_data_parallel.py
+  s_3c311e2111baef::t_b34623f2b1f242 904,913-914,917
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fab45b838f0700123c6a027ed5db4af67c903834",
+  "prompts": {},
+  "sessions": {
+    "s_3c311e2111baef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-eaa1-7a21-b6b3-c995fad3f7ff",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_071756f6e12a0b": 48,
+    "t_199666fc95bc42": 46,
+    "t_1af98dfaa13388": 46,
+    "t_35a5fbb5b5eb6a": 48,
+    "t_49c2914323f822": 46,
+    "t_68693dad250593": 48,
+    "t_76a03a4314be0b": 45,
+    "t_8ab32c222b7a05": 50,
+    "t_93ec37bca8cd5a": 45,
+    "t_b34623f2b1f242": 50,
+    "t_b775debee1d918": 45,
+    "t_c9d4d0f7c41c94": 50,
+    "t_cc3ba34f4d0568": 48,
+    "t_ee6940303ea8c8": 48
+  }
+}

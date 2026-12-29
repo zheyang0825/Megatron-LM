@@ -1,0 +1,21 @@
+components/antllm/antllm/data/ends_cache.py
+  s_6fc09c719186eb::t_e2e1323439d54b 3-4,6,9-11,14,21,51,53,57-59,127-239,242-245,267-282
+components/antllm/tests/antllm/data/test_persistent_ends.py
+  s_6fc09c719186eb::t_733429b4ee873f 1-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c746574119118f860449bc6a575f0038e7f8fca9",
+  "prompts": {},
+  "sessions": {
+    "s_6fc09c719186eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26539-58ac-7503-bf1c-4b07c385d7fc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+tests/unit_tests/transformer/moe/test_router_bf16_tc.py
+  s_30841fc8bd9c5d::t_62234be2442fbb 143-144,151,153,156-157
+  s_30841fc8bd9c5d::t_f6b0d9bdee0c9e 1-99,101-102,104-142,145-150,152,154-155
+  s_30841fc8bd9c5d::t_1826104b4b0940 100,103
+megatron/core/transformer/moe/router.py
+  s_30841fc8bd9c5d::t_616829e6bbcca9 139-188,259-260
+megatron/core/transformer/transformer_config.py
+  s_30841fc8bd9c5d::t_3281acbf8eca1d 1582-1584
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "9a1673590a961345299521d6474c78653cad77c5",
+  "prompts": {},
+  "sessions": {
+    "s_30841fc8bd9c5d": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "452e91d0-54de-4984-9bc2-6b11d8c831fc",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1826104b4b0940": 31,
+    "t_3281acbf8eca1d": 31,
+    "t_56aa5a64349bc7": 31,
+    "t_616829e6bbcca9": 31,
+    "t_62234be2442fbb": 31,
+    "t_f6b0d9bdee0c9e": 31
+  }
+}

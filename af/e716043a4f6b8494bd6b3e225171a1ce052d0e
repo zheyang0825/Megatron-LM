@@ -1,0 +1,22 @@
+.aci.yml
+  s_38c8108d72e2e7::t_a99f84ffc9c1f3 11,158-161,167,195-196,234-236,297,299-301,447,551,553-554,639,642,674,677-698,717,725
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "afe716043a4f6b8494bd6b3e225171a1ce052d0e",
+  "prompts": {},
+  "sessions": {
+    "s_38c8108d72e2e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b0ff-fa77-7d32-af29-72bc001e2620",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "梨茄 <hermit.ljy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0556b7ff493c99": 4
+  }
+}
